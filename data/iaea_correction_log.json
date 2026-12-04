@@ -1,0 +1,12 @@
+{
+  "assembly_id": 33,
+  "previous_value": "0.6600",
+  "corrected_value": "0.6080",
+  "calculation": "0.6133 - (+0.0053) = 0.6080",
+  "other_28_entries_same": true,
+  "reference_pages": [
+    "https://backend.orbit.dtu.dk/ws/files/170742623/RISOR496.pdf#page=153",
+    "https://backend.orbit.dtu.dk/ws/files/170742623/RISOR496.pdf#page=154"
+  ],
+  "venture_table": "https://www.osti.gov/servlets/purl/12030251#page=120"
+}

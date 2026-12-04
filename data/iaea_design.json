@@ -1,0 +1,1309 @@
+{
+  "benchmark": "ANL-7416 Supplement 2 ID.11-A1 (3D), ID.11-A2 is the 2D problem",
+  "sources": {
+    "specification": "https://www.osti.gov/servlets/purl/12030251",
+    "figures": "https://www.seamplex.com/feenox/examples/neutron_diffusion.html#iaea-3d-pwr-benchmark",
+    "power_table": "https://backend.orbit.dtu.dk/ws/files/170742623/RISOR496.pdf#page=153",
+    "extrapolated_keff": "https://www.osti.gov/servlets/purl/12030251#page=117",
+    "two_dimensional_11_A2": "https://corephysics.com/benchmarks/anl7416_benchmark11.pdf#page=166"
+  },
+  "geometry_cm_zyx": [
+    380,
+    170,
+    170
+  ],
+  "seed": 2026120619,
+  "training_mesh_cm": 10,
+  "xs_table": [
+    [
+      1.5,
+      0.4,
+      0.01,
+      0.08,
+      0.02,
+      0.0,
+      0.135,
+      1.0,
+      0.0
+    ],
+    [
+      1.5,
+      0.4,
+      0.01,
+      0.085,
+      0.02,
+      0.0,
+      0.135,
+      1.0,
+      0.0
+    ],
+    [
+      1.5,
+      0.4,
+      0.01,
+      0.13,
+      0.02,
+      0.0,
+      0.135,
+      1.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.3,
+      0.0,
+      0.01,
+      0.04,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.3,
+      0.0,
+      0.055,
+      0.04,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "robin": 0.4692,
+  "rod_sites": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "base_depths_cm": [
+    360,
+    360,
+    360,
+    360,
+    100
+  ],
+  "reference_comparison_keff": 1.02903,
+  "registered_cases": [
+    {
+      "case_id": "train_000",
+      "split": "train",
+      "depths": [
+        340,
+        170,
+        250,
+        210,
+        140
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_001",
+      "split": "train",
+      "depths": [
+        240,
+        360,
+        260,
+        250,
+        70
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_002",
+      "split": "train",
+      "depths": [
+        230,
+        230,
+        260,
+        220,
+        90
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_003",
+      "split": "train",
+      "depths": [
+        360,
+        340,
+        340,
+        320,
+        160
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_004",
+      "split": "train",
+      "depths": [
+        210,
+        180,
+        210,
+        210,
+        70
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_005",
+      "split": "train",
+      "depths": [
+        330,
+        350,
+        270,
+        320,
+        60
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_006",
+      "split": "train",
+      "depths": [
+        260,
+        180,
+        360,
+        280,
+        70
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_007",
+      "split": "train",
+      "depths": [
+        190,
+        280,
+        250,
+        200,
+        130
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_008",
+      "split": "train",
+      "depths": [
+        220,
+        300,
+        190,
+        290,
+        130
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_009",
+      "split": "train",
+      "depths": [
+        310,
+        220,
+        360,
+        290,
+        170
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_010",
+      "split": "train",
+      "depths": [
+        290,
+        360,
+        360,
+        220,
+        70
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_011",
+      "split": "train",
+      "depths": [
+        280,
+        190,
+        290,
+        240,
+        90
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_012",
+      "split": "train",
+      "depths": [
+        200,
+        340,
+        180,
+        250,
+        130
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_013",
+      "split": "train",
+      "depths": [
+        330,
+        300,
+        330,
+        260,
+        120
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_014",
+      "split": "train",
+      "depths": [
+        220,
+        240,
+        180,
+        340,
+        60
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_015",
+      "split": "train",
+      "depths": [
+        300,
+        350,
+        230,
+        230,
+        30
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_016",
+      "split": "train",
+      "depths": [
+        300,
+        190,
+        330,
+        260,
+        120
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_017",
+      "split": "train",
+      "depths": [
+        320,
+        260,
+        270,
+        270,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_018",
+      "split": "train",
+      "depths": [
+        270,
+        330,
+        170,
+        250,
+        180
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_019",
+      "split": "train",
+      "depths": [
+        350,
+        210,
+        300,
+        280,
+        120
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_020",
+      "split": "train",
+      "depths": [
+        200,
+        290,
+        360,
+        220,
+        140
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_021",
+      "split": "train",
+      "depths": [
+        250,
+        250,
+        180,
+        320,
+        40
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_022",
+      "split": "train",
+      "depths": [
+        250,
+        350,
+        170,
+        200,
+        170
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_023",
+      "split": "train",
+      "depths": [
+        280,
+        200,
+        190,
+        340,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_024",
+      "split": "train",
+      "depths": [
+        260,
+        310,
+        200,
+        350,
+        170
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_025",
+      "split": "train",
+      "depths": [
+        320,
+        250,
+        290,
+        260,
+        30
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_026",
+      "split": "train",
+      "depths": [
+        360,
+        270,
+        270,
+        210,
+        30
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_027",
+      "split": "train",
+      "depths": [
+        210,
+        350,
+        300,
+        250,
+        160
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_028",
+      "split": "train",
+      "depths": [
+        340,
+        320,
+        170,
+        220,
+        100
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_029",
+      "split": "train",
+      "depths": [
+        230,
+        270,
+        320,
+        320,
+        60
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_030",
+      "split": "train",
+      "depths": [
+        310,
+        240,
+        190,
+        280,
+        90
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_031",
+      "split": "train",
+      "depths": [
+        320,
+        200,
+        220,
+        250,
+        180
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_032",
+      "split": "train",
+      "depths": [
+        210,
+        340,
+        280,
+        290,
+        170
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_033",
+      "split": "train",
+      "depths": [
+        260,
+        310,
+        170,
+        260,
+        170
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_034",
+      "split": "train",
+      "depths": [
+        230,
+        200,
+        170,
+        290,
+        80
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_035",
+      "split": "train",
+      "depths": [
+        340,
+        310,
+        260,
+        210,
+        60
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_036",
+      "split": "train",
+      "depths": [
+        330,
+        210,
+        320,
+        220,
+        20
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_037",
+      "split": "train",
+      "depths": [
+        290,
+        260,
+        200,
+        230,
+        110
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_038",
+      "split": "train",
+      "depths": [
+        200,
+        270,
+        210,
+        240,
+        130
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_039",
+      "split": "train",
+      "depths": [
+        270,
+        350,
+        270,
+        260,
+        100
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_040",
+      "split": "train",
+      "depths": [
+        200,
+        270,
+        350,
+        360,
+        170
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_041",
+      "split": "train",
+      "depths": [
+        270,
+        360,
+        350,
+        260,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_042",
+      "split": "train",
+      "depths": [
+        350,
+        290,
+        280,
+        300,
+        50
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_043",
+      "split": "train",
+      "depths": [
+        330,
+        250,
+        220,
+        220,
+        140
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_044",
+      "split": "train",
+      "depths": [
+        230,
+        190,
+        340,
+        350,
+        180
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_045",
+      "split": "train",
+      "depths": [
+        300,
+        310,
+        180,
+        300,
+        180
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_046",
+      "split": "train",
+      "depths": [
+        290,
+        180,
+        360,
+        320,
+        90
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_047",
+      "split": "train",
+      "depths": [
+        220,
+        220,
+        250,
+        290,
+        130
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_048",
+      "split": "train",
+      "depths": [
+        260,
+        240,
+        170,
+        260,
+        60
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_049",
+      "split": "train",
+      "depths": [
+        290,
+        290,
+        270,
+        210,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_050",
+      "split": "train",
+      "depths": [
+        240,
+        300,
+        210,
+        350,
+        90
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_051",
+      "split": "train",
+      "depths": [
+        210,
+        280,
+        330,
+        270,
+        180
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_052",
+      "split": "train",
+      "depths": [
+        330,
+        220,
+        290,
+        320,
+        170
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_053",
+      "split": "train",
+      "depths": [
+        200,
+        190,
+        310,
+        260,
+        60
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_054",
+      "split": "train",
+      "depths": [
+        360,
+        330,
+        270,
+        280,
+        40
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_055",
+      "split": "train",
+      "depths": [
+        280,
+        280,
+        250,
+        330,
+        40
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_056",
+      "split": "train",
+      "depths": [
+        230,
+        340,
+        340,
+        290,
+        110
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_057",
+      "split": "train",
+      "depths": [
+        190,
+        170,
+        310,
+        220,
+        30
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_058",
+      "split": "train",
+      "depths": [
+        330,
+        310,
+        260,
+        220,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_059",
+      "split": "train",
+      "depths": [
+        290,
+        310,
+        260,
+        320,
+        160
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_060",
+      "split": "train",
+      "depths": [
+        300,
+        180,
+        230,
+        240,
+        20
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_061",
+      "split": "train",
+      "depths": [
+        290,
+        210,
+        340,
+        330,
+        80
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_062",
+      "split": "train",
+      "depths": [
+        280,
+        190,
+        200,
+        280,
+        140
+      ],
+      "official": false
+    },
+    {
+      "case_id": "train_063",
+      "split": "train",
+      "depths": [
+        210,
+        260,
+        230,
+        220,
+        30
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_000",
+      "split": "val",
+      "depths": [
+        220,
+        360,
+        280,
+        280,
+        80
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_001",
+      "split": "val",
+      "depths": [
+        280,
+        270,
+        270,
+        360,
+        130
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_002",
+      "split": "val",
+      "depths": [
+        330,
+        350,
+        300,
+        360,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_003",
+      "split": "val",
+      "depths": [
+        330,
+        330,
+        220,
+        230,
+        110
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_004",
+      "split": "val",
+      "depths": [
+        340,
+        210,
+        350,
+        230,
+        20
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_005",
+      "split": "val",
+      "depths": [
+        260,
+        260,
+        190,
+        320,
+        90
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_006",
+      "split": "val",
+      "depths": [
+        320,
+        210,
+        350,
+        210,
+        130
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_007",
+      "split": "val",
+      "depths": [
+        330,
+        290,
+        220,
+        210,
+        40
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_008",
+      "split": "val",
+      "depths": [
+        290,
+        170,
+        310,
+        320,
+        160
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_009",
+      "split": "val",
+      "depths": [
+        360,
+        270,
+        340,
+        350,
+        80
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_010",
+      "split": "val",
+      "depths": [
+        360,
+        190,
+        210,
+        300,
+        70
+      ],
+      "official": false
+    },
+    {
+      "case_id": "val_011",
+      "split": "val",
+      "depths": [
+        260,
+        280,
+        290,
+        200,
+        90
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_000",
+      "split": "test",
+      "depths": [
+        360,
+        360,
+        360,
+        360,
+        100
+      ],
+      "official": true
+    },
+    {
+      "case_id": "test_001",
+      "split": "test",
+      "depths": [
+        250,
+        190,
+        300,
+        320,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_002",
+      "split": "test",
+      "depths": [
+        220,
+        360,
+        290,
+        250,
+        180
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_003",
+      "split": "test",
+      "depths": [
+        270,
+        290,
+        350,
+        310,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_004",
+      "split": "test",
+      "depths": [
+        350,
+        360,
+        240,
+        200,
+        70
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_005",
+      "split": "test",
+      "depths": [
+        290,
+        200,
+        240,
+        340,
+        130
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_006",
+      "split": "test",
+      "depths": [
+        210,
+        280,
+        280,
+        230,
+        80
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_007",
+      "split": "test",
+      "depths": [
+        280,
+        330,
+        180,
+        250,
+        100
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_008",
+      "split": "test",
+      "depths": [
+        250,
+        330,
+        350,
+        320,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_009",
+      "split": "test",
+      "depths": [
+        250,
+        330,
+        300,
+        320,
+        120
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_010",
+      "split": "test",
+      "depths": [
+        210,
+        190,
+        220,
+        330,
+        30
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_011",
+      "split": "test",
+      "depths": [
+        300,
+        360,
+        200,
+        210,
+        30
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_012",
+      "split": "test",
+      "depths": [
+        190,
+        170,
+        300,
+        240,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_013",
+      "split": "test",
+      "depths": [
+        210,
+        280,
+        220,
+        220,
+        30
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_014",
+      "split": "test",
+      "depths": [
+        330,
+        350,
+        260,
+        280,
+        50
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_015",
+      "split": "test",
+      "depths": [
+        210,
+        200,
+        220,
+        240,
+        150
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_016",
+      "split": "test",
+      "depths": [
+        350,
+        330,
+        290,
+        300,
+        50
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_017",
+      "split": "test",
+      "depths": [
+        240,
+        330,
+        330,
+        260,
+        70
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_018",
+      "split": "test",
+      "depths": [
+        250,
+        340,
+        360,
+        360,
+        50
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_019",
+      "split": "test",
+      "depths": [
+        210,
+        280,
+        260,
+        360,
+        50
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_020",
+      "split": "test",
+      "depths": [
+        230,
+        320,
+        210,
+        230,
+        120
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_021",
+      "split": "test",
+      "depths": [
+        280,
+        220,
+        360,
+        300,
+        160
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_022",
+      "split": "test",
+      "depths": [
+        250,
+        330,
+        210,
+        320,
+        80
+      ],
+      "official": false
+    },
+    {
+      "case_id": "test_023",
+      "split": "test",
+      "depths": [
+        190,
+        320,
+        330,
+        220,
+        90
+      ],
+      "official": false
+    }
+  ],
+  "group_perturbations": "Original rod channels only. Independent insertion depths. Canonicalized by xy transpose.",
+  "boundary_scheme": "Zero normal current on symmetry faces; D grad(phi).n=-0.4692 phi externally, cell-center conductance series formula."
+}

@@ -1,0 +1,4441 @@
+[
+  {
+    "candidate": 0,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        2,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 12,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 18,
+        "bottom": 15,
+        "depth": 7
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "2aee44e44b30b525186aedd0e0a6d4c3fe8d17e434cf6648836ac9017c30be16",
+    "macro_id": "044669699ca7c70f33bbabc2e7dc0bd209b3d66d83f5be0493ed906ca4d20cc1",
+    "case_id": "100",
+    "kind": 0
+  },
+  {
+    "candidate": 1,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        3,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 9,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 22,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 5,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 21,
+        "bottom": 8,
+        "depth": 14
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "10707e95c43a83df310dbb94f697686822f05a7aa1c25a59aad732800b6ba044",
+    "macro_id": "16847831c3cb21e5f2d2746e1376862c75fb74ac47132d22bf6563b298014303",
+    "case_id": "101",
+    "kind": 0
+  },
+  {
+    "candidate": 2,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        3,
+        1,
+        2,
+        3,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        1,
+        3,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 24,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 7,
+        "bottom": 18,
+        "depth": 4
+      },
+      {
+        "site": 17,
+        "bottom": 13,
+        "depth": 9
+      },
+      {
+        "site": 11,
+        "bottom": 13,
+        "depth": 9
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "0d86a8b4ad3372bcc6def6604fda4c14635279b487d4ea07dc1dcf23bf02aba3",
+    "macro_id": "4e2e9cdf959fe4efc14102727ca9fd817632d89cc3a03b5d109dc47b3db3a482",
+    "case_id": "102",
+    "kind": 0
+  },
+  {
+    "candidate": 3,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        2,
+        3,
+        2,
+        3,
+        1
+      ],
+      [
+        1,
+        3,
+        2,
+        3,
+        2
+      ],
+      [
+        3,
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 20,
+        "bottom": 6,
+        "depth": 16
+      },
+      {
+        "site": 11,
+        "bottom": 9,
+        "depth": 13
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "046648488d951cff421a82aedaa985dd041e63154a73db2f27c2fee1c8a32a2f",
+    "macro_id": "118c5e0691bf975c385252a6624337b26d6d9986792a89f270a244d5d2b8960b",
+    "case_id": "103",
+    "kind": 0
+  },
+  {
+    "candidate": 4,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        2,
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 9,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 5,
+        "bottom": 6,
+        "depth": 16
+      },
+      {
+        "site": 21,
+        "bottom": 14,
+        "depth": 8
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "0ea6f236ecfeab1b5d1126b1a2d415b8617b8f3a6e897b526d8cbf737e69bbfc",
+    "macro_id": "5292d62dbf38ab9ec55ecf83ff34ea51a05c4c93c8a7527f9de2fcadb2482610",
+    "case_id": "104",
+    "kind": 0
+  },
+  {
+    "candidate": 5,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        3,
+        3,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 0,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 22,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 21,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 14,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 19,
+        "bottom": 9,
+        "depth": 13
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "15406d0499f5549e432066a2f32caf911079a08e3fa3c18a843e364b68a41504",
+    "macro_id": "0a0cea26ea5e86cff9ef9878a2f75b446c7e191c8ea0cfc3a7fb2e66cf2acc86",
+    "case_id": "105",
+    "kind": 0
+  },
+  {
+    "candidate": 6,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        1,
+        3,
+        2,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 17,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 18,
+        "bottom": 16,
+        "depth": 6
+      },
+      {
+        "site": 16,
+        "bottom": 16,
+        "depth": 6
+      },
+      {
+        "site": 19,
+        "bottom": 11,
+        "depth": 11
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "1283433283dc5a3bebfdcd9d30d9e8b4fce995d013edca115be467907d1471ad",
+    "macro_id": "1c4e61a0a99cf9698880558aee405c7acab465c074f98eae4f794c25117d9671",
+    "case_id": "106",
+    "kind": 0
+  },
+  {
+    "candidate": 7,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        3,
+        1,
+        2,
+        3,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        3,
+        3,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 3,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 13,
+        "bottom": 16,
+        "depth": 6
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "2a6980c6fdd53f1d1ca0df2611a902449572ec43c6a6643242796f57fb05af70",
+    "macro_id": "1b02aeff952942ea20bbeacee0111289bf258b955d72dcc8de3929f323449d82",
+    "case_id": "107",
+    "kind": 0
+  },
+  {
+    "candidate": 8,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 5,
+        "bottom": 18,
+        "depth": 4
+      },
+      {
+        "site": 1,
+        "bottom": 6,
+        "depth": 16
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "02454959ed760c4f8a916ed9c5d205e15269365c43625c37e50cb7085db5d936",
+    "macro_id": "1e64292495d9e77ab5f28c77b684e58b651e5716aa7fffa8acc7cd906f691972",
+    "case_id": "108",
+    "kind": 0
+  },
+  {
+    "candidate": 9,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        2,
+        1,
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        2,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 15,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 14,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 6,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 13,
+        "bottom": 7,
+        "depth": 15
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "064dc6d787a6d43a80c5cee3bcd45fc78a6e34412c6bcc63d8929d7f082ddcb5",
+    "macro_id": "1c4d9a63bf5a1614f09ad01b840abb3ae486494b6d3c43dea51a179792af8601",
+    "case_id": "109",
+    "kind": 0
+  },
+  {
+    "candidate": 10,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        3,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 24,
+        "bottom": 13,
+        "depth": 9
+      },
+      {
+        "site": 15,
+        "bottom": 18,
+        "depth": 4
+      },
+      {
+        "site": 12,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 18,
+        "bottom": 16,
+        "depth": 6
+      },
+      {
+        "site": 4,
+        "bottom": 8,
+        "depth": 14
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "0a857cfaff7218b935bb432e7842d25ae6c566c8a204c777b4aa8f5da2cde8d8",
+    "macro_id": "20593fe23cfc3c785995029050901f5a3c155497f5f7f6a89766ab6954bd712f",
+    "case_id": "110",
+    "kind": 0
+  },
+  {
+    "candidate": 11,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        1,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 2,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 6,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 4,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 18,
+        "bottom": 15,
+        "depth": 7
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "08a3b2d6c000bda8ebafb335dff44e7c0d0655072f3bd53b83b4dd2e7422ed2d",
+    "macro_id": "07897fd3e1955f874a89d427a223d93ffde66952bda6ad62e330bf88c36ecca1",
+    "case_id": "111",
+    "kind": 0
+  },
+  {
+    "candidate": 12,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        3,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 21,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 18,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 9,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 15,
+        "bottom": 9,
+        "depth": 13
+      },
+      {
+        "site": 17,
+        "bottom": 18,
+        "depth": 4
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "039bf549cb1d334d6416bb65e3e2de3393896d5fa11f88a48227619ec4161ff6",
+    "macro_id": "1d1cec86d8658ab2bc450956bef7af3b3c081e7063e0e49ecbe90dd4728c3244",
+    "case_id": "112",
+    "kind": 0
+  },
+  {
+    "candidate": 13,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        1,
+        3,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        1,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 14,
+        "bottom": 13,
+        "depth": 9
+      },
+      {
+        "site": 2,
+        "bottom": 13,
+        "depth": 9
+      },
+      {
+        "site": 7,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 0,
+        "bottom": 18,
+        "depth": 4
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "170dfa002599a02bf3565590d70d1b766837af73097b94c0d8bcf27d4ca11941",
+    "macro_id": "143404dc7cacf277eae294bc4556087a6000fa3302461c483c84e0ce520cd404",
+    "case_id": "113",
+    "kind": 0
+  },
+  {
+    "candidate": 14,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        3,
+        3,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        1,
+        3,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 8,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 0,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 10,
+        "bottom": 6,
+        "depth": 16
+      },
+      {
+        "site": 1,
+        "bottom": 13,
+        "depth": 9
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "0f8e41b630f0bcde707d86eead129b57f9f97e805bb31afe8d9c9b8ed7a37a2a",
+    "macro_id": "1fcb9e510c2da3b26722df1716bbfeacc548509f86f727d4a37c1bc639802f47",
+    "case_id": "114",
+    "kind": 0
+  },
+  {
+    "candidate": 15,
+    "family": "unseen_5x5_layout",
+    "macro": [
+      [
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        2,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        2
+      ],
+      [
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        1,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 1,
+        "bottom": 6,
+        "depth": 16
+      },
+      {
+        "site": 10,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 24,
+        "bottom": 7,
+        "depth": 15
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "270b4ce00c2171a5ae8df962a00afdfdccebf95aa1f26355716651576ed6e872",
+    "macro_id": "377086ee433999e56132246b2f96c1a449fdcf2362ccf98fd5afb2c97a317ffc",
+    "case_id": "115",
+    "kind": 0
+  },
+  {
+    "candidate": 1000,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        1,
+        1,
+        3,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        3,
+        2
+      ],
+      [
+        3,
+        3,
+        2,
+        1,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 12,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 16,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 11,
+        "bottom": 2,
+        "depth": 20
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "067cc6ec01a25bd92f53445c1137eb7eb7f7c087d954fb67ff4178eb3ae3d239",
+    "macro_id": "07e82867284f86d31747fcc1cae23ed52073f786b02d62d754b16765abe2f695",
+    "case_id": "200",
+    "kind": 1
+  },
+  {
+    "candidate": 1001,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        2,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        3,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        2,
+        3,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 10,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 3,
+        "bottom": 2,
+        "depth": 18
+      },
+      {
+        "site": 6,
+        "bottom": 2,
+        "depth": 18
+      },
+      {
+        "site": 7,
+        "bottom": 2,
+        "depth": 19
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "00c7392a8f9546976d3df93054c18351c890f9e160a9ac6b0aa19514d35db7f6",
+    "macro_id": "12cba7a6d43131fa75150e0459fc6a7206e21982700dd8742068bed8457b8f79",
+    "case_id": "201",
+    "kind": 1
+  },
+  {
+    "candidate": 1002,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        2,
+        2,
+        3,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        3,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        3,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 7,
+        "bottom": 2,
+        "depth": 18
+      },
+      {
+        "site": 11,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 9,
+        "bottom": 2,
+        "depth": 18
+      },
+      {
+        "site": 22,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 0,
+        "bottom": 2,
+        "depth": 20
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "150e9abcd2d972025b44472d4b937e28773af982ebb9bec7c002cb760c06a061",
+    "macro_id": "4166ad5873e8a1df91a95a46313b958d5402a28edb8187b553a96ef3b499f996",
+    "case_id": "202",
+    "kind": 1
+  },
+  {
+    "candidate": 1003,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      [
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      [
+        2,
+        3,
+        1,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 18,
+        "bottom": 4,
+        "depth": 18
+      },
+      {
+        "site": 11,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 12,
+        "bottom": 2,
+        "depth": 20
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "0065c1634f4db7c5e45ab85242491ba6280bfa10b9c6704ee53f72daa15fbc14",
+    "macro_id": "090d16655fb01dedaeb171f4cce1853b55705b4afd3be5b1a16535bb52fb4e31",
+    "case_id": "203",
+    "kind": 1
+  },
+  {
+    "candidate": 1004,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 24,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 3,
+        "bottom": 2,
+        "depth": 18
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "0117fcc24fa2dcecda8ebf73a9a52d54711c14e5f214506d4de3ef9b8bb1f24c",
+    "macro_id": "09af36801d1c7ea9026ed541e6177b231c33aec9546ee98612a32613b77a9381",
+    "case_id": "204",
+    "kind": 1
+  },
+  {
+    "candidate": 1005,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        2,
+        3,
+        2,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        1,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 23,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 13,
+        "bottom": 3,
+        "depth": 19
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "1f74fb862ef0e339a50cc2873d6c2a5cffa8079ec7748f1f9f890c04881c4dcb",
+    "macro_id": "1b175be59c5d01e561f4caeb80f479aec7c376264e9cf9a75f12012f5b65502a",
+    "case_id": "205",
+    "kind": 1
+  },
+  {
+    "candidate": 1006,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        3,
+        1,
+        3,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        2,
+        2,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 8,
+        "bottom": 2,
+        "depth": 19
+      },
+      {
+        "site": 24,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 18,
+        "bottom": 4,
+        "depth": 18
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "01da231cbfb2f1c25cf4f9c50469fe5740d4b8474371500a35a24c2754cbb5b6",
+    "macro_id": "14efc94631691936720ae7c4cc719866e0158bbd9b9fcb93cd70dfe988379b40",
+    "case_id": "206",
+    "kind": 1
+  },
+  {
+    "candidate": 1007,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        3,
+        1,
+        3,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        1,
+        3,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 9,
+        "bottom": 2,
+        "depth": 19
+      },
+      {
+        "site": 19,
+        "bottom": 3,
+        "depth": 19
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "2206af4ff2bf37e76c164ca76d92000b7cd141e17528236ade21d0ba8cc292de",
+    "macro_id": "461b26dc03c85a7911f2746c388375f6b55d15f2f1409740de612602025b1621",
+    "case_id": "207",
+    "kind": 1
+  },
+  {
+    "candidate": 1008,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      [
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 15,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 11,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 24,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 16,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 9,
+        "bottom": 2,
+        "depth": 19
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "1076d2df184f3c8a12768c642ba9c0ff62e865e0970041a97a72a53759cefe00",
+    "macro_id": "0e0724239dc83ecf48be42c2e2c66e338c6fda758893320e40441c776e694186",
+    "case_id": "208",
+    "kind": 1
+  },
+  {
+    "candidate": 1009,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        3,
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        2,
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        3,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        2,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 5,
+        "bottom": 2,
+        "depth": 18
+      },
+      {
+        "site": 6,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 20,
+        "bottom": 2,
+        "depth": 20
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "0426503a1fd21939ba05d997f9512b42397da836688ca2f52c340ba2c0e88fe9",
+    "macro_id": "06053a9d4aa36d7e7e65b1e6a75a06a7c78411ccf40fd98722ee3d44ce847fe4",
+    "case_id": "209",
+    "kind": 1
+  },
+  {
+    "candidate": 1010,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        3,
+        3,
+        3,
+        2,
+        3
+      ],
+      [
+        2,
+        1,
+        3,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        3,
+        3,
+        2,
+        1
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 13,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 12,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 11,
+        "bottom": 2,
+        "depth": 20
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "265bb47bc837196eaff17a1048cd1e692c7488c8bf5cc8f5d6906cca2cbde6c4",
+    "macro_id": "724a50647d047a75680208ea3004f4a1770a0b222358709ada8d9dfc5897c920",
+    "case_id": "210",
+    "kind": 1
+  },
+  {
+    "candidate": 1011,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        1,
+        3,
+        3,
+        1,
+        2
+      ],
+      [
+        3,
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        3,
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        1,
+        3,
+        3,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 8,
+        "bottom": 2,
+        "depth": 19
+      },
+      {
+        "site": 24,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 16,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 17,
+        "bottom": 3,
+        "depth": 19
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "1deb7f9f9a65d4dda20a0336096026bbd0ca2c46c925b977b2a7e568262d0c49",
+    "macro_id": "0b28b3c3d9517a1e754c401225aa2acf49706983e7cd3f52cb4d6097487afddb",
+    "case_id": "211",
+    "kind": 1
+  },
+  {
+    "candidate": 1012,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        2,
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        2,
+        3,
+        3
+      ],
+      [
+        2,
+        3,
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 10,
+        "bottom": 4,
+        "depth": 18
+      },
+      {
+        "site": 24,
+        "bottom": 4,
+        "depth": 18
+      },
+      {
+        "site": 19,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 1,
+        "bottom": 2,
+        "depth": 19
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "08504033c2c03beafa4eabd754447d811c1ddba04e664d09d0acd411ea3a85e6",
+    "macro_id": "02f03852e76c76b7d5ed77133804cbfdf7d43f8348be72fb619f809cf34ef044",
+    "case_id": "212",
+    "kind": 1
+  },
+  {
+    "candidate": 1013,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      [
+        3,
+        1,
+        2,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        2,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        3,
+        2,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 0,
+        "bottom": 2,
+        "depth": 18
+      },
+      {
+        "site": 22,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 11,
+        "bottom": 3,
+        "depth": 19
+      },
+      {
+        "site": 5,
+        "bottom": 2,
+        "depth": 19
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "0291ececbc82bd4681b20870e25a89ae4b81c144902f78db8d2ade93ffdb811b",
+    "macro_id": "11eb34b304072586ac63ccf165977d06f6e5a7eabd1a095f6c415c6d85f9a4f6",
+    "case_id": "213",
+    "kind": 1
+  },
+  {
+    "candidate": 1014,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        2,
+        3,
+        2,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      [
+        2,
+        3,
+        2,
+        3,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 5,
+        "bottom": 2,
+        "depth": 19
+      },
+      {
+        "site": 2,
+        "bottom": 2,
+        "depth": 18
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "0c5e4c65286e140f2af5a33af29415f6e8d47e95922714b372b36f69b84366fa",
+    "macro_id": "22cf8c7daa828b9994288bbb17f821332762b85d2d3519ae529728cf45d89176",
+    "case_id": "214",
+    "kind": 1
+  },
+  {
+    "candidate": 1015,
+    "family": "deep_rod_asymmetry",
+    "macro": [
+      [
+        2,
+        1,
+        3,
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        3,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        3,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 0,
+        "bottom": 2,
+        "depth": 19
+      },
+      {
+        "site": 8,
+        "bottom": 2,
+        "depth": 18
+      },
+      {
+        "site": 12,
+        "bottom": 2,
+        "depth": 20
+      },
+      {
+        "site": 24,
+        "bottom": 2,
+        "depth": 20
+      }
+    ],
+    "channel_multipliers": {},
+    "parent_id": "129124218aef60be9026b5d112d682b5c36cba474e348abfb64a89947a4dc9d1",
+    "macro_id": "1a0fca665d48d07a4886ec4c5896f800bc6000738b5315ffc6e5a12008d32e1a",
+    "case_id": "215",
+    "kind": 1
+  },
+  {
+    "candidate": 2000,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        2,
+        3,
+        2,
+        3,
+        1
+      ],
+      [
+        1,
+        3,
+        2,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        3,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        3,
+        2,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 12,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 5,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 2,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 21,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 3,
+        "bottom": 12,
+        "depth": 10
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9674653875163416,
+      "D2": 0.9525661380008088,
+      "Sa2": 1.0489268814091868,
+      "S12": 1.0425711102992579,
+      "Nf2": 1.046456614994745
+    },
+    "parent_id": "0c0e2692efebb04bf8056b000a48d204c7464eb008f6f1d0b3333d6e53d5ce31",
+    "macro_id": "03edc59e28e2e91072e3f66cd9da73faf2d68feb7fe58ab000cdebd02a08b054",
+    "case_id": "300",
+    "kind": 2
+  },
+  {
+    "candidate": 2001,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        3,
+        3,
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        2,
+        3,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 4,
+        "bottom": 9,
+        "depth": 13
+      },
+      {
+        "site": 9,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 22,
+        "bottom": 11,
+        "depth": 11
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.03627130768036,
+      "D2": 1.039239403494719,
+      "Sa2": 1.047203856667895,
+      "S12": 0.958681393142812,
+      "Nf2": 0.9558744276676878
+    },
+    "parent_id": "07a939381e7fdebb19ac1952a03ee75c709ba58ea2581be3fc8b569a0c492dba",
+    "macro_id": "2fe798695a5ead4fdab8c34aa3f2e75895f7c7591ca7f05436c6b98943421c9b",
+    "case_id": "301",
+    "kind": 2
+  },
+  {
+    "candidate": 2002,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        3,
+        1,
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        2,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 23,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 15,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 1,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 4,
+        "bottom": 12,
+        "depth": 10
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9650795974305731,
+      "D2": 0.9662292053942247,
+      "Sa2": 0.9599135062734668,
+      "S12": 1.0388874178728993,
+      "Nf2": 0.9618954420360127
+    },
+    "parent_id": "162612c4a4d6da3657f42404a0af761b31f628c6c0317812a02dcfe8fa763abd",
+    "macro_id": "0d4cadff48749b0e2bbacdfdd7d6d68b18ca253506606943645992b831ce5d9d",
+    "case_id": "302",
+    "kind": 2
+  },
+  {
+    "candidate": 2003,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        1,
+        1,
+        3,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        1,
+        1,
+        2
+      ],
+      [
+        3,
+        3,
+        1,
+        3,
+        2
+      ],
+      [
+        3,
+        2,
+        3,
+        3,
+        1
+      ],
+      [
+        2,
+        1,
+        2,
+        1,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 2,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 6,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 19,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 0,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 21,
+        "bottom": 13,
+        "depth": 9
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.035151203096134,
+      "D2": 1.0427045730628648,
+      "Sa2": 0.9591207550018037,
+      "S12": 0.9626905623161558,
+      "Nf2": 0.9529670594336284
+    },
+    "parent_id": "1a13f3006640e0ee567fd2b63627f3ef6f352e0469b837bfa0fa559a0ef02858",
+    "macro_id": "0f10a1d3751c71aa1413cd2d91b04284bf3db677a274522d0f55005e4530a24f",
+    "case_id": "303",
+    "kind": 2
+  },
+  {
+    "candidate": 2004,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        3,
+        3,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 23,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 4,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 3,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 18,
+        "bottom": 18,
+        "depth": 4
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.043200575583928,
+      "D2": 1.0453010258050202,
+      "Sa2": 1.036534260641808,
+      "S12": 1.0426871469814254,
+      "Nf2": 0.9566793062858506
+    },
+    "parent_id": "000159ff82a748c2d88d4e962cd7c35707dac8e8161e2d266d063fa7982440c2",
+    "macro_id": "356a08cd018a7a1f14cb7b9400bc812a2e2fb6082ce16b9ebb5218a3ef9ce7e0",
+    "case_id": "304",
+    "kind": 2
+  },
+  {
+    "candidate": 2005,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        2,
+        3,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        1,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        2,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        3,
+        3,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 11,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 0,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 12,
+        "bottom": 16,
+        "depth": 6
+      },
+      {
+        "site": 8,
+        "bottom": 9,
+        "depth": 13
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9637999050262572,
+      "D2": 1.045967109661533,
+      "Sa2": 0.9548387571914511,
+      "S12": 1.0346168563163667,
+      "Nf2": 1.0492653357685782
+    },
+    "parent_id": "0efde057ce65312e852cf3780ded795fa433db5a5cbc66a5af7f6c3d074d6290",
+    "macro_id": "0d481e8e1d75fff6c534f1b38f29ef944473d5460a335a244890301709f5dd4d",
+    "case_id": "305",
+    "kind": 2
+  },
+  {
+    "candidate": 2006,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        3,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        1,
+        2,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 14,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 4,
+        "bottom": 7,
+        "depth": 15
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9544699864042695,
+      "D2": 1.0445906002504468,
+      "Sa2": 1.0447914304360533,
+      "S12": 1.0366208225162816,
+      "Nf2": 1.0413345091443895
+    },
+    "parent_id": "0c538b4a67fa21ee2ba3ec18538caaac1edd6e693108bc99c92d2abb14120c71",
+    "macro_id": "103d6a490a96141e51ceb7b27df107abedb0adde3e3ccd7ed070d62d7192f113",
+    "case_id": "306",
+    "kind": 2
+  },
+  {
+    "candidate": 2007,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      [
+        3,
+        1,
+        3,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        3,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        2,
+        2,
+        3,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 11,
+        "bottom": 18,
+        "depth": 4
+      },
+      {
+        "site": 18,
+        "bottom": 9,
+        "depth": 13
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0466737774659518,
+      "D2": 0.954767754947164,
+      "Sa2": 0.9652586137698871,
+      "S12": 1.0457206733409201,
+      "Nf2": 1.0423324246958567
+    },
+    "parent_id": "0fde7c14b3b76462548ce02f71ad28569a99a666abc3dab6db95f6c4c5af6f8e",
+    "macro_id": "00947e3920b706cecdd640e67b8f058b4133cb9fd032ef665d5e4592a1802c19",
+    "case_id": "307",
+    "kind": 2
+  },
+  {
+    "candidate": 2008,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        2,
+        3,
+        1,
+        3,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        2,
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        2,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 14,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 1,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 7,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 5,
+        "bottom": 12,
+        "depth": 10
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9565154177824009,
+      "D2": 0.9565037696164514,
+      "Sa2": 1.0383620125882458,
+      "S12": 1.0419401712310252,
+      "Nf2": 0.9531848340046398
+    },
+    "parent_id": "11515be86f7d851416d5ec1b10e60bddceb15a5761499b6faced947689778076",
+    "macro_id": "253b010e5893011f34bb74c00926a1fb7b03294cfa632d2770aa074bb4ff4f32",
+    "case_id": "308",
+    "kind": 2
+  },
+  {
+    "candidate": 2009,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        2,
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        2,
+        3,
+        2
+      ],
+      [
+        2,
+        1,
+        1,
+        1,
+        3
+      ],
+      [
+        3,
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 8,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 6,
+        "bottom": 13,
+        "depth": 9
+      },
+      {
+        "site": 1,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 5,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 16,
+        "bottom": 13,
+        "depth": 9
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9523295174342812,
+      "D2": 1.0487917797921469,
+      "Sa2": 0.9509366124174686,
+      "S12": 0.9583822267618989,
+      "Nf2": 0.9613674837560668
+    },
+    "parent_id": "237d6aaaa2b94b305f952e99250a4e9c47fa6958187619b36c01289f8f6bbfb2",
+    "macro_id": "1c8d9d5d23e98777f6986346d070c3eac7171ee3001caaee93825e48176404d1",
+    "case_id": "309",
+    "kind": 2
+  },
+  {
+    "candidate": 2010,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        3,
+        3,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        2,
+        3
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        1,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 20,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 10,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 22,
+        "bottom": 9,
+        "depth": 13
+      },
+      {
+        "site": 18,
+        "bottom": 11,
+        "depth": 11
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9578988939731757,
+      "D2": 0.9520829071631961,
+      "Sa2": 0.9502316843794913,
+      "S12": 0.963184768202044,
+      "Nf2": 1.0491073908887043
+    },
+    "parent_id": "0d18342e8c7371f493fb7cecb20e050fbaff13f928ad6d6e34c916450c4e8af1",
+    "macro_id": "48e2163da8742987f00c9fc532a1232575f02e6de847badd8f989b8a17eb597f",
+    "case_id": "310",
+    "kind": 2
+  },
+  {
+    "candidate": 2011,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        2,
+        1,
+        2,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        1,
+        3,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 15,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 6,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 2,
+        "bottom": 13,
+        "depth": 9
+      },
+      {
+        "site": 0,
+        "bottom": 14,
+        "depth": 8
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0496042446752043,
+      "D2": 0.9616566572825129,
+      "Sa2": 1.0386933004111083,
+      "S12": 0.9525281728902701,
+      "Nf2": 0.9605308102522588
+    },
+    "parent_id": "017c3f4c75ca73797f4b4aa85b043ba53c1b4436a92eb95ff579d58a79e522c4",
+    "macro_id": "58164f89ea2e36bef5d8fdf86f75d1fbc8238944ae525608706a91519e288e7f",
+    "case_id": "311",
+    "kind": 2
+  },
+  {
+    "candidate": 2012,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        3,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        1,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        2,
+        1,
+        3,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 10,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 12,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 14,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 9,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 0,
+        "bottom": 11,
+        "depth": 11
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0438639531057272,
+      "D2": 0.9507197158084537,
+      "Sa2": 0.9543400154875334,
+      "S12": 1.0395374151242662,
+      "Nf2": 1.0426406723373267
+    },
+    "parent_id": "32c33de5ddd721c7b5a4c8457c524d4235b514d6d1ee2601d2b0b099efe8054e",
+    "macro_id": "23d94674d75f7aa2db1b8404f09ff351706abb04f96dae049648d142dc2cc57b",
+    "case_id": "312",
+    "kind": 2
+  },
+  {
+    "candidate": 2013,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        3,
+        2,
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 1,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 0,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 7,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 20,
+        "bottom": 13,
+        "depth": 9
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9567765937730394,
+      "D2": 0.9613453265224359,
+      "Sa2": 0.966384251466773,
+      "S12": 1.037608378196149,
+      "Nf2": 0.9608609007894624
+    },
+    "parent_id": "223f2d9534398ea4c20a41e20e72b2097a016abbaf49acc369c5d3de18b7823f",
+    "macro_id": "19ae4f437b35ac12067c3d17dbac96989edea2046110756c6f0c2911dbfa3241",
+    "case_id": "313",
+    "kind": 2
+  },
+  {
+    "candidate": 2014,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        2,
+        1,
+        3,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 8,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 22,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 6,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 15,
+        "bottom": 6,
+        "depth": 16
+      },
+      {
+        "site": 23,
+        "bottom": 9,
+        "depth": 13
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0423980351704911,
+      "D2": 1.0385909086419405,
+      "Sa2": 1.0327924119193619,
+      "S12": 0.9577135975866535,
+      "Nf2": 0.9507131311915509
+    },
+    "parent_id": "1c3b65f2fd063218898d144c821a297f40d452617b4e99c93f7eba9b36b30ffb",
+    "macro_id": "01e78fe925580721074bda64877c041d24905a0b4e24cb0e98598033fec10a1d",
+    "case_id": "314",
+    "kind": 2
+  },
+  {
+    "candidate": 2015,
+    "family": "xs_shift_5pct",
+    "macro": [
+      [
+        2,
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        2,
+        3
+      ],
+      [
+        1,
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        3,
+        3,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 18,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 2,
+        "bottom": 9,
+        "depth": 13
+      },
+      {
+        "site": 4,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 7,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 14,
+        "bottom": 14,
+        "depth": 8
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.045516573757017,
+      "D2": 0.9669761872614242,
+      "Sa2": 0.9575281536119346,
+      "S12": 0.9504473555254913,
+      "Nf2": 1.0395122432871127
+    },
+    "parent_id": "0e9387fbcfede1661bd55eecbf16b22bccf0e2275300a44edc88982e7e362835",
+    "macro_id": "43aa4855ccd348ae0b66d3faee9936e45a1d36054282e773b8e8f95eaa97e86f",
+    "case_id": "315",
+    "kind": 2
+  },
+  {
+    "candidate": 3000,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        1,
+        1,
+        3,
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        3,
+        1,
+        3
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        1,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 20,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 13,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 15,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 7,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 10,
+        "bottom": 18,
+        "depth": 4
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9313509916991224,
+      "D2": 1.075305444303993,
+      "Sa2": 0.9232837881511369,
+      "S12": 1.0739640664060564,
+      "Nf2": 1.0965012833306336
+    },
+    "parent_id": "04cf0e768fab5c9222e6ecb782392ae4ec70c1004e0d0294faca165d75b5295f",
+    "macro_id": "0aa56ba93aeec11e4591673072f12f0da3c971d92c65d951cd013b1fe05bd6b9",
+    "case_id": "400",
+    "kind": 3
+  },
+  {
+    "candidate": 3001,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        3,
+        2,
+        3,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      [
+        2,
+        2,
+        3,
+        3,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 6,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 13,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 14,
+        "bottom": 9,
+        "depth": 13
+      },
+      {
+        "site": 24,
+        "bottom": 13,
+        "depth": 9
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0724986220094994,
+      "D2": 1.095039297436581,
+      "Sa2": 0.910285159427368,
+      "S12": 1.0658344476398618,
+      "Nf2": 0.9018847382438143
+    },
+    "parent_id": "05e127b789489194ed49a18b7b8f1f8eca53b9d0418788f624a89a148e00e96f",
+    "macro_id": "1b67e5cd22582c1b3d4d676c2551355ea77854511ea5a8f79b8d8fd5916f6c4b",
+    "case_id": "401",
+    "kind": 3
+  },
+  {
+    "candidate": 3002,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        2,
+        1,
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        3,
+        2,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 2,
+        "bottom": 9,
+        "depth": 13
+      },
+      {
+        "site": 7,
+        "bottom": 6,
+        "depth": 16
+      },
+      {
+        "site": 15,
+        "bottom": 16,
+        "depth": 6
+      },
+      {
+        "site": 6,
+        "bottom": 9,
+        "depth": 13
+      },
+      {
+        "site": 11,
+        "bottom": 6,
+        "depth": 16
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.908217125480066,
+      "D2": 1.076396866460451,
+      "Sa2": 0.9342271533232921,
+      "S12": 0.9220591874638229,
+      "Nf2": 0.9023813210461495
+    },
+    "parent_id": "070bcb8db014f545ff6c1ac92834dabc09df3babc1a0b13c6a8f7bf4a7d3daa5",
+    "macro_id": "0a27c8137a43cc142dfe3997c14837dd35d3a881cc7f3d3ce35c64e44d538341",
+    "case_id": "402",
+    "kind": 3
+  },
+  {
+    "candidate": 3003,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        3,
+        2,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        2
+      ],
+      [
+        2,
+        2,
+        1,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 1,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 16,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 6,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 23,
+        "bottom": 14,
+        "depth": 8
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.065346773740358,
+      "D2": 1.065540747787455,
+      "Sa2": 1.0748673845170091,
+      "S12": 0.9074484861182014,
+      "Nf2": 0.9104882018238618
+    },
+    "parent_id": "25df921be09b5f535d3cb6f6f9d98b83eb1d4dba621feddc3608b782ef974c92",
+    "macro_id": "5091ba3f6274cc5d63535d939bcd2a935e62945f94207263c886e0adc5fe4bf8",
+    "case_id": "403",
+    "kind": 3
+  },
+  {
+    "candidate": 3004,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        1,
+        2,
+        1,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        3,
+        3,
+        2,
+        3,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        1,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 1,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 4,
+        "bottom": 18,
+        "depth": 4
+      },
+      {
+        "site": 7,
+        "bottom": 14,
+        "depth": 8
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9082734699030173,
+      "D2": 0.9215801264728641,
+      "Sa2": 1.0948086245044224,
+      "S12": 0.9098676101404186,
+      "Nf2": 0.9296274515233667
+    },
+    "parent_id": "30fa94b93fa6d0b7e1cb3d479f3d794b70f824b9d83dbefa2366016fc4fed97e",
+    "macro_id": "22bc338a34655bf647d4b2f5132c756de280f1f50b3d73e2a4199cb1b576028e",
+    "case_id": "404",
+    "kind": 3
+  },
+  {
+    "candidate": 3005,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        3,
+        3,
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        2,
+        1,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        1
+      ],
+      [
+        1,
+        3,
+        3,
+        2,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 14,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 24,
+        "bottom": 11,
+        "depth": 11
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9347724185294257,
+      "D2": 0.9164390835155647,
+      "Sa2": 0.9237848558768207,
+      "S12": 0.9001665587454118,
+      "Nf2": 0.9256192662931672
+    },
+    "parent_id": "0e74f376f0ecb60528363c2cf4983e1063595ff68247e5a71ab439434ec64efe",
+    "macro_id": "54f107e8714a662c123262a1ea29044ce2773a784285ff82acfe59a61db3c433",
+    "case_id": "405",
+    "kind": 3
+  },
+  {
+    "candidate": 3006,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        2,
+        3,
+        2,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 0,
+        "bottom": 9,
+        "depth": 13
+      },
+      {
+        "site": 21,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 7,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 4,
+        "bottom": 11,
+        "depth": 11
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0923766212201704,
+      "D2": 1.0945744134351343,
+      "Sa2": 0.9081317288419588,
+      "S12": 0.92913224636784,
+      "Nf2": 1.0854914551234494
+    },
+    "parent_id": "05a93392f8eee95026c2284b63de2b52ff32ee97b0558ebe489722158c4f9f62",
+    "macro_id": "49b1508c00bea9b6f72feb8f39ee6e89440ce4a4197a23c56a89d34485b0c22e",
+    "case_id": "406",
+    "kind": 3
+  },
+  {
+    "candidate": 3007,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        3,
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        3,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        3,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        3,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 8,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 17,
+        "bottom": 17,
+        "depth": 5
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0949463272855675,
+      "D2": 0.9053634704996637,
+      "Sa2": 0.9169931723194247,
+      "S12": 0.9060891770065895,
+      "Nf2": 1.0905484616429986
+    },
+    "parent_id": "05c5f37d9cb499774131ce756f347c258dbcdfb1f2813d2d48926f6daa2ad4cf",
+    "macro_id": "402b2d96b73e569b78a9b0748ef8131eb19eff583b7872cb337d0f6c7233cbd5",
+    "case_id": "407",
+    "kind": 3
+  },
+  {
+    "candidate": 3008,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        3,
+        3,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        3,
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        2
+      ]
+    ],
+    "rods": [
+      {
+        "site": 13,
+        "bottom": 6,
+        "depth": 16
+      },
+      {
+        "site": 12,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 10,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 21,
+        "bottom": 9,
+        "depth": 13
+      },
+      {
+        "site": 22,
+        "bottom": 9,
+        "depth": 13
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0915032521825736,
+      "D2": 0.9095559444641519,
+      "Sa2": 1.0793955996356552,
+      "S12": 1.0744913411578727,
+      "Nf2": 1.0924207120395228
+    },
+    "parent_id": "17b2adfc3275483fdeee2794488c5e3bc8b51077699e81679bd1fb7a471d03a8",
+    "macro_id": "18aaec018812d88ef7be05afdcb2f301a8cdb3785584375ccfd899cb650d3872",
+    "case_id": "408",
+    "kind": 3
+  },
+  {
+    "candidate": 3009,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        3,
+        1,
+        3
+      ],
+      [
+        3,
+        2,
+        2,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        3,
+        1,
+        3,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 9,
+        "bottom": 18,
+        "depth": 4
+      },
+      {
+        "site": 24,
+        "bottom": 15,
+        "depth": 7
+      },
+      {
+        "site": 17,
+        "bottom": 8,
+        "depth": 14
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0669592728884374,
+      "D2": 0.9256110952903391,
+      "Sa2": 1.0798429879461344,
+      "S12": 0.9052973242468711,
+      "Nf2": 1.0942900828523887
+    },
+    "parent_id": "099947b89226247fedabc519acbd86db659bf328893c4ea1d822e32d1813385a",
+    "macro_id": "0b96adea1f03fbbe99c309c6d98e42b8aca550f73aa942e13202013599b96e13",
+    "case_id": "409",
+    "kind": 3
+  },
+  {
+    "candidate": 3010,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        3,
+        2,
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        1,
+        3,
+        1,
+        3
+      ],
+      [
+        3,
+        3,
+        1,
+        3,
+        1
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        3
+      ],
+      [
+        1,
+        1,
+        2,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 7,
+        "bottom": 8,
+        "depth": 14
+      },
+      {
+        "site": 1,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 11,
+        "bottom": 18,
+        "depth": 4
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9001670857104751,
+      "D2": 1.0715460276177924,
+      "Sa2": 1.086057907700039,
+      "S12": 1.0809051764268076,
+      "Nf2": 0.9039872340145586
+    },
+    "parent_id": "2f3bb464a0a4ba7ad52421caa6dc22418f0052cdc8a391733eff58d2892dce5d",
+    "macro_id": "2132561ebb33a70b10069daf47cedc5cff4fa666243adcbb625ed001f6c972b2",
+    "case_id": "410",
+    "kind": 3
+  },
+  {
+    "candidate": 3011,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        1,
+        1,
+        3,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        3,
+        3,
+        1
+      ],
+      [
+        2,
+        1,
+        2,
+        3,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 3,
+        "bottom": 13,
+        "depth": 9
+      },
+      {
+        "site": 14,
+        "bottom": 14,
+        "depth": 8
+      },
+      {
+        "site": 1,
+        "bottom": 6,
+        "depth": 16
+      },
+      {
+        "site": 8,
+        "bottom": 17,
+        "depth": 5
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0878584076317486,
+      "D2": 0.9008067053019813,
+      "Sa2": 1.089204373867608,
+      "S12": 0.9017380891319468,
+      "Nf2": 1.0990715236776425
+    },
+    "parent_id": "1a6a7dbefafbae64b687b96bf0aeabf0bcf1e101400d807255c5925949948933",
+    "macro_id": "0989ff824bef4820a2cdf14b14203715b7bb1b5a25792edbe864ffea6bee2389",
+    "case_id": "411",
+    "kind": 3
+  },
+  {
+    "candidate": 3012,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        2,
+        1,
+        1,
+        3,
+        3
+      ],
+      [
+        2,
+        1,
+        1,
+        3,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        3,
+        3
+      ],
+      [
+        3,
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        2,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 5,
+        "bottom": 16,
+        "depth": 6
+      },
+      {
+        "site": 4,
+        "bottom": 13,
+        "depth": 9
+      },
+      {
+        "site": 21,
+        "bottom": 12,
+        "depth": 10
+      },
+      {
+        "site": 22,
+        "bottom": 9,
+        "depth": 13
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9147854508767068,
+      "D2": 1.0806973326140417,
+      "Sa2": 1.0988799277438526,
+      "S12": 0.92755269771892,
+      "Nf2": 1.06934353690838
+    },
+    "parent_id": "145ad0a7ff249c2ed516503f11b0c9a5fb59c11186357de4c84a6f3a2221e426",
+    "macro_id": "15dfb4acae3423cdc46e2a14cb3c361edb52e187c33281e915b7c2ac7a29b38d",
+    "case_id": "412",
+    "kind": 3
+  },
+  {
+    "candidate": 3013,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        1,
+        3,
+        2,
+        3,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        3,
+        2,
+        3,
+        3
+      ],
+      [
+        2,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        3
+      ]
+    ],
+    "rods": [
+      {
+        "site": 7,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 8,
+        "bottom": 8,
+        "depth": 14
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.0853317673473932,
+      "D2": 1.0833249313671918,
+      "Sa2": 0.9164599134344674,
+      "S12": 0.9248752101343499,
+      "Nf2": 1.0902885366055177
+    },
+    "parent_id": "076d4728aa9b2fc13adc8c019622c1bdae1226020fd58fe75f6f5f812db4b18e",
+    "macro_id": "1379c5967b585e8c490b5b86fd515730550dbb0c3409c3116cd04da2f594bb5b",
+    "case_id": "413",
+    "kind": 3
+  },
+  {
+    "candidate": 3014,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        2,
+        3,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 10,
+        "bottom": 16,
+        "depth": 6
+      },
+      {
+        "site": 15,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 3,
+        "bottom": 18,
+        "depth": 4
+      },
+      {
+        "site": 6,
+        "bottom": 11,
+        "depth": 11
+      },
+      {
+        "site": 13,
+        "bottom": 17,
+        "depth": 5
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 0.9117517809119582,
+      "D2": 0.9257844399272052,
+      "Sa2": 0.9204712125912565,
+      "S12": 0.9024497093995836,
+      "Nf2": 1.0912663283057682
+    },
+    "parent_id": "04e15b74f0bf3554d1eeb9b44432d07fc0de842dc21e38f89d4468cce1aba8bf",
+    "macro_id": "01881a5f7413a1cd697ad8281b0086f7a3381769c30fc95aa0770e90155abab8",
+    "case_id": "414",
+    "kind": 3
+  },
+  {
+    "candidate": 3015,
+    "family": "xs_shift_10pct",
+    "macro": [
+      [
+        1,
+        2,
+        2,
+        3,
+        2
+      ],
+      [
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        3,
+        2,
+        1
+      ]
+    ],
+    "rods": [
+      {
+        "site": 12,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 6,
+        "bottom": 7,
+        "depth": 15
+      },
+      {
+        "site": 15,
+        "bottom": 10,
+        "depth": 12
+      },
+      {
+        "site": 10,
+        "bottom": 17,
+        "depth": 5
+      },
+      {
+        "site": 22,
+        "bottom": 6,
+        "depth": 16
+      }
+    ],
+    "channel_multipliers": {
+      "D1": 1.079659140357828,
+      "D2": 1.085987172464109,
+      "Sa2": 1.0986788594115193,
+      "S12": 0.9257409528238721,
+      "Nf2": 1.0739736456920008
+    },
+    "parent_id": "03811f635f28a58c0149d3c930dde6409cfbebe8b80cf6a7658c1e283cb81802",
+    "macro_id": "0aae0f053bfe7fefa3ce6634ddfe1aea6cdd71a1629d4b0fa8aef3e0d3ddcf0a",
+    "case_id": "415",
+    "kind": 3
+  }
+]
