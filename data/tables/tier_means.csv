@@ -1,0 +1,27 @@
+tier,timing_panel,n,device,method,mean_ms,speed_vs_uniform_si,faster_vs_uniform_si
+A,historical iteration on LU layouts,2,cpu,B0,5125.783416666667,,
+A,historical iteration on LU layouts,2,gpu,B0,1092.8964333333333,,
+A,historical cold factorization,2,cpu,Arnoldi/LU,19819.14499999857,,
+A,historical cold factorization,2,cpu,PI/LU,67292.29677500098,,
+B,historical restricted initializer,8,cpu,B0,4500.953075,1.0,0
+B,historical restricted initializer,8,cpu,A,4833.3489666666665,0.9312286586466145,3
+B,historical restricted initializer,8,cpu,C,4796.414291666667,0.9383995629443429,3
+C,matched architecture retiming,64,cpu,B0,4258.3241296875,1.0,0
+C,locked confirmation,64,cpu,D2-Plain,3146.6074020833335,1.3474532238988743,62
+C,matched architecture retiming,64,cpu,UNet3D-Plain,2698.2031169270836,1.578207401426917,64
+C,matched architecture retiming,64,cpu,B3-Fast,500.636396875,8.505822102164753,64
+C,matched architecture retiming,64,cpu,B1-AA-Fast,594.92058671875,7.157802612234416,64
+C,matched architecture retiming,64,cpu,D2-AA-Matched,402.77844192708335,10.572373509648767,64
+C,matched architecture retiming,64,cpu,UNet3D-AA-Matched,388.8081161458333,10.952251130710186,64
+C,locked confirmation,64,cpu,B0,4239.9062882812495,1.0,0
+B,historical restricted initializer,8,gpu,B0,954.9860958333334,1.0,0
+B,historical restricted initializer,8,gpu,A,1041.9810583333333,0.916510034607395,3
+B,historical restricted initializer,8,gpu,C,1020.8758,0.9354576686344542,3
+C,matched architecture retiming,64,gpu,B0,946.29180859375,1.0,0
+C,locked confirmation,64,gpu,D2-Plain,737.2551255208333,1.3040261335613907,60
+C,matched architecture retiming,64,gpu,UNet3D-Plain,635.716534375,1.4885436470896416,64
+C,matched architecture retiming,64,gpu,B3-Fast,125.54347812500001,7.537562466220305,64
+C,matched architecture retiming,64,gpu,B1-AA-Fast,296.30554609375,3.1936351548895634,64
+C,matched architecture retiming,64,gpu,D2-AA-Matched,98.23276458333333,9.633158677835915,64
+C,matched architecture retiming,64,gpu,UNet3D-AA-Matched,92.69275078125,10.208908470382422,64
+C,locked confirmation,64,gpu,B0,961.39995078125,1.0,0

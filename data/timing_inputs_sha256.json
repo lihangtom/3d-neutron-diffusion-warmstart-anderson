@@ -1,0 +1,30 @@
+{
+  "historic_lu.csv": {
+    "frozen_path": "benchmark/results/lu.csv",
+    "sha256": "4557ee637d197792879f69663ab085146853b1ca41f8cde7c9454e4e00ead96e"
+  },
+  "historic_timing.csv": {
+    "frozen_path": "benchmark/results/timing.csv",
+    "sha256": "d06f9495c6cb10fb0b50ca3504fb51394a48504ed391cfbc29eb8121cb9dc2a2"
+  },
+  "confirmation_timing.csv": {
+    "frozen_path": "round4_blind_confirmation/results/blind_timing.csv",
+    "sha256": "9ec6fc2209df59e683e3d5d7ed1d810cb5d6f0a92cb38d3a80ccb1acc18e3370"
+  },
+  "architecture_retiming.csv": {
+    "frozen_path": "round6_eaai_supplements/p1b_unet3d/blind_timing.csv",
+    "sha256": "df922e6de6fe357251753fd5b76f3c23317527c3d176bab94aec858ae3e91640"
+  },
+  "blind_paired_frozen.csv": {
+    "frozen_path": "round8_eaai_polished/data/blind_paired.csv",
+    "sha256": "2234bfee88e5e35298c7dead8a57bb7ea9c579d8dff1dbeb2e5f9e8756e6dd77"
+  },
+  "confirmation_work_frozen.csv": {
+    "frozen_path": "round8_eaai_polished/data/confirmation_blind_tolerance_profile.csv",
+    "sha256": "d138171c50e3cbc5d589a890992f0690e8fbc1cdbe043dedbdf256b5d3e7c4e6"
+  },
+  "synthetic_scale_frozen.csv": {
+    "frozen_path": "round8_eaai_polished/data/artwork/paired_scale.csv",
+    "sha256": "fb1a10b7d3b5cb5f4076381a68b3ed9db4cab6e39dbb883ee8c89a04509ed5a2"
+  }
+}

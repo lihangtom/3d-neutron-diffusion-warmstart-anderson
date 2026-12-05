@@ -1,0 +1,1026 @@
+[
+  {
+    "cohort": "historic",
+    "case_id": "000",
+    "family": 4,
+    "parent_id": "0c2ed72e7a0e3219ab026461bbf16f702d9169622e55d74fd466348ed80ded9c",
+    "macro_id": "411ba6de89bad97c0649d63ebcda0d81727434e8d2aa1862a244a49db7d610e5",
+    "archive_sha256": "67c2daeac96a212df2d94c2981cdaae26fc4ca8d86879171af4c59be3f42fd79"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "001",
+    "family": 6,
+    "parent_id": "027a13735cddd1973eca208fd871c4b484a27fcf7e79b6fdecc8e6d8e35dcd6a",
+    "macro_id": "0bf60a148be2d17cbcc00a9b0ec03adc517c71fe23630f58d3b8c3ded4c403a2",
+    "archive_sha256": "9c10b36b38788433489ae8493eeeed1d8b575c5ae17c3bdf4dd1c6ce334d89f0"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "002",
+    "family": 4,
+    "parent_id": "215fb1fb88094592b7cba82272e34d75d077237401280f7715efd401b8b2843c",
+    "macro_id": "0eda2080406c93414c52d982affd8142603a089151bea22b0307f4ff8cf203fa",
+    "archive_sha256": "adccc356c1efdd3892f6ca219a4e74faca8fa124600b03ef002f3327892de585"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "003",
+    "family": 6,
+    "parent_id": "0ad97168cbeb950bd1147ebe51b4563714f201d6c4ffa61b862c38057aa82de9",
+    "macro_id": "0cbb956458630dcedda7622bea6d798f97c1aa993bb6173ffe06ebc6a0e4299a",
+    "archive_sha256": "92b8c2607ff875ac596c3b4b9cd5b68ddb3acbc41751f845704cf5275f202d17"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "004",
+    "family": 4,
+    "parent_id": "0c1f366fe13e0755a7f0d65f84bc11111a113f3871d34732aa8c28a0c39404aa",
+    "macro_id": "03e00f2c300be37d99238ee4fc65680840d015f21c31e2d7ec285a2d98a55355",
+    "archive_sha256": "6eed6b5591267827430da3760e0cb21dda91544242fcee994762f7b8c683a6f0"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "005",
+    "family": 6,
+    "parent_id": "01ac1a2dc2dcf757f4b9f77672f86c1e18834865a21b03968530ca9516c56f28",
+    "macro_id": "0adae1fa70c4383fa18b0cfe67c66d281a9b8df297e297466943fe8f544986c4",
+    "archive_sha256": "a453a0ca9a35071d612da05d9b2909bf43bb53c0fe4868621f78292b255c6d5e"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "006",
+    "family": 4,
+    "parent_id": "057bc619fc9fba5af54fd8c351c879fd3fd8b7e48626b7a92d21ff5083095eaa",
+    "macro_id": "017d4b8b2f374e2d75c5e418df819d1b3266f082a0eca6d61b614437b4247906",
+    "archive_sha256": "a860ed92843c366b347d88062dd83a528d26f4ab121da1efa36086fdf067e0bf"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "007",
+    "family": 6,
+    "parent_id": "07ce55ec1ee8436357ef7ab2a86608c7f31bb7a0f2247aa56aefdc6e0a2a1f06",
+    "macro_id": "25d8130b773db34a6066ef76bc4a3461e36e98472135d96293fbfebe7267dcae",
+    "archive_sha256": "bbff2df4d9f1e924f70ace4a3f05c003fa4dbaf68fb5f57017a366994c572604"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "008",
+    "family": 4,
+    "parent_id": "01013987553128028d3fc910c0abb984059bb8751c74b28173273d57284e4d50",
+    "macro_id": "1673c1318b29d60eb28b9dfd3cb96e04c7283283fa6fb302d88d1292e1e3b460",
+    "archive_sha256": "a0cf30ac4e54a3f3e4538f3e86a0401e206525a23dfae52dee11683da55c4b12"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "009",
+    "family": 6,
+    "parent_id": "24c9bf19b76381ef42f7dadc2496889f47ab2644e7bd64f1311d5b0fc9fc1b3e",
+    "macro_id": "19f8bb798784ab57593036fcf8e7a6ad496636b5a78e32160547730e8456747e",
+    "archive_sha256": "25e2d3c109bff1aba0acc6c39d6df4a24e11464517c3ab149b6981178ac74351"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "010",
+    "family": 4,
+    "parent_id": "2ad2228b811df1f08e6211d82a1414b5c9c21f256d0f16d50f5cf659cfaa8efb",
+    "macro_id": "4385593da1c03910a408e7c71408919a5aa102acde12e56a67ec9f295c6395d2",
+    "archive_sha256": "28ce70cd5936eaa47e0b6f51ec2e18a4ceca4c174c2c3c7e173d4d083c623eaa"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "011",
+    "family": 6,
+    "parent_id": "00357706207c554783abaad771dd56cd9dbc73e7ecb17cd6af1668f8ffa04da4",
+    "macro_id": "32d20920b2254e409f8ba801659b7bf2891503919e7ca7b7dabbd9580422527d",
+    "archive_sha256": "25a4c54cac3aebf6661bb6b348314e708a07f7a10528a46d271879a6e3024fcb"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "012",
+    "family": 4,
+    "parent_id": "0df7f733bf7b490b73d0bc5c718e21fa0246a52e353e39d490dd38686a0e0823",
+    "macro_id": "2d53e453938cbd74d21f66df02b5d53aa3ac760bc0956173315a9e9961a8d07c",
+    "archive_sha256": "c7727645d2354ef3d5e37334fe54626c97ce70447457cdcd96a31fa21d4daf14"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "013",
+    "family": 6,
+    "parent_id": "125ac7dba5ac823200188ad1749101c6f6cd866a4e614ecf7d09a457d7cded9d",
+    "macro_id": "0dd217bc961cd946e89e8d40997235985375d681b38740caec23b4611f10fd1e",
+    "archive_sha256": "5d074f904e65c1a90b757b785a43b5e2cd5ed8707b072a4fbdcba6ea5cd4c162"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "014",
+    "family": 4,
+    "parent_id": "059065c1c3549a47f9b2708c75a05d41129499ccff9551a840cd55db88cede76",
+    "macro_id": "0be09e7dfc9127f0d815f48db3f07702945842f1efcdbffdfa551e4713481484",
+    "archive_sha256": "10e91991c9c2e61d59cccf693069d56c3d4fece5ed24495db9d44eb4a0ec2d48"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "015",
+    "family": 6,
+    "parent_id": "191cae75a3a6e7b8437ff96e81de7751e5234bfc0bcc6502a39ac07b3d153f01",
+    "macro_id": "16e7199a8055dcfb60bbadc18e649a9f30af507af67a14e81231b78d64cf5144",
+    "archive_sha256": "3d2a066d86cbc94a10dbba2ab8c944c92406ed11aa136723db92fbb51aeaf6bd"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "016",
+    "family": 4,
+    "parent_id": "0ede57cc59af571cb1efd61915a0597a8a44820ac3c0c69df4de1dbd9b637170",
+    "macro_id": "3876482d3bfff856038831c5e4b121be933e68a93278f9a2504ee37b4f3cecbc",
+    "archive_sha256": "b2e77a79fb7a914b66f89b809648f7f5c72fd553db18e9388235dbc7662f3d23"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "017",
+    "family": 6,
+    "parent_id": "17c053c66c1b1499bfcb1b218c1ed9070702fac2db161402b3ca9cc7ed1b0fbf",
+    "macro_id": "1faea3166e2e3119ce08534fdcd31e016086e65084324f7b987102de0bdb1b8c",
+    "archive_sha256": "9fd7928321b4852318ab696545a98152d7575d58c07f46f2145b18be49d04daf"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "018",
+    "family": 4,
+    "parent_id": "0d94474362e3258688d12a2802552a45033a2b333575938ff30dc96ab23ddc78",
+    "macro_id": "496468bbc629906ae225ca7104647bf7b307141675669a6bc95fe1b278ff73f7",
+    "archive_sha256": "e465d41f582f9977cd46d3b93a92f668404f8d3651b604057ba295cb0e7241af"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "019",
+    "family": 6,
+    "parent_id": "02f28cae00a94c9e3eb154d6ea5be924210cbf00610335a09f3025b051becadb",
+    "macro_id": "03b847bce59c78597c46e618d7e97b51bdb2a78afaf85ab862bfc19483a906ec",
+    "archive_sha256": "85cd1b1d0f6139b7cc249a09bb70c48519c3fb17c74161662164ca8f9b6e0f23"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "020",
+    "family": 4,
+    "parent_id": "084878192df556990bf73afb896cf2fa13958de7513318214b1751c3caed203a",
+    "macro_id": "13e940d89457e61ae8f4a99e253b3fe00c95ce3a09c90ba1865b9ab057598406",
+    "archive_sha256": "8ea56be686f6b40a0d7b3adb155247da89564ddd40cdc3f147154244c642a095"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "021",
+    "family": 6,
+    "parent_id": "0e2420ba1f25fb8c4c50b35b84b70143cfc43f1c620976a6c0da4f9cedd07a7d",
+    "macro_id": "3809c598027d31bedce7c7f1388dfd7f246f4d378389fc156c478abd7e96173b",
+    "archive_sha256": "eacfffb21ec9d9ec632c9c5a188b87c673e4f33cf3d772a58a98ee6ac4881d88"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "022",
+    "family": 4,
+    "parent_id": "12fed594aa1cbfaa609e57fd478ddc1069de73f44aa9138bc71ae538b5dca214",
+    "macro_id": "093b1e864d0344c73db4d9ab5d15457b39e6595c9538a45fdae8a64849d7b9d0",
+    "archive_sha256": "e5449a1c7901c0adb65983cf17f2ec829c6988523d178db493873f460bccc5e3"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "023",
+    "family": 6,
+    "parent_id": "076bbe1d6f478f1b04f9c0e09e76631fecdd702e27615967128a521268750bdd",
+    "macro_id": "345b1b8f038ef8507d9ad37bd44354c72f6a51720a88680c7ebc775b8fabbbdb",
+    "archive_sha256": "236ddd647bf655682aade82edfc5b1e1eefd09ecf57d67e83e25d19f1e336293"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "024",
+    "family": 4,
+    "parent_id": "109b264835dffa76b3a4296bbdca6f380bc30ab58c8603c4c40ee0e5a100c60e",
+    "macro_id": "0618f0a11a4d4d80afd660c9fe0b52da67935cf786fa4becda00253f4d2f56d9",
+    "archive_sha256": "336f5a2e1c5e9d05b5c59c63ac142ff77d0a5593d61ac1389985b030012b9006"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "025",
+    "family": 6,
+    "parent_id": "09d2e5a9ea7ca0e175dd790ff0149dd3e2234bbfd043f0c2828339ca12c1136d",
+    "macro_id": "04433b4acfd269d4f52b83396d917f82b5e00cc292e7cdc0e350e63b5965fe06",
+    "archive_sha256": "c6abcaba1243730cd5b776d8772914d7d7172634f8694b982f821b4f7460a480"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "026",
+    "family": 4,
+    "parent_id": "03325bc761cbc8bd2fdd23363e68dfb8802902cbd7baa0370477f4a0d4dd0e4e",
+    "macro_id": "02623710ec279e196f462404558541689a7fb31ce139f01cbf08dfea91a23829",
+    "archive_sha256": "94714758d8adebe2c4addccb31d2998d49ab6f2f01fb507424cf18450bd6a244"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "027",
+    "family": 6,
+    "parent_id": "1c411f12e50c7519503164e71fe0b8b0b6fa351f4240b08a1cc6058273c4a401",
+    "macro_id": "1098cf1cecbfb0eabf7f58b69cc435d5c459d2d0ba6162e70372bf9bb6a33bde",
+    "archive_sha256": "873927a3a5e2f932f83baf04f18b74f3061182c441695b78d3adf611d5336b8b"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "028",
+    "family": 4,
+    "parent_id": "00f1620e9bf02a6a371c186c86e18a220f245427ebb56505e51047cb5c8fd61b",
+    "macro_id": "122e47c3ea4fa195dfbf55121c158bc7cf4c1405a0015d85ff16368bb3231b86",
+    "archive_sha256": "84a423223483f46eef9d2dbbbf3f52d926968434c23f3c462d484e81bad91813"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "029",
+    "family": 6,
+    "parent_id": "2f170bb4ebb13953cb0fee8f0553300a109bc948a63df7f22a397fae2e621f13",
+    "macro_id": "0782286dfbf9ad0005ffaa9b0adfa84ea4c7ccc6affb4e8590dc992ec9381bc4",
+    "archive_sha256": "d2d091fb85dd19503d1f99ce44baed6b288d9b460d386f8a6eba0b2112166c10"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "030",
+    "family": 4,
+    "parent_id": "14057da115c062cf299c28e2b675d0c0df6393dfbde9005306f9e70665f6084c",
+    "macro_id": "0628ca30e35290aa33fd3975423d3bac2f3925384f12d17641c75f273e7179af",
+    "archive_sha256": "1739831d515ab35f4654b0f2b9ed83c5ae7f93f93bbb0bcb5e470cac7b697eb5"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "031",
+    "family": 6,
+    "parent_id": "008c33c12fb2baf41a222c34c45518373bfc1953ec61a47bc9db354b2a184371",
+    "macro_id": "22d9869f3da631591d725de73e1107bd3ab9f68a6ce1f32777a1aa8fbe3295ae",
+    "archive_sha256": "1b39605d6c4c329a8b84bda34ea8c5cfed25c26bb511d7082bc684ab284144ac"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "032",
+    "family": 4,
+    "parent_id": "01c55c9124287e93cc508168c0bcd972b6f36ff5ef0804209ed0d14923500873",
+    "macro_id": "08b9abcdfce4fcd1ddfe0c48e50019c33f7f35880672417e9a14a5235b9731c8",
+    "archive_sha256": "35e50f964862d40dc8a53342abb6fbd5b7cef1f20fa9f0752b6b010b456b9626"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "033",
+    "family": 6,
+    "parent_id": "15dce9b469dec9ba3322d2865745b14f58132b8449c47356741d6cd81932883e",
+    "macro_id": "0753d6a48024c4e08b6ef381b36db7dd96761293eabd0728f9a23dc668056427",
+    "archive_sha256": "89d1ac2b352f31cf16429a0083161ae22a4769a882467a6ff0278f1fd048260c"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "034",
+    "family": 4,
+    "parent_id": "03b5169f0b78a18d4c04c8d66e9b18d7fe57d5adca5a88a0d7e23292cbfc2a35",
+    "macro_id": "213a02bd25b610f3a7415a190e9094fb79a1801b5078b5ecdddac076caa1eb18",
+    "archive_sha256": "1cf5cdb37dad53df8d565e3d204f2dcb574b945ce67b1699d1a15e9309f3997e"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "035",
+    "family": 6,
+    "parent_id": "06aadffe782da314c7d6fe0d248629c3a68bcf005877ee039021584837f9af16",
+    "macro_id": "084f507fc64a0139e381ad19a57da6f14b9063b610655daaf4954c74726647ab",
+    "archive_sha256": "1213c6a2c384ddeaa1e56ad5a9dadd11fd6ea594da35dcc5f0ed87a59340e2db"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "036",
+    "family": 4,
+    "parent_id": "0b1a8247550f61bb16ae1e76d0159aaa14829c015d096ff3f6fe38cb6324d264",
+    "macro_id": "131f0b13761e4b87ac037307bfe9812b86da22e538f00e2ce4bb02fd1b2b2aaf",
+    "archive_sha256": "1a0c7ea869375ac07796a29094e86855aa6353f42c9b71477c2ae3a1789a2ca2"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "037",
+    "family": 6,
+    "parent_id": "10de43c023babe2552bcb92b021c61714775fc7b58cca2e4dd50247b5cb673c6",
+    "macro_id": "2293915261af2a76b377c43b830dc0f3b28c9f85d80517eb742d268bf6002702",
+    "archive_sha256": "1739fd2bbb1b57e9f9c1f85f46a078311c59914638261742fb7af74a151fdf37"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "038",
+    "family": 4,
+    "parent_id": "06cdf189391bb0baf60f5cf7be3e64e830ce1bddcf1fbeb8a5925e414a44f544",
+    "macro_id": "264711d1b127e0941be600ffb3bdc2ada5da894c82e1126c433981d8da114593",
+    "archive_sha256": "79d6d94d9353209a6c8d0aeb10f2562c9f5c4578867ec64504b525210d1c341a"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "039",
+    "family": 6,
+    "parent_id": "00838c171ac53e2e4bd8b05719d800a499e1428284028369e655f0c2155bb30e",
+    "macro_id": "077643e767d2d7d5702f6ef04c05f963a296e18301a499e1bd469e9c95ff678a",
+    "archive_sha256": "a05fbc658dc5a4aec6f882c707d2c8069dd3151fcdf0b6a5c74ba141a77c83da"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "040",
+    "family": 4,
+    "parent_id": "1100f405ab192b99abeec2952fe38b6b61d896a93462a2b6b813a8a69e7fe16c",
+    "macro_id": "0b5d4da1bdedc652c01dd7b672cbf37dd7e33c896bfb1de34ce4ccb86fc1ca37",
+    "archive_sha256": "b075e9555664cc0168c2e35dc138d303c395b2cf41e2228857da488ec48c6736"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "041",
+    "family": 6,
+    "parent_id": "1753be067cedc90fd2e0843f4c995b85190b7e0bde5cee4687c96df637ff525f",
+    "macro_id": "0cb2b739f8001a7d8c6dafd1159b814a9d554fff1113bcdd0498a60349fcb317",
+    "archive_sha256": "3199afe4ca9367b0abf7bea314b477e407f7d8a12e6251cdda95e1cc74ad981d"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "042",
+    "family": 4,
+    "parent_id": "0b983d855e0c238c9c63f032fad20837fc4fb5b6a2539be047d243cae330fda1",
+    "macro_id": "001f11024cacb1b92e19adc70574479430fbad2a2ab514e018c65910ab88488e",
+    "archive_sha256": "3c41988d9fb77c8d6c91704a952714fd9212faf7e551e872787ee426ab83d041"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "043",
+    "family": 6,
+    "parent_id": "036415ad3da65cf51d3c4647d4a9f44fdb6eaf700a8c057e89cea867db91c838",
+    "macro_id": "2e357254fd3c9919721c61b94ff79031fe28eabf19de47bd3d44c681eb748026",
+    "archive_sha256": "4f5a4aafe5f905d0795e328ed41449779f20646f2525b5d84fa165775b289e8c"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "044",
+    "family": 4,
+    "parent_id": "159c6bab5e32e2839c8b6f3a65497b2dc507cdb71917d588a5bce34b62bac37a",
+    "macro_id": "25748d2be3319f97987142b7a2d787015a17d78aa98696ef94938227c42d3f78",
+    "archive_sha256": "bd1642dc503de8c6a6400a44902dd4a97fb5f3e9e6b29d5605a6e9281832285e"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "045",
+    "family": 6,
+    "parent_id": "095b91ee7b512ae54462c3b00915534ad04fcddae64314d6b487e0960d6b9ec5",
+    "macro_id": "43150637bb8e622d67b9a8554a41e92d05dc3fc2bbada561590f8dc8facc8d5b",
+    "archive_sha256": "297b17842b0e68bf86aec9060070b271a50d575ed6cf917ca3081e6eb6f58380"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "046",
+    "family": 4,
+    "parent_id": "047ff58f34fd17bdcf72d09290cf668bbec675377afd4f03ac750a928ddcab10",
+    "macro_id": "23fa496492eb0c8c249438b545ff6cc10706ade8149e0646a1891f0f076e0113",
+    "archive_sha256": "11510f3174a092bee06190f05bc3f1041ac8b375769a671c639d33837d494cce"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "047",
+    "family": 6,
+    "parent_id": "3c27fc6c2b1eb6c93aec2be0a2058b47f785f6ee316cd85afc974cfbffd90856",
+    "macro_id": "01143554f9c6331393ccef5b5a6a961bbbd6f1e8a9bb8a9c69d5cc41c8cebdfe",
+    "archive_sha256": "a7e9feb8e532db42ac584be4d593c8fd1986cc14f067428670d2b40a430734a5"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "048",
+    "family": 4,
+    "parent_id": "58c7c4931fc461c1c686449477385de5d5d627d2754af9fecf3304e043325298",
+    "macro_id": "45df9e0fe02013bbe9e04105b417e112e0ae051d0cceb25151d9411e7e5a76a9",
+    "archive_sha256": "11f66bad7bd218576ef9c7f443573744f1d6bfd211949784162ac8f87ad974a5"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "049",
+    "family": 6,
+    "parent_id": "115d70f92a2ec6eed86bfbe10f672d368cadf227d41d7d82dec4d5493c2b4db7",
+    "macro_id": "34a6f15e28d7aea668fa005cf26793954f4419b6101c1f22f99f6e09a07db192",
+    "archive_sha256": "3a0935db61f727030a2050d686dac0456a03a8e9beafda2fdea05e14f1ac6f9c"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "050",
+    "family": 4,
+    "parent_id": "4fcd31c9f82f5d7217cf1c378056859a7a15166c15a27639937390b997750441",
+    "macro_id": "28ebd201f16e41098571a7dc2ce1293c67a0cca011d3497a90b51187c2990e6a",
+    "archive_sha256": "81f6c096c082bfb343ba30552afe2911ae96eaf6388064fb0ec0b5ed91ad884d"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "051",
+    "family": 6,
+    "parent_id": "0bcaf3e9936c4ea699f2151efecf3c4e181d3d5126440c4ab0adff498facf54f",
+    "macro_id": "18ff0b8e02b7c389ea1ad67f4f3ce758339ec7019a9aea228943f85c63af2815",
+    "archive_sha256": "0127b9088766fd0fea95a39825d1bd54350b9a09077c7e17a7f913fb77cf58b2"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "052",
+    "family": 4,
+    "parent_id": "07b0f4c89fa793d76a2090b980e32a54020abf01c46dd65765df82ff23842384",
+    "macro_id": "1d9100356c64bc33f71ddafe5e07765220ebe6368787df86165eb671aec26364",
+    "archive_sha256": "0abc39e799d9957e202a7b969730a4294c688c3c8c5230bb572ae7dbd80ccff9"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "053",
+    "family": 6,
+    "parent_id": "0fe052870b43984d031d5be112ad8face2963ce89972258db0f1ff4ae929dddb",
+    "macro_id": "416f737b61233700b4c5ffe0a2d379578d78f9f5322fd4e46e7d24cac4d69570",
+    "archive_sha256": "3fbc64348f8056a2c3a568720fc6ff9dbbd39f9511abc7529ba67c6a0c112b0f"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "054",
+    "family": 4,
+    "parent_id": "3138d534dc39baeb99aca119288da8659f09ccedb3a492591f644fe156bab725",
+    "macro_id": "206b0a20f0dcf05539566da44b5d920521fe43c6a10b306a63bdbcd69509b167",
+    "archive_sha256": "91c2c1d78aab0926dad3a0998097023940f790a4d5d2aa960901363e7a93965f"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "055",
+    "family": 6,
+    "parent_id": "0f4d54ffb52a7ab4dcf2440fd62220fe7690a25ed8bd42479a2c8ab19cd86c12",
+    "macro_id": "0f47c3988ff63ed3d958e07540d538715f0319a4479bfa8213be2e18c4d863fd",
+    "archive_sha256": "e97c82a10fe141af25236f73da82fa2b74463051d8058970f344138407b6ccc2"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "056",
+    "family": 4,
+    "parent_id": "27022b7ce5a08222f1fe7640b836f122536da69c893203b21792df27e23f9e49",
+    "macro_id": "07234fa8007a1c560a04406650af375fb9bcd90cdfbc07218e9ee470b0279afd",
+    "archive_sha256": "718397f74a61709a9c501abcb43f191e0076e59b54943f77bc3444473922bfae"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "057",
+    "family": 6,
+    "parent_id": "0876b8f78f4aef70dce71aba5c617e038a583005b0dd02c4f707b99411880bec",
+    "macro_id": "252457853c608d1568f0a132472fa7bbc060db17e1c5be63514011399a0c0291",
+    "archive_sha256": "80a229d5978e07ddcb5f9f73c133a42acdaa328c5564619aed043875dfab9372"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "058",
+    "family": 4,
+    "parent_id": "02ef20f1805b213f4764cfb4d13c3a1cdb34b840e5c26ec59a045d50fcf9fa0b",
+    "macro_id": "515cce594fd965097c4ad567f7439187199032900acc361414352d1c1770a7e8",
+    "archive_sha256": "ca5093bc9cff3cd89a87c5e30fc54f2d9f4bcab0801036e722bb8fb457cc5e5d"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "059",
+    "family": 6,
+    "parent_id": "09dfe393ef5c6997b90bcf1511d66d3bda99e1ff4e115b15cf318ccc1a449598",
+    "macro_id": "1a7ab08e02b75d3d16e11f30d0d04ca339b7cf35d80d002efa0f34e15b441c3a",
+    "archive_sha256": "63479e7a0ad02768b90227d6c1779896e901c593e91911e0c94a41ff9b280316"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "060",
+    "family": 4,
+    "parent_id": "09ff69e1e4b9d6ed0556df111795b0a2062e0087d6e496c7be562c559f0a598f",
+    "macro_id": "2376d3114f0bba26d08a9a2465b2cc77190f0d5753e53ce255e1516bccd04c25",
+    "archive_sha256": "c774c2bd54229f0ae0c1afdf514572c016de8b8ec110e87626b10eb2230bfc7e"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "061",
+    "family": 6,
+    "parent_id": "0051a73f75abd7a3b0c5ffc2861875667573461f70c690307f2fb7ca37b4d060",
+    "macro_id": "28082848c1802841c94c1ce4c4c6c37deb35db7589791c601432ced2c47b21b1",
+    "archive_sha256": "06709cc47f24a2ede12b163e6d1b045023670187c051f035556ecbd4932b0bc3"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "062",
+    "family": 4,
+    "parent_id": "179f5e338dca6542878c2c7e75db7355e0976e5c542037da789d8fd6db1e442a",
+    "macro_id": "05cd176da5793ea5d6a5d64100cd520cce97608e40fb0e7c5e7a55a5a2941d30",
+    "archive_sha256": "8bb5834e2a294234e8f9a349ddceeed6f4856ad638fbc1424eec48526b0eb157"
+  },
+  {
+    "cohort": "historic",
+    "case_id": "063",
+    "family": 6,
+    "parent_id": "06dcea29c925f9c3c27327cd47116cf24b5cc47f3d76bffc461459027e724982",
+    "macro_id": "11ce18ca69fc1a70b1d38f9603f2ed0ce238328e1c1044efb14ebb95c82b012d",
+    "archive_sha256": "5c5ec29323feadb6c2fda0ff84105c5606db1fd8d0aab42049906f0e090ab197"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "000",
+    "family": 4,
+    "parent_id": "35b20692eb1688c7f217f93784a10c14c2b734270b7fb701b2a4d98eb3f1d56c",
+    "macro_id": "0aa7294eb513df51e16d870d74e4cfa253b5bf0ec10041b36dc6fa97044fc973",
+    "archive_sha256": "5d6c0a2dad500260896d4674ef6e95d27d951470745518c655e664c754a6b431"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "001",
+    "family": 6,
+    "parent_id": "11e7e5fa07b15044de334cee43e3d6a5f2cb72011425921fc962bb7d18b54175",
+    "macro_id": "2941efd52f7318820c0fa8dfbb653a5607d03962851a7e9e2232d4ae237bca56",
+    "archive_sha256": "fad63c4ce32bd1a060ecb25bfdc2c4fa187ae536586b37ed04355d6d025ec516"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "002",
+    "family": 4,
+    "parent_id": "073e87f04753ccf78c6747baf5e6ed2b69b72aa14dc2a312a775fc27a2ee53c1",
+    "macro_id": "007cba85b26cbf9b29e3d2fef814c3c92c9b174ccaa82f7743deed070d9288b5",
+    "archive_sha256": "442e31ce9cec212cf149e6a317d0bc114baadd57c0c02b889b1597304d0e2404"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "003",
+    "family": 6,
+    "parent_id": "09eb278a1bb777e07a3df7c4a96de57ce3abc32d26d78a62a14d63eb63d43a0c",
+    "macro_id": "2d15c93bc62f84810dc52a289c555a1cf714ec78b1069dbc2ce2a50e2ee0f0c6",
+    "archive_sha256": "2ed55fe6e0818ec08c7f1be74e234b732147aed7fe2df56f2a5c8d7cb734bdf4"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "004",
+    "family": 4,
+    "parent_id": "03010a4eaa1dc5f34271fb62777af94a2b05cf905f6ea39b36941537d2b3d0ae",
+    "macro_id": "4d039bce03721007f19847b00467e3458ede8c567f303b051883ac965ad38887",
+    "archive_sha256": "727748e0a4c23b1ebd6c8df8bac1652a41509c65b7372282fe47dd9f5b634f96"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "005",
+    "family": 6,
+    "parent_id": "2467c6d4a0f06022a2d50d339e46098eced4bac256f42fb029c720f7904cf8c0",
+    "macro_id": "09a8de28d4659ebd2960d36572c80b587280aabac9b00d262c5ca03b12147079",
+    "archive_sha256": "ea61dc02c1147e075d55fc19b999e40e9d79d98a998ac4bf9353370d64c82df2"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "006",
+    "family": 4,
+    "parent_id": "040a7c981f28a64169033425b66965c1b2b710714302e12d579e65b6405f68e6",
+    "macro_id": "b9ba830e1c5f939c38bac3f865508572226842d24e0fd5463eb5c0d57d195cb6",
+    "archive_sha256": "f904ee0188eaa873ad6eba3bcc824213000f1cdc3abea4f29119c78f7d445ce9"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "007",
+    "family": 6,
+    "parent_id": "185ea77127c94420625079f50c36106c35c0b2984932578ea197c4a557e82ae4",
+    "macro_id": "45d74efd74debaab29d95b77b1349902db4b038eaeb56576aacf59b3c53a6866",
+    "archive_sha256": "b648e091fde85bbda0aa06d45c97b8ee62cd51f84d0b240fe94be5f52505670f"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "008",
+    "family": 4,
+    "parent_id": "259126ab11d5824055c95ddecae694fedd951a837a2cf1eaff11390ec9319589",
+    "macro_id": "08d329640fcceda16230bc5a465be8f0b23cb92307c8817c4e8d54b66bce13d8",
+    "archive_sha256": "a9f4f88088e770184d53ad63db4cb40dd8ddce22ce6b294a30934432bda99347"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "009",
+    "family": 6,
+    "parent_id": "0e6080383d8f6560b2da7bf1e6f26127089bc78f0ffb412b3c36c96e54d761e9",
+    "macro_id": "29c9a2072b27e397e23033489518938fdc2d53275cba2f51de7d706aba94d285",
+    "archive_sha256": "838add9579467d14585f9ebd9681d24d9566a8755a4e0773a3ce028e4175547e"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "010",
+    "family": 4,
+    "parent_id": "0e26fc48f566fe0b8790567600482c03e80860cbb389b0cb171a7b26e520f362",
+    "macro_id": "02166a028213666031c88d48f9774054d4ffaefc0faa5b191dd08437de297c0f",
+    "archive_sha256": "5bd31cf387fd785490f1d5092f0b153c37a506cd272d242ceda70b2898e4eb9e"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "011",
+    "family": 6,
+    "parent_id": "078699a36ee48e8a1abbc09e2a49f977c5b2a2f924b3bcd26e4851fc3894f2de",
+    "macro_id": "160d0e1fae8bc0ed0231018d0abfe57ca4200ab03ae9dc7b32470102aa52cd59",
+    "archive_sha256": "ba2f1a72a324478855fd4c2420393d61dd073da8d75987c8019ac10904c2e8a1"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "012",
+    "family": 4,
+    "parent_id": "1391f931cdc092bbfc62679a4f15a0c60eed370e668b7cc371271be5aaa2e5a2",
+    "macro_id": "0a5f2c23d52400dbcaa3fbae7e60b17de95474d6a93e90261884d20402e3ffe5",
+    "archive_sha256": "8b9c2356fb41095184802316f689b33a50da86f0b657da7dd6f6aa51b7de63b3"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "013",
+    "family": 6,
+    "parent_id": "0484b2e92afff6f29709671e54254c7690e713e842c50cbbb90a84d7cc5dc3de",
+    "macro_id": "20547bbd8caea7aa1b3870fc93ace8be2cf7840f5e0b51bcc4bf3160e4b6d04d",
+    "archive_sha256": "fa340a04a2ba2847716a10088da3da2f76597b727ff90ab8a59c45a8d585aa17"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "014",
+    "family": 4,
+    "parent_id": "171cf25ff6b615f851daa2c9ada6c36ec5cd3cc1ef7c2c4c56ff49a472a94df9",
+    "macro_id": "08345077fb28330cb2449b3896b0275ddc94def380c0e8e5e0b908a10291fcd3",
+    "archive_sha256": "b6c619ed5394c9950c0a0da42c9724c5c9f05d26e094e10ed35905956b562b70"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "015",
+    "family": 6,
+    "parent_id": "29e82dabe6151e8aadad3df32d742b4ebd060c13fa9cb25bf0c300e8d42d6a00",
+    "macro_id": "02041f9f77cf361a77a6490294058b2812b120ca6beb79ae76310b762228d66f",
+    "archive_sha256": "918182e038c70919bed76eb408c0d6811cc9d60dab435ae3cbf4d91005914928"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "016",
+    "family": 4,
+    "parent_id": "0a5b6921697fe6a2adec4735993ab78027b3b97ccbe07d4f6f56211db95ee349",
+    "macro_id": "109f28ef98d08bd4325b77175347e02d3eef125964d5678d9349e902c688da5b",
+    "archive_sha256": "17e0af09ddaea1422284195f05692e0bce2f129b71748b7d92266f03a7944871"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "017",
+    "family": 6,
+    "parent_id": "05e71d1da71a89c9d4ccbee92435a3d290d2023bb7dfa81105a1e47667492b89",
+    "macro_id": "058a8057898b0d7b877c8629dd85c08d4687a428a82ec2210ce78243a3851a64",
+    "archive_sha256": "c5468e7e3796e2b8a795689c9faf5db2d7c39000bcedf846afd2c00412be19de"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "018",
+    "family": 4,
+    "parent_id": "0676b85bc662b31be1d28ac471e6da55977e208a080c91438296eb80b2cb43c5",
+    "macro_id": "0b1a34f7f76f536475430067893600a4a7f088712c638cc1eb3c636e793938ac",
+    "archive_sha256": "d5ab03540abd0ae81234a9488bac19055a96566a9486906f62dcfc8a6b3f3191"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "019",
+    "family": 6,
+    "parent_id": "0ed761230e7f27a69afee5f8252de6f7fcc838385870f51d553f5c1ce1f299b4",
+    "macro_id": "365237a7b312e8cb2be3aa0921b0b9735b18684b7d9e101462f8782e332e550d",
+    "archive_sha256": "26ef775e8c148b3fd41969c71abb8f66e30bd827e835c02125282acb58c965e8"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "020",
+    "family": 4,
+    "parent_id": "1769de68f1bcbc7a3dcfe7fdcc746f37183a96bdbc2b4c8a7ee57ac047fdb3a2",
+    "macro_id": "01979b1f1c0ef0bcc976eefb556ac827e932522d3e574f5d39095cf057e35168",
+    "archive_sha256": "da0248f8f9fd9860200fa83117a86ada0fdbfb578ce072e857528ca44be775f4"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "021",
+    "family": 6,
+    "parent_id": "0f85656154206d9ffbd9e61a4bd35dc07422b3650cc414ba2abd73ec58ef4d41",
+    "macro_id": "24b54bc8dd01bb2f39a0c1fa8d41ce54e19762c24545f7d8f2b52ca5f4cee8e7",
+    "archive_sha256": "e0036819feaef2255e770e3f205527bb59736d595c89c71e500d66cc37df05fa"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "022",
+    "family": 4,
+    "parent_id": "0a555f93ee29894a1aea5dfb190d8d5176915ff8b4330b912821ba4caeb0f008",
+    "macro_id": "025fa16f4e0c1f383d3f4964a2c36c6866cb2f769b281e951dd13af931ccb0a3",
+    "archive_sha256": "2c869670aa40cd7041072021f0e12e226afb73f52f125afabbe16bf39f9d50df"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "023",
+    "family": 6,
+    "parent_id": "0351a4d6cf89d8d08b58a39b8adbc2b6ec3e403067041ded7a4eb3b71ecf3bf9",
+    "macro_id": "06bca18a3f80491bdefc506ac2d505d7b10d520f143dc1ece952b19b3684f646",
+    "archive_sha256": "281ead091155a8dc7c3d9199c0ab5f30831053c30b1b2780de12ee6374e0d94c"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "024",
+    "family": 4,
+    "parent_id": "02daa5d5ce555754149980171f01fc09a0d295c7488789f4fa68a0f97e5d1758",
+    "macro_id": "03fb67aa5c1673600fcfd74254d6a870f52670b56dbb3708bd6c735760d0d36e",
+    "archive_sha256": "efe5201ede662eefbaed07f8fbcc7e4ccc6358379ac5cf8e82264e8d507d188c"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "025",
+    "family": 6,
+    "parent_id": "0b4dabfa7f87a18e7cf5533cfecca318c6f914b4b876bc3fde698d7a21dbd7c0",
+    "macro_id": "297a74bad21c7b3bf17b648eb03e945b6bc63fe3c3c72b6aaab9ced7e096ee0b",
+    "archive_sha256": "cfa116bc9b72cb775b620473b06e6ce486aee17ef4ffd46e494c8fa090d7671f"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "026",
+    "family": 4,
+    "parent_id": "021c08ed832b43a78bc583d89dc0236323d4c87652751e69f22357e35031a05c",
+    "macro_id": "005aa52c8c6142f2cd4360eb092d492ed854f300ac7df2b2fb4a4237a09fe4b5",
+    "archive_sha256": "ee1c54c72ed25ff341ae58d83a1031d58b88fdcd70c928db27f5272913bd79b2"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "027",
+    "family": 6,
+    "parent_id": "22254efcf78893bc665a46e95472bd8ad688c8ecabd3f82ef853e77dd59aeea4",
+    "macro_id": "4865f140210b44b6455dcb26a9153d04f158f4d9bc70c2746422c31b358c83e3",
+    "archive_sha256": "cc191c16792744ac13924a5112939edd7150b8a0f37071e4a954dcf1005c6ac9"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "028",
+    "family": 4,
+    "parent_id": "0feb1293992f3642a699cf6118400ceb3287cb561fd5d872ee4fc72bfe795d42",
+    "macro_id": "103088d8e19db1d9753799c6cf86a82ca16167fe4c0bdb40d312bed240d4bbca",
+    "archive_sha256": "221f6d3d19061f1cdbc75e0977b31a54e536465f14b10185002722a82f084684"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "029",
+    "family": 6,
+    "parent_id": "07deeb1497782d3f9c18aa864ec7e379f52776a2a8bae886936b437748c38956",
+    "macro_id": "02a7b1736e18d6e5389a9c6c674e4a33d944b91f10006f6da37cf13b9905ee02",
+    "archive_sha256": "98fbfb518dbd9dc06310264f01b7d0a2c7f9bb2f231884302c8893727484b74f"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "030",
+    "family": 4,
+    "parent_id": "0245978714d903082c8a7c0dcadf9bed5bb3ed722da2a1a95771a7cfe83cf4f4",
+    "macro_id": "1fd82326e55da71122592402730090d4b036c28175b9c6f79aaa6baa4c910743",
+    "archive_sha256": "ade790d1a31e598ab1c24040a88028e5f20c1ad3291534cc10942576accba94e"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "031",
+    "family": 6,
+    "parent_id": "066b7593eb89e73fa2769a82b0faddd7066a5133bfa0bdc741978cd528bc2a93",
+    "macro_id": "12c4c7e257ca4abd972f2d60f6a8393074badda26f8ca010051fae8bbfca394d",
+    "archive_sha256": "5bcaaa2bdc0b71f09e9308f1c708c7d619ebfbab5a85b79082e26c5adbf0352c"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "032",
+    "family": 4,
+    "parent_id": "193c5fd43ddedfb69ef3ffa46b799a33c33c335b211bd22c45917ef411888c95",
+    "macro_id": "0021b650adb255c381a7652e4f31b2a2e86f1d059eff6f12936880588f28dc75",
+    "archive_sha256": "d39029d510eb13781291e47859b59b43917d8dadef83f5201101a9ad4b372bb8"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "033",
+    "family": 6,
+    "parent_id": "02ab107c58cef22862b002e5a1cef322c87fea20d9f5cd4bef6971cb4d1a01dd",
+    "macro_id": "0644511fe7adf47df4df32969aeec9b2440a17721ab656aab12d0871c1de0773",
+    "archive_sha256": "388cd2ae6cc593dc1ea2b640fb37b7e6dc0fa443facd57626c2ebe5252d2e00d"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "034",
+    "family": 4,
+    "parent_id": "0351d626fb48435f794da8fa7a26c6d07a95858ee99ec08e2ecef121a32c4aa9",
+    "macro_id": "07ef8921d60a48ae072c5941736487a0fada80595b4742ae240365e485fd2189",
+    "archive_sha256": "75b23dbf9ccb5bb26c6ab616545c772af5b95ef52ca7bbda1a1849425704da14"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "035",
+    "family": 6,
+    "parent_id": "0d258ee6096dabd768b1f4c2b6aee00fac5da1704427ec5737604a5133adeb05",
+    "macro_id": "1800f3ae8b047c9035f5cc4ab29fac85fd08c9a4c1bbc01759a38b254c01c4fb",
+    "archive_sha256": "4fe45d563add8c0db0575a4d068d3cc1e83c60983c0c0cc785eecbf17f4045f7"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "036",
+    "family": 4,
+    "parent_id": "189a9ab0e915a8d21b6324f6d9f94824a7f8540d396ea97c4a601dff28cb6ce8",
+    "macro_id": "1a5ab9cbb219e4c9ab26159a0d8d6014b0ea994d6c208b93166f5c920928ce4e",
+    "archive_sha256": "a7f58b7d24aab49eb697eeeff37a490c813ba975a8dea9550eade4f2c0e800de"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "037",
+    "family": 6,
+    "parent_id": "023e7d69718dfb4d7ca0515fce969a58e8f437478b8de5e9d04a34545438d0a1",
+    "macro_id": "4290dbd1cd7d9a9979f6d58ba7da18c2a076c8a903f0b5897df6be824e3a3cfe",
+    "archive_sha256": "aa27e4a02ea4c29b291abbb6ba6a0947d445d94b4ed29eddae303aaca0ae8803"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "038",
+    "family": 4,
+    "parent_id": "0b1fc05260981a08833185c84c6b071b0575ba6f052651ed0e5ae12f3d597788",
+    "macro_id": "20f67479238f601c569503b4dfe0ad00f076efba8d1e50dc783e66d2391f4aa2",
+    "archive_sha256": "660263ca285e6d98e4b6c86146deb3c66ae4e753ac6b136b2c8b111d5a5fa7d0"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "039",
+    "family": 6,
+    "parent_id": "0012c590728fe3af8db068f50da606a2ed645ee4aa5e452762260d49778bbb4f",
+    "macro_id": "1320130529d4b84f7de41705c6271d4a63148c8b98712bcf71437b4fef7d3299",
+    "archive_sha256": "49596340bbcd7293ee053ba31c028dced9b1a71ced689564276b53ca65e0af7b"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "040",
+    "family": 4,
+    "parent_id": "11aaf3bff1b265363131f363c8d99a1bf22cd260dbf1edf8874f5338b6263434",
+    "macro_id": "21b01e989df2f3427a5f1a14742d277718c15a4a2adc5b878456cd52ee6d4fd4",
+    "archive_sha256": "fe9af46872d5f03ec03304e3861d3f040934b452874341e2fcbe5728fe6797d8"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "041",
+    "family": 6,
+    "parent_id": "0d0bede78ba561574dbff3cba2de5aa612f0fbdc543a1d72ce6ae8742e00abb7",
+    "macro_id": "1661aee0082e58f97b8cf8befe30c2a8b5058b95b212e7f6a75be56f873a73d5",
+    "archive_sha256": "6c5f5fc7f6a5f62463049735fd27ec45728ff41619ece504f14656a91cff108f"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "042",
+    "family": 4,
+    "parent_id": "07525f9955d4b0987d234d1d7ac659ebf145eba9ed6e8235ca4936f7c459c693",
+    "macro_id": "25b2be7c416364c3028e8078a162fa13da835792b930c48261bee065596469c1",
+    "archive_sha256": "0716ba747a974efb02ca9358d9f195a9ea51668a24c9fd126a7b108babf6e92c"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "043",
+    "family": 6,
+    "parent_id": "0e1a9f3f488e3c83b4eebb6967e5c9493834cee84f32486e8140666e89e1742a",
+    "macro_id": "04c3d7e4233b8fbd3fafcb3f19d33dcb673ad7d94d32a4dd772202c26307028d",
+    "archive_sha256": "beec20fdf1fdc13488331074f640a81cd1b93f23602f557e1f2d14daff8e0f8a"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "044",
+    "family": 4,
+    "parent_id": "003ab55f7fcb09e37b12f7ed45f1732aa04407fcf2a342664706694bc1a868d2",
+    "macro_id": "1011c4ba151ff5be43d9ab751238fbbe6f9c11e3101da72003f4e1fcf503a08a",
+    "archive_sha256": "810d280d43adb655645f1bf38b7951517fe92a126e22dbabae109b9a2684475b"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "045",
+    "family": 6,
+    "parent_id": "20c7a2685fe503cb5c4b53f379586f5efebbed0a6a5d986b3b5cc7d58f01b808",
+    "macro_id": "25b68c22fb29f18d55a18214b5f4ef79972d8bdb4bed9cee7e75c03c247c893d",
+    "archive_sha256": "4af1d919a20f799e3d479170979a2047b0491b6838dd508e74a1b4cfbe8ab5c5"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "046",
+    "family": 4,
+    "parent_id": "0e88558e2cd16caa378e9fe6139a5944e0ce07e9172c672ff580253919042468",
+    "macro_id": "2cef1e8b02da9db3adaabe67480295ce96d35559b996c07e7555c2e6ae6868f9",
+    "archive_sha256": "fe2cf56cce68bd872474ec421e9feae9d1dce4a005b644412d92e8aeee1991eb"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "047",
+    "family": 6,
+    "parent_id": "02aa3d0a8c6058b6af95e122ffde664fa0862ba7f2f8ff83ce74b1af114463b9",
+    "macro_id": "00629ed39d8b28362d2fea45a0894d88dd54cae9b2dee7790b4b56dba9b1ad2a",
+    "archive_sha256": "cf59ba33dc3718a277e930246342e2d12db9c7e8108a10b1dec402afb0cdb53e"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "048",
+    "family": 4,
+    "parent_id": "027b99068811c904f9ce8fd072b200f51cfd2a8118138f06da08aa5c8a5d41d2",
+    "macro_id": "05fee99943eca5ddd28c657871de8281d53b1e07ca7fe0010be264680ef96b30",
+    "archive_sha256": "c924f84ba243d1203f32b461537e242fb47bdb4e047e391e039989774c8c055a"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "049",
+    "family": 6,
+    "parent_id": "00f59e74dba6ac1a185fdfe7da576baefebfe823c485f902a73e0146d76fefb7",
+    "macro_id": "0a0562cc315a905ed7c5aaaf473dd0559538949ada3870439e51e3a1081886ef",
+    "archive_sha256": "7bacb660d8f04bd8283539715218ab6664ec3a25ab7d14f23df58c1a4f5b8290"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "050",
+    "family": 4,
+    "parent_id": "004a58b78ec829e4a513fb4a5d465ef6800e528a999d6c1d03cd33953570a77d",
+    "macro_id": "2926ef32867299688c5e8e42849fdd5d7009bd513c8351e6cf01e0243a790b97",
+    "archive_sha256": "ddc225a22195494b6c4eae09014c189c9ac38d6761c1eba5a6c3d5f12541bd29"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "051",
+    "family": 6,
+    "parent_id": "054a1879ee0d2b8c45fe1b825bf8690f5ec8376160bdea962b97331c8a8a7429",
+    "macro_id": "37ca53db2750c16324186e7c9674aed3ae1b5aa24019ea8f5a99c4637ff43c3b",
+    "archive_sha256": "27d805799045a59f4f3db114149cb034371b78c46636402602f4e56d8b74d307"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "052",
+    "family": 4,
+    "parent_id": "0ca2e8f20ddd0e1fc398b11018d7f31e5a199807f47f88db82f1fef587339d37",
+    "macro_id": "023e89b7c0822fef40fabb3657349b27ff94d250695098725f5a4591ef96f8d2",
+    "archive_sha256": "5148cf423cf410a8fa92104a0d9fc172291d4d7f6cc550c75ecf21253e53fbaf"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "053",
+    "family": 6,
+    "parent_id": "02a53cf87315e0a84c9ad2e46c5e2193cc951cbade7344c62dfef79fe7b49750",
+    "macro_id": "1f02b98c1dba8a9bc6ed5627371804699cbc2432471483d5d80b42064d67e170",
+    "archive_sha256": "8a066cbe56f8c62a8d22a6df9264b5ff08f3be0e9fa06a520e86c95500456dc9"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "054",
+    "family": 4,
+    "parent_id": "016f419b884f07cf0992e1289491d2d67a5d6b9be9867bb8311bd892a603f859",
+    "macro_id": "02182ded0be7f138474780ad2459cc9b20d9fb0de4c0d9828bcaca701d453230",
+    "archive_sha256": "9f543705cd74a0c765f054b018fdf5f4a1e94f96599907d1e74ea8fb093d9859"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "055",
+    "family": 6,
+    "parent_id": "02794cc503eabe353f506281c5518f2f826d30e6c6e411fea483310f2d818b34",
+    "macro_id": "125607525ad1421ba5533a6211167ebf0a7261fa2762b980b73140cb3f2ba82c",
+    "archive_sha256": "ebffd2549e384e7e897ce07b8c97c1d9513dbf849c7cba3565ae51d73d47a9d8"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "056",
+    "family": 4,
+    "parent_id": "14db93d1156203366c37e04f19793b936f4b8cba3560e903803f43b0c633a016",
+    "macro_id": "00d42503ebc746c719e76b39bb9cb24ba1c88eb0c14e086d472a556869809712",
+    "archive_sha256": "2c93cf52acdfbf16b81cc365af9964af27f3ee59c4e19720b6f99066b1f8b708"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "057",
+    "family": 6,
+    "parent_id": "06bc6a656f866383f48348de89f2d265560462cc7c6a39f20d912a55192bb974",
+    "macro_id": "084ae388ab17a1a8ebfe72736390c401039a947f6808c3f7fbd69c2818971934",
+    "archive_sha256": "09857cbfe5b42525a62203aa27561ce83c755ce27ba11b26cd439dbd78a24c5d"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "058",
+    "family": 4,
+    "parent_id": "0213fba3c287d8e12835dc0fe8bf9dffe7a7f227f7515be8dc121549129ef518",
+    "macro_id": "02be0b0eb1e35eb5eca500241c110b4dccebf501b9e10a928bada9ec7056d270",
+    "archive_sha256": "bcd88b7d92668766a575517e043053926a6d4fb3377149132201f98fafb935a7"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "059",
+    "family": 6,
+    "parent_id": "07be9fb59ee12364b1bd6de5210c637b3d7ca540f8e83717180ef93be198fc3e",
+    "macro_id": "161df784eb87d0a50c0f16bdc46b0e65ffeafca7be12b6bd2244f0fe54534d04",
+    "archive_sha256": "15f44c80131590ccca8e08aa01e5d7ccadb5be402ff88e8b1028a76851f30be6"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "060",
+    "family": 4,
+    "parent_id": "0146883a491bfbe70cb6977e165b5126f825fdb0a25719acdcffe5d0e900302d",
+    "macro_id": "05291a187907b6a3cd09456cd5bdb764b3709e356d01aef4971a16e9fdca722c",
+    "archive_sha256": "356f7699e29593c6885bb01c92763044bf62485e3bf037248650ac67ba207d8a"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "061",
+    "family": 6,
+    "parent_id": "0781037aec0639332c052fbfbb60c4dfc968c8059bcc61e02ebcc24f120fae89",
+    "macro_id": "113bf472eea065daf6961fc97a6e24d15f12893cccd9c88997ceeacd400bfe98",
+    "archive_sha256": "a6e5e0647e7543314e252ea571bb09608d6c5fad3883f621655ac1090af24e51"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "062",
+    "family": 4,
+    "parent_id": "4efe3330b49f687f0e9af5d5904f3919c90f1b1a4bb917679616ec1681fd4cff",
+    "macro_id": "08e7d2998373875951ab5c556a8883da1ed67a76a541db70ccdf1c9969cbe70c",
+    "archive_sha256": "7feb16dc7318a06f62793c70d4d97a39b782f8787d782b3e16832b65f0b3e2c2"
+  },
+  {
+    "cohort": "blind64",
+    "case_id": "063",
+    "family": 6,
+    "parent_id": "065e041015824bca7631782aaa76970fbee61fa36cbc1d9510e3e4395a22c200",
+    "macro_id": "09701d607b30cab3fb58c540558b82bd501139782e1c9382ff8650fa9b132378",
+    "archive_sha256": "5724ceea8da7b648c57770cd81c9134bbdf5bfb05dd59b371b6d9734cb9a8371"
+  }
+]
