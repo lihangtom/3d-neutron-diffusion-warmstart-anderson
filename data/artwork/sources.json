@@ -1,0 +1,146 @@
+{
+  "paired_scale.csv": {
+    "path": "physics/paired_scale.csv",
+    "sha256": "fb1a10b7d3b5cb5f4076381a68b3ed9db4cab6e39dbb883ee8c89a04509ed5a2",
+    "rule": "byte-for-byte",
+    "staged_sha256": "fb1a10b7d3b5cb5f4076381a68b3ed9db4cab6e39dbb883ee8c89a04509ed5a2"
+  },
+  "archival_2d.json": {
+    "path": "audit/archival_2d.json",
+    "sha256": "58d0aabf4dc10de2dfd0cb02305a31357958fd103d5837f33b09e52bca0b12ef",
+    "rule": "byte-for-byte",
+    "staged_sha256": "58d0aabf4dc10de2dfd0cb02305a31357958fd103d5837f33b09e52bca0b12ef"
+  },
+  "ranking.csv": {
+    "path": "analysis/ranking.csv",
+    "sha256": "7ecc9dd99d06ad9631845748e2537d53d80de4ea13c33951025e6fede8579aa8",
+    "rule": "byte-for-byte",
+    "staged_sha256": "7ecc9dd99d06ad9631845748e2537d53d80de4ea13c33951025e6fede8579aa8"
+  },
+  "lu.csv": {
+    "path": "benchmark/results/lu.csv",
+    "sha256": "4557ee637d197792879f69663ab085146853b1ca41f8cde7c9454e4e00ead96e",
+    "rule": "byte-for-byte",
+    "staged_sha256": "4557ee637d197792879f69663ab085146853b1ca41f8cde7c9454e4e00ead96e"
+  },
+  "scores.csv": {
+    "path": "round2_slowmode_fno/results/scores.csv",
+    "sha256": "3f4772b5a0488697e838cddec9d0c5d84a0ad3caceca5d1591f9848c180775d1",
+    "rule": "byte-for-byte",
+    "staged_sha256": "3f4772b5a0488697e838cddec9d0c5d84a0ad3caceca5d1591f9848c180775d1"
+  },
+  "subspace_summary.csv": {
+    "path": "round3_subspace_fno/results/gate1_summary.csv",
+    "sha256": "9d0d9fa0d4a38e38f135f85f590de47574a0a6b4ff6ef2e7b6e0cea762a3b758",
+    "rule": "byte-for-byte",
+    "staged_sha256": "9d0d9fa0d4a38e38f135f85f590de47574a0a6b4ff6ef2e7b6e0cea762a3b758"
+  },
+  "layout_4x4.npz": {
+    "path": "round2_slowmode_fno/data/blind_round2/000.npz",
+    "sha256": "5d6c0a2dad500260896d4674ef6e95d27d951470745518c655e664c754a6b431",
+    "rule": "byte-for-byte",
+    "staged_sha256": "5d6c0a2dad500260896d4674ef6e95d27d951470745518c655e664c754a6b431"
+  },
+  "layout_6x6.npz": {
+    "path": "round2_slowmode_fno/data/blind_round2/001.npz",
+    "sha256": "fad63c4ce32bd1a060ecb25bfdc2c4fa187ae536586b37ed04355d6d025ec516",
+    "rule": "byte-for-byte",
+    "staged_sha256": "fad63c4ce32bd1a060ecb25bfdc2c4fa187ae536586b37ed04355d6d025ec516"
+  },
+  "gate2_trajectories.csv": {
+    "path": "round3_subspace_fno/results/gate2_trajectories.csv",
+    "sha256": "0e7a1a322af4eb8ea81b6a0c608fb468cd3bc4486bb903a2fcb32c1c72794b13",
+    "rule": "All stored rows for validation layout 000, preserving columns",
+    "staged_sha256": "83903c03e0477249ea0399e00d6b88ae1b9b4d91788aa071bfabc11bcbed63dd"
+  },
+  "gate3_trajectories.csv": {
+    "path": "round3_subspace_fno/results/gate3_trajectories.csv",
+    "sha256": "a120ce9d20381df94e14eb085589050a85bf18e260a2564850279592d6f166f1",
+    "rule": "All stored rows for validation layout 000, preserving columns",
+    "staged_sha256": "7ecf8bd03ff829ed9b243176db5a7263146ead13b28b4402cf615a855e970eeb"
+  },
+  "../confirmation_blind_tolerance_profile.csv": {
+    "path": "round7_eaai_final/github_release/data/confirmation_blind_tolerance_profile.csv",
+    "sha256": "d138171c50e3cbc5d589a890992f0690e8fbc1cdbe043dedbdf256b5d3e7c4e6",
+    "rule": "byte-for-byte",
+    "staged_sha256": "d138171c50e3cbc5d589a890992f0690e8fbc1cdbe043dedbdf256b5d3e7c4e6"
+  },
+  "../confirmation_blind_timing_summary.csv": {
+    "path": "round7_eaai_final/github_release/data/confirmation_blind_timing_summary.csv",
+    "sha256": "2d4bab93775d092b829271c9c980c9d2792a57ee21b5ce6cdb64b02cbb9569b1",
+    "rule": "byte-for-byte",
+    "staged_sha256": "2d4bab93775d092b829271c9c980c9d2792a57ee21b5ce6cdb64b02cbb9569b1"
+  },
+  "../confirmation_blind_timing.csv": {
+    "path": "round7_eaai_final/github_release/data/confirmation_blind_timing.csv",
+    "sha256": "9ec6fc2209df59e683e3d5d7ed1d810cb5d6f0a92cb38d3a80ccb1acc18e3370",
+    "rule": "byte-for-byte",
+    "staged_sha256": "9ec6fc2209df59e683e3d5d7ed1d810cb5d6f0a92cb38d3a80ccb1acc18e3370"
+  },
+  "../ood_paired.csv": {
+    "path": "round7_eaai_final/github_release/data/ood_paired.csv",
+    "sha256": "4228ac4852c01c2c842d7aa281ec2b4256004fb78036c20c22866462a58f0725",
+    "rule": "byte-for-byte",
+    "staged_sha256": "4228ac4852c01c2c842d7aa281ec2b4256004fb78036c20c22866462a58f0725"
+  },
+  "../ood_timing.csv": {
+    "path": "round7_eaai_final/github_release/data/ood_timing.csv",
+    "sha256": "5b2662be5faa576cc51303793a29f675de4e15f2d6deeb9f80b3686b611e8c8d",
+    "rule": "byte-for-byte",
+    "staged_sha256": "5b2662be5faa576cc51303793a29f675de4e15f2d6deeb9f80b3686b611e8c8d"
+  },
+  "../blind_summary.csv": {
+    "path": "round7_eaai_final/github_release/data/blind_summary.csv",
+    "sha256": "b83786ca990e180be91fff53e032c49df7042c24a90787dc6a90fb1c312ea98d",
+    "rule": "byte-for-byte",
+    "staged_sha256": "b83786ca990e180be91fff53e032c49df7042c24a90787dc6a90fb1c312ea98d"
+  },
+  "../blind_paired.csv": {
+    "path": "round7_eaai_final/github_release/data/blind_paired.csv",
+    "sha256": "2234bfee88e5e35298c7dead8a57bb7ea9c579d8dff1dbeb2e5f9e8756e6dd77",
+    "rule": "byte-for-byte",
+    "staged_sha256": "2234bfee88e5e35298c7dead8a57bb7ea9c579d8dff1dbeb2e5f9e8756e6dd77"
+  },
+  "../architecture_profile.csv": {
+    "path": "round7_eaai_final/github_release/data/architecture_profile.csv",
+    "sha256": "174556484313e2f60a608e683ea95289259a1a6000ed67e8c8a07a0eb0631772",
+    "rule": "byte-for-byte",
+    "staged_sha256": "174556484313e2f60a608e683ea95289259a1a6000ed67e8c8a07a0eb0631772"
+  },
+  "../iaea_official_h10.npz": {
+    "path": "round7_eaai_final/github_release/data/iaea_official_h10.npz",
+    "sha256": "68225373eca4e6c905ddd24593c11aa2495cbb5c0b9bbcd835f7ea803faec104",
+    "rule": "byte-for-byte",
+    "staged_sha256": "68225373eca4e6c905ddd24593c11aa2495cbb5c0b9bbcd835f7ea803faec104"
+  },
+  "../iaea_paired.csv": {
+    "path": "round7_eaai_final/github_release/data/iaea_paired.csv",
+    "sha256": "a94d5b7cfc811c688b405f00e7c0683b77bd41cdc4327d80aa295e457c4cb8f5",
+    "rule": "byte-for-byte",
+    "staged_sha256": "a94d5b7cfc811c688b405f00e7c0683b77bd41cdc4327d80aa295e457c4cb8f5"
+  },
+  "../iaea_summary.csv": {
+    "path": "round7_eaai_final/github_release/data/iaea_summary.csv",
+    "sha256": "cb014ac5c7c7a243f4b1ff4c96229537374627c63d27a1281c7052691d0e258e",
+    "rule": "byte-for-byte",
+    "staged_sha256": "cb014ac5c7c7a243f4b1ff4c96229537374627c63d27a1281c7052691d0e258e"
+  },
+  "../iaea_timing.csv": {
+    "path": "round7_eaai_final/github_release/data/iaea_timing.csv",
+    "sha256": "16188d39b1cb02bb099203d32cf0095beae7516d3ee730b38600a7a2c2d00894",
+    "rule": "byte-for-byte",
+    "staged_sha256": "16188d39b1cb02bb099203d32cf0095beae7516d3ee730b38600a7a2c2d00894"
+  },
+  "../iaea_corrected_metrics.csv": {
+    "path": "round7_eaai_final/github_release/data/iaea_corrected_metrics.csv",
+    "sha256": "b43ea63335c3ba373519b79f4dfa8e4492cfb4d923b51770a7ce048d18e94c64",
+    "rule": "byte-for-byte",
+    "staged_sha256": "b43ea63335c3ba373519b79f4dfa8e4492cfb4d923b51770a7ce048d18e94c64"
+  },
+  "../wielandt_matched_work.csv": {
+    "path": "round7_eaai_final/github_release/data/wielandt_matched_work.csv",
+    "sha256": "2c6551a650ad28025d6c033dc10f8187958f1986b41f342a7b499513fc198be3",
+    "rule": "byte-for-byte",
+    "staged_sha256": "2c6551a650ad28025d6c033dc10f8187958f1986b41f342a7b499513fc198be3"
+  }
+}

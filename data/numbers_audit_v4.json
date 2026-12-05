@@ -1,0 +1,6456 @@
+{
+  "figures": {
+    "labels": 190,
+    "mismatches": [],
+    "panel_counts": [
+      3,
+      4,
+      3,
+      3,
+      4,
+      4,
+      3,
+      4,
+      3,
+      4,
+      3
+    ],
+    "archived_source_files": 24,
+    "formats": "vector PDF, 300 dpi PNG, graphical abstract TIFF",
+    "figure_values": [
+      {
+        "figure": "Figure 1",
+        "quantity": "D2 parameters (k)",
+        "value": 508.592,
+        "format": ".0f",
+        "display": "509",
+        "file": "architecture_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 1",
+        "quantity": "D2 GFLOP",
+        "value": 1.0390122486094968,
+        "format": ".2f",
+        "display": "1.04",
+        "file": "architecture_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 1",
+        "quantity": "UNet3D parameters (k)",
+        "value": 543.822,
+        "format": ".0f",
+        "display": "544",
+        "file": "architecture_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 1",
+        "quantity": "UNet3D GFLOP",
+        "value": 1.012355712,
+        "format": ".2f",
+        "display": "1.01",
+        "file": "architecture_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "mean dominance 0",
+        "value": 0.5751042193926874,
+        "format": ".3f",
+        "display": "0.575",
+        "file": "paired_scale.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "mean dominance 1",
+        "value": 0.9827891154731938,
+        "format": ".3f",
+        "display": "0.983",
+        "file": "paired_scale.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "2D ranking (%)",
+        "value": 94.22715780623328,
+        "format": ".1f",
+        "display": "94.2",
+        "file": "archival_2d.json",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "3D ranking (%)",
+        "value": 51.98480596359495,
+        "format": ".1f",
+        "display": "52.0",
+        "file": "ranking.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "3D ranking lower (%)",
+        "value": 47.861340944832094,
+        "format": ".1f",
+        "display": "47.9",
+        "file": "ranking.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "3D ranking upper (%)",
+        "value": 56.09516424400138,
+        "format": ".1f",
+        "display": "56.1",
+        "file": "ranking.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "LU wall time Arnoldi/LU",
+        "value": 19.81914499999857,
+        "format": ".1f",
+        "display": "19.8",
+        "file": "lu.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "LU wall time PI/LU",
+        "value": 67.29229677500099,
+        "format": ".1f",
+        "display": "67.3",
+        "file": "lu.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "LU memory Arnoldi/LU",
+        "value": 1226.3271484375,
+        "format": ",.0f",
+        "display": "1,226",
+        "file": "lu.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 2",
+        "quantity": "LU memory PI/LU",
+        "value": 1226.375,
+        "format": ",.0f",
+        "display": "1,226",
+        "file": "lu.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 3",
+        "quantity": "uniform source_l2",
+        "value": 66.81400433041334,
+        "format": ".2f",
+        "display": "66.81",
+        "file": "scores.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 3",
+        "quantity": "Round1-ArmC source_l2",
+        "value": 22.475544125910062,
+        "format": ".2f",
+        "display": "22.48",
+        "file": "scores.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 3",
+        "quantity": "D2 source_l2",
+        "value": 2.216197275360887,
+        "format": ".2f",
+        "display": "2.22",
+        "file": "scores.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 3",
+        "quantity": "uniform mode2",
+        "value": 0.050521838303941406,
+        "format": ".4f",
+        "display": "0.0505",
+        "file": "scores.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 3",
+        "quantity": "Round1-ArmC mode2",
+        "value": 0.04820157942870644,
+        "format": ".4f",
+        "display": "0.0482",
+        "file": "scores.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 3",
+        "quantity": "D2 mode2",
+        "value": 0.0049863347783721335,
+        "format": ".4f",
+        "display": "0.0050",
+        "file": "scores.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 4",
+        "quantity": "Biorthogonal PG 15% nstop_equiv",
+        "value": 96.0625,
+        "format": ".0f",
+        "display": "96",
+        "file": "subspace_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 4",
+        "quantity": "Right-only LS 15% nstop_equiv",
+        "value": 366.4375,
+        "format": ".0f",
+        "display": "366",
+        "file": "subspace_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 4",
+        "quantity": "Biorthogonal PG 15% pcg_total",
+        "value": 3.640125,
+        "format": ".2f",
+        "display": "3.64",
+        "file": "subspace_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 4",
+        "quantity": "Right-only LS 15% pcg_total",
+        "value": 12.4806875,
+        "format": ".2f",
+        "display": "12.48",
+        "file": "subspace_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 5",
+        "quantity": "D2 / B0 steps at 0.001",
+        "value": 16.811608961303463,
+        "format": ".2f",
+        "display": "16.81",
+        "file": "confirmation_blind_tolerance_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 5",
+        "quantity": "D2 / B0 steps at 1e-08",
+        "value": 14.631150619757104,
+        "format": ".2f",
+        "display": "14.63",
+        "file": "confirmation_blind_tolerance_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 5",
+        "quantity": "D2 / B0 pcg at 0.001",
+        "value": 16.293922528585323,
+        "format": ".2f",
+        "display": "16.29",
+        "file": "confirmation_blind_tolerance_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 5",
+        "quantity": "D2 / B0 pcg at 1e-08",
+        "value": 13.765383171332028,
+        "format": ".2f",
+        "display": "13.77",
+        "file": "confirmation_blind_tolerance_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 5",
+        "quantity": "D2 / B3-Fast steps at 0.001",
+        "value": 3.268839103869654,
+        "format": ".2f",
+        "display": "3.27",
+        "file": "confirmation_blind_tolerance_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 5",
+        "quantity": "D2 / B3-Fast steps at 1e-08",
+        "value": 1.264680105170903,
+        "format": ".2f",
+        "display": "1.26",
+        "file": "confirmation_blind_tolerance_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 5",
+        "quantity": "D2 / B3-Fast pcg at 0.001",
+        "value": 3.3857464078970447,
+        "format": ".2f",
+        "display": "3.39",
+        "file": "confirmation_blind_tolerance_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 5",
+        "quantity": "D2 / B3-Fast pcg at 1e-08",
+        "value": 1.4210385167792037,
+        "format": ".2f",
+        "display": "1.42",
+        "file": "confirmation_blind_tolerance_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "B0 cpu ms",
+        "value": 4239.90628828125,
+        "format": ".0f",
+        "display": "4240",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "B1 cpu ms",
+        "value": 3530.00311875,
+        "format": ".0f",
+        "display": "3530",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "B3-Fast cpu ms",
+        "value": 501.54332109375,
+        "format": ".0f",
+        "display": "502",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "B1-AA-Fast cpu ms",
+        "value": 594.9820843750001,
+        "format": ".0f",
+        "display": "595",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2-Plain cpu ms",
+        "value": 3146.607402083333,
+        "format": ".0f",
+        "display": "3147",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "A2-AA-Matched cpu ms",
+        "value": 406.3870338541667,
+        "format": ".0f",
+        "display": "406",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "C2-AA-Matched cpu ms",
+        "value": 402.50336822916665,
+        "format": ".0f",
+        "display": "403",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2-AA-Matched cpu ms",
+        "value": 405.8194588541666,
+        "format": ".0f",
+        "display": "406",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs B0 cpu",
+        "value": 10.447764876165987,
+        "format": ".2f",
+        "display": "10.45",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs B1 cpu",
+        "value": 8.69845701513915,
+        "format": ".2f",
+        "display": "8.70",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs D2-Plain cpu",
+        "value": 7.753712478371035,
+        "format": ".2f",
+        "display": "7.75",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs B3-Fast cpu",
+        "value": 1.2358779505296769,
+        "format": ".2f",
+        "display": "1.24",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs B1-AA-Fast cpu",
+        "value": 1.4661250745711778,
+        "format": ".2f",
+        "display": "1.47",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "B0 gpu ms",
+        "value": 961.39995078125,
+        "format": ".0f",
+        "display": "961",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "B1 gpu ms",
+        "value": 963.49770546875,
+        "format": ".0f",
+        "display": "963",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "B3-Fast gpu ms",
+        "value": 125.88972578125,
+        "format": ".0f",
+        "display": "126",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "B1-AA-Fast gpu ms",
+        "value": 298.228528125,
+        "format": ".0f",
+        "display": "298",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2-Plain gpu ms",
+        "value": 737.2551255208334,
+        "format": ".0f",
+        "display": "737",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "A2-AA-Matched gpu ms",
+        "value": 99.066034375,
+        "format": ".0f",
+        "display": "99",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "C2-AA-Matched gpu ms",
+        "value": 98.8546265625,
+        "format": ".0f",
+        "display": "99",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2-AA-Matched gpu ms",
+        "value": 99.02995416666668,
+        "format": ".0f",
+        "display": "99",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs B0 gpu",
+        "value": 9.708173237798546,
+        "format": ".2f",
+        "display": "9.71",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs B1 gpu",
+        "value": 9.72935626979278,
+        "format": ".2f",
+        "display": "9.73",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs D2-Plain gpu",
+        "value": 7.444768925976059,
+        "format": ".2f",
+        "display": "7.44",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs B3-Fast gpu",
+        "value": 1.2712287594254414,
+        "format": ".2f",
+        "display": "1.27",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 6",
+        "quantity": "D2 vs B1-AA-Fast gpu",
+        "value": 3.0114981940018235,
+        "format": ".2f",
+        "display": "3.01",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "faster layouts (cpu)",
+        "value": 64,
+        "format": "d",
+        "display": "64",
+        "file": "confirmation_blind_timing.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "faster layouts (gpu)",
+        "value": 64,
+        "format": "d",
+        "display": "64",
+        "file": "confirmation_blind_timing.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "cpu 29101 speedup_x",
+        "value": 1.2244203813794212,
+        "format": ".3f",
+        "display": "1.224",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "cpu 29101 lo95",
+        "value": 1.200579765715084,
+        "format": ".3f",
+        "display": "1.201",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "cpu 29101 hi95",
+        "value": 1.247036037847964,
+        "format": ".3f",
+        "display": "1.247",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "cpu 29102 speedup_x",
+        "value": 1.241012792617069,
+        "format": ".3f",
+        "display": "1.241",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "cpu 29102 lo95",
+        "value": 1.217356459351801,
+        "format": ".3f",
+        "display": "1.217",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "cpu 29102 hi95",
+        "value": 1.2640526697654408,
+        "format": ".3f",
+        "display": "1.264",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "cpu 29103 speedup_x",
+        "value": 1.242362989757057,
+        "format": ".3f",
+        "display": "1.242",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "cpu 29103 lo95",
+        "value": 1.2253176113726625,
+        "format": ".3f",
+        "display": "1.225",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "cpu 29103 hi95",
+        "value": 1.2596430410793618,
+        "format": ".3f",
+        "display": "1.260",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "gpu 29101 speedup_x",
+        "value": 1.281105094522444,
+        "format": ".3f",
+        "display": "1.281",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "gpu 29101 lo95",
+        "value": 1.2570853810816716,
+        "format": ".3f",
+        "display": "1.257",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "gpu 29101 hi95",
+        "value": 1.3050369842396532,
+        "format": ".3f",
+        "display": "1.305",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "gpu 29102 speedup_x",
+        "value": 1.2888496195131018,
+        "format": ".3f",
+        "display": "1.289",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "gpu 29102 lo95",
+        "value": 1.2656763163987568,
+        "format": ".3f",
+        "display": "1.266",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "gpu 29102 hi95",
+        "value": 1.3117714473426778,
+        "format": ".3f",
+        "display": "1.312",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "gpu 29103 speedup_x",
+        "value": 1.2446175852327768,
+        "format": ".3f",
+        "display": "1.245",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "gpu 29103 lo95",
+        "value": 1.2161866570485806,
+        "format": ".3f",
+        "display": "1.216",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 7",
+        "quantity": "gpu 29103 hi95",
+        "value": 1.273774316644264,
+        "format": ".3f",
+        "display": "1.274",
+        "file": "confirmation_blind_timing_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu unseen_5x5_layout FNO speedup",
+        "value": 1.229194222270814,
+        "format": ".2f",
+        "display": "1.23",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu unseen_5x5_layout FNO slower",
+        "value": 0,
+        "format": "d",
+        "display": "0",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu deep_rod_asymmetry FNO speedup",
+        "value": 1.1528769131238032,
+        "format": ".2f",
+        "display": "1.15",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu deep_rod_asymmetry FNO slower",
+        "value": 1,
+        "format": "d",
+        "display": "1",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu xs_shift_5pct FNO speedup",
+        "value": 1.099260511816999,
+        "format": ".2f",
+        "display": "1.10",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu xs_shift_5pct FNO slower",
+        "value": 1,
+        "format": "d",
+        "display": "1",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu xs_shift_10pct FNO speedup",
+        "value": 1.0397446427437664,
+        "format": ".2f",
+        "display": "1.04",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu xs_shift_10pct FNO slower",
+        "value": 5,
+        "format": "d",
+        "display": "5",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu unseen_5x5_layout U-Net speedup",
+        "value": 1.296606304915059,
+        "format": ".2f",
+        "display": "1.30",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu unseen_5x5_layout U-Net slower",
+        "value": 0,
+        "format": "d",
+        "display": "0",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu deep_rod_asymmetry U-Net speedup",
+        "value": 1.2199239937377298,
+        "format": ".2f",
+        "display": "1.22",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu deep_rod_asymmetry U-Net slower",
+        "value": 0,
+        "format": "d",
+        "display": "0",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu xs_shift_5pct U-Net speedup",
+        "value": 1.132121898493615,
+        "format": ".2f",
+        "display": "1.13",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu xs_shift_5pct U-Net slower",
+        "value": 1,
+        "format": "d",
+        "display": "1",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu xs_shift_10pct U-Net speedup",
+        "value": 1.019718590549954,
+        "format": ".2f",
+        "display": "1.02",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "cpu xs_shift_10pct U-Net slower",
+        "value": 4,
+        "format": "d",
+        "display": "4",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu unseen_5x5_layout FNO speedup",
+        "value": 1.3169315353197215,
+        "format": ".2f",
+        "display": "1.32",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu unseen_5x5_layout FNO slower",
+        "value": 0,
+        "format": "d",
+        "display": "0",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu deep_rod_asymmetry FNO speedup",
+        "value": 1.1818073298566172,
+        "format": ".2f",
+        "display": "1.18",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu deep_rod_asymmetry FNO slower",
+        "value": 0,
+        "format": "d",
+        "display": "0",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu xs_shift_5pct FNO speedup",
+        "value": 1.1521192050136628,
+        "format": ".2f",
+        "display": "1.15",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu xs_shift_5pct FNO slower",
+        "value": 0,
+        "format": "d",
+        "display": "0",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu xs_shift_10pct FNO speedup",
+        "value": 1.039415604180998,
+        "format": ".2f",
+        "display": "1.04",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu xs_shift_10pct FNO slower",
+        "value": 4,
+        "format": "d",
+        "display": "4",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu unseen_5x5_layout U-Net speedup",
+        "value": 1.4159617931558826,
+        "format": ".2f",
+        "display": "1.42",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu unseen_5x5_layout U-Net slower",
+        "value": 0,
+        "format": "d",
+        "display": "0",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu deep_rod_asymmetry U-Net speedup",
+        "value": 1.2401218768373643,
+        "format": ".2f",
+        "display": "1.24",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu deep_rod_asymmetry U-Net slower",
+        "value": 0,
+        "format": "d",
+        "display": "0",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu xs_shift_5pct U-Net speedup",
+        "value": 1.2365590730586116,
+        "format": ".2f",
+        "display": "1.24",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu xs_shift_5pct U-Net slower",
+        "value": 1,
+        "format": "d",
+        "display": "1",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu xs_shift_10pct U-Net speedup",
+        "value": 1.0598373239148955,
+        "format": ".2f",
+        "display": "1.06",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 8",
+        "quantity": "gpu xs_shift_10pct U-Net slower",
+        "value": 5,
+        "format": "d",
+        "display": "5",
+        "file": "ood_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "parameters 0",
+        "value": 508.592,
+        "format": ".0f",
+        "display": "509",
+        "file": "architecture_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "parameters 1",
+        "value": 543.822,
+        "format": ".0f",
+        "display": "544",
+        "file": "architecture_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "approx_arithmetic_flops 0",
+        "value": 1.0390122486094968,
+        "format": ".3f",
+        "display": "1.039",
+        "file": "architecture_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "approx_arithmetic_flops 1",
+        "value": 1.012355712,
+        "format": ".3f",
+        "display": "1.012",
+        "file": "architecture_profile.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "cpu D2-AA-Matched start",
+        "value": 41.7940671875,
+        "format": ".1f",
+        "display": "41.8",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "cpu D2-AA-Matched solver",
+        "value": 357.7418239583333,
+        "format": ".1f",
+        "display": "357.7",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "cpu D2-AA-Matched total",
+        "value": 402.77844192708335,
+        "format": ".1f",
+        "display": "402.8",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "cpu UNet3D-AA-Matched start",
+        "value": 52.36279453125,
+        "format": ".1f",
+        "display": "52.4",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "cpu UNet3D-AA-Matched solver",
+        "value": 333.18482682291665,
+        "format": ".1f",
+        "display": "333.2",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "cpu UNet3D-AA-Matched total",
+        "value": 388.80811614583337,
+        "format": ".1f",
+        "display": "388.8",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "cpu full request FNO/U-Net",
+        "value": 1.0359311578156718,
+        "format": ".3f",
+        "display": "1.036",
+        "file": "blind_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "gpu D2-AA-Matched start",
+        "value": 4.233149739583333,
+        "format": ".1f",
+        "display": "4.2",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "gpu D2-AA-Matched solver",
+        "value": 91.39692890625,
+        "format": ".1f",
+        "display": "91.4",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "gpu D2-AA-Matched total",
+        "value": 98.23276458333332,
+        "format": ".1f",
+        "display": "98.2",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "gpu UNet3D-AA-Matched start",
+        "value": 3.963246093750001,
+        "format": ".1f",
+        "display": "4.0",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "gpu UNet3D-AA-Matched solver",
+        "value": 86.16892109375001,
+        "format": ".1f",
+        "display": "86.2",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "gpu UNet3D-AA-Matched total",
+        "value": 92.69275078125,
+        "format": ".1f",
+        "display": "92.7",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 9",
+        "quantity": "gpu full request FNO/U-Net",
+        "value": 1.0597674980555651,
+        "format": ".3f",
+        "display": "1.060",
+        "file": "blind_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B3-Fast 64 time",
+        "value": 500.636396875,
+        "format": ".1f",
+        "display": "500.6",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B3-Fast 64 ratio",
+        "value": 1.0,
+        "format": ".2f",
+        "display": "1.00",
+        "file": "blind_summary.csv",
+        "selection": "same 64-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B4-Cheb 64 time",
+        "value": 847.7406289062501,
+        "format": ".1f",
+        "display": "847.7",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B4-Cheb 64 ratio",
+        "value": 0.5905537375516826,
+        "format": ".2f",
+        "display": "0.59",
+        "file": "blind_summary.csv",
+        "selection": "same 64-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu D2-Cheb 64 time",
+        "value": 665.7720812499999,
+        "format": ".1f",
+        "display": "665.8",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu D2-Cheb 64 ratio",
+        "value": 0.7519636388702955,
+        "format": ".2f",
+        "display": "0.75",
+        "file": "blind_summary.csv",
+        "selection": "same 64-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu D2-AA-Matched 64 time",
+        "value": 402.77844192708335,
+        "format": ".1f",
+        "display": "402.8",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu D2-AA-Matched 64 ratio",
+        "value": 1.2429572806322944,
+        "format": ".2f",
+        "display": "1.24",
+        "file": "blind_summary.csv",
+        "selection": "same 64-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B0 32 time",
+        "value": 4159.381228124999,
+        "format": ",.1f",
+        "display": "4,159.4",
+        "file": "wielandt_matched_work.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B0 32 ratio",
+        "value": 0.11946044020686904,
+        "format": ".3f",
+        "display": "0.119",
+        "file": "wielandt_matched_work.csv",
+        "selection": "same 32-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B3-Fast 32 time",
+        "value": 496.8815125,
+        "format": ",.1f",
+        "display": "496.9",
+        "file": "wielandt_matched_work.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B3-Fast 32 ratio",
+        "value": 1.0,
+        "format": ".3f",
+        "display": "1.000",
+        "file": "wielandt_matched_work.csv",
+        "selection": "same 32-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B5-Wielandt 32 time",
+        "value": 9279.66745625,
+        "format": ",.1f",
+        "display": "9,279.7",
+        "file": "wielandt_matched_work.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "cpu B5-Wielandt 32 ratio",
+        "value": 0.05354518519576287,
+        "format": ".3f",
+        "display": "0.054",
+        "file": "wielandt_matched_work.csv",
+        "selection": "same 32-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B3-Fast 64 time",
+        "value": 125.543478125,
+        "format": ".1f",
+        "display": "125.5",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B3-Fast 64 ratio",
+        "value": 1.0,
+        "format": ".2f",
+        "display": "1.00",
+        "file": "blind_summary.csv",
+        "selection": "same 64-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B4-Cheb 64 time",
+        "value": 253.5017390625,
+        "format": ".1f",
+        "display": "253.5",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B4-Cheb 64 ratio",
+        "value": 0.4952371474423995,
+        "format": ".2f",
+        "display": "0.50",
+        "file": "blind_summary.csv",
+        "selection": "same 64-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu D2-Cheb 64 time",
+        "value": 199.60786536458332,
+        "format": ".1f",
+        "display": "199.6",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu D2-Cheb 64 ratio",
+        "value": 0.6289505571120412,
+        "format": ".2f",
+        "display": "0.63",
+        "file": "blind_summary.csv",
+        "selection": "same 64-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu D2-AA-Matched 64 time",
+        "value": 98.23276458333332,
+        "format": ".1f",
+        "display": "98.2",
+        "file": "blind_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu D2-AA-Matched 64 ratio",
+        "value": 1.2780204105779627,
+        "format": ".2f",
+        "display": "1.28",
+        "file": "blind_summary.csv",
+        "selection": "same 64-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B0 32 time",
+        "value": 931.2231953125,
+        "format": ",.1f",
+        "display": "931.2",
+        "file": "wielandt_matched_work.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B0 32 ratio",
+        "value": 0.13448131380358774,
+        "format": ".3f",
+        "display": "0.134",
+        "file": "wielandt_matched_work.csv",
+        "selection": "same 32-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B3-Fast 32 time",
+        "value": 125.23211875,
+        "format": ",.1f",
+        "display": "125.2",
+        "file": "wielandt_matched_work.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B3-Fast 32 ratio",
+        "value": 1.0,
+        "format": ".3f",
+        "display": "1.000",
+        "file": "wielandt_matched_work.csv",
+        "selection": "same 32-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B5-Wielandt 32 time",
+        "value": 2088.3366546875,
+        "format": ",.1f",
+        "display": "2,088.3",
+        "file": "wielandt_matched_work.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 10",
+        "quantity": "gpu B5-Wielandt 32 ratio",
+        "value": 0.059967399637842304,
+        "format": ".3f",
+        "display": "0.060",
+        "file": "wielandt_matched_work.csv",
+        "selection": "same 32-layout uniform AA mean / method mean"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "iqsbox max h=10",
+        "value": 22.76912205437378,
+        "format": ".3f",
+        "display": "22.769",
+        "file": "iaea_corrected_metrics.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "iqsbox max h=5",
+        "value": 13.16900724356742,
+        "format": ".3f",
+        "display": "13.169",
+        "file": "iaea_corrected_metrics.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "iqsbox l2 h=10",
+        "value": 9.372129413675356,
+        "format": ".3f",
+        "display": "9.372",
+        "file": "iaea_corrected_metrics.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "iqsbox l2 h=5",
+        "value": 5.483896483332325,
+        "format": ".3f",
+        "display": "5.484",
+        "file": "iaea_corrected_metrics.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "venture_coarse max h=10",
+        "value": 3.3820976039341755,
+        "format": ".3f",
+        "display": "3.382",
+        "file": "iaea_corrected_metrics.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "venture_coarse max h=5",
+        "value": 3.1630483560155853,
+        "format": ".3f",
+        "display": "3.163",
+        "file": "iaea_corrected_metrics.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "venture_coarse l2 h=10",
+        "value": 0.562436846275593,
+        "format": ".3f",
+        "display": "0.562",
+        "file": "iaea_corrected_metrics.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "venture_coarse l2 h=5",
+        "value": 0.5729709656010151,
+        "format": ".3f",
+        "display": "0.573",
+        "file": "iaea_corrected_metrics.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official cpu uniform AA time",
+        "value": 90.0846,
+        "format": ".1f",
+        "display": "90.1",
+        "file": "iaea_summary.csv",
+        "selection": "official case B3-Fast"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "rod variants cpu FNO-zero-shot",
+        "value": 0.6815348737257536,
+        "format": ".2f",
+        "display": "0.68",
+        "file": "iaea_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official cpu FNO-zero-shot",
+        "value": 141.0084,
+        "format": ".1f",
+        "display": "141.0",
+        "file": "iaea_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "rod variants cpu UNet3D-zero-shot",
+        "value": 0.6285876829992639,
+        "format": ".2f",
+        "display": "0.63",
+        "file": "iaea_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official cpu UNet3D-zero-shot",
+        "value": 146.7461166666667,
+        "format": ".1f",
+        "display": "146.7",
+        "file": "iaea_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "rod variants cpu IAEA-FNO-AA",
+        "value": 0.8146594579732306,
+        "format": ".2f",
+        "display": "0.81",
+        "file": "iaea_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official cpu IAEA-FNO-AA",
+        "value": 119.4787,
+        "format": ".1f",
+        "display": "119.5",
+        "file": "iaea_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "rod variants cpu IAEA-UNet3D-AA",
+        "value": 0.7527739521091975,
+        "format": ".2f",
+        "display": "0.75",
+        "file": "iaea_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official cpu IAEA-UNet3D-AA",
+        "value": 122.49771666666668,
+        "format": ".1f",
+        "display": "122.5",
+        "file": "iaea_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official gpu uniform AA time",
+        "value": 96.2278,
+        "format": ".1f",
+        "display": "96.2",
+        "file": "iaea_summary.csv",
+        "selection": "official case B3-Fast"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "rod variants gpu FNO-zero-shot",
+        "value": 0.92209333913277,
+        "format": ".2f",
+        "display": "0.92",
+        "file": "iaea_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official gpu FNO-zero-shot",
+        "value": 111.59511666666668,
+        "format": ".1f",
+        "display": "111.6",
+        "file": "iaea_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "rod variants gpu UNet3D-zero-shot",
+        "value": 0.914324135563319,
+        "format": ".2f",
+        "display": "0.91",
+        "file": "iaea_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official gpu UNet3D-zero-shot",
+        "value": 111.09311666666667,
+        "format": ".1f",
+        "display": "111.1",
+        "file": "iaea_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "rod variants gpu IAEA-FNO-AA",
+        "value": 1.129600986040761,
+        "format": ".2f",
+        "display": "1.13",
+        "file": "iaea_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official gpu IAEA-FNO-AA",
+        "value": 94.24203333333332,
+        "format": ".1f",
+        "display": "94.2",
+        "file": "iaea_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "rod variants gpu IAEA-UNet3D-AA",
+        "value": 1.1858459798598695,
+        "format": ".2f",
+        "display": "1.19",
+        "file": "iaea_paired.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Figure 11",
+        "quantity": "official gpu IAEA-UNet3D-AA",
+        "value": 89.64501666666666,
+        "format": ".1f",
+        "display": "89.6",
+        "file": "iaea_summary.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Graphical abstract",
+        "quantity": "B0, cpu",
+        "value": 10.572373509648768,
+        "format": ".2f",
+        "display": "10.57",
+        "file": "blind_paired.csv",
+        "selection": "pooled/all, D2-AA-Matched / B0"
+      },
+      {
+        "figure": "Graphical abstract",
+        "quantity": "B0, gpu",
+        "value": 9.633158677835915,
+        "format": ".2f",
+        "display": "9.63",
+        "file": "blind_paired.csv",
+        "selection": "pooled/all, D2-AA-Matched / B0"
+      },
+      {
+        "figure": "Graphical abstract",
+        "quantity": "B3-Fast, cpu",
+        "value": 1.2429572806322944,
+        "format": ".2f",
+        "display": "1.24",
+        "file": "blind_paired.csv",
+        "selection": "pooled/all, D2-AA-Matched / B3-Fast"
+      },
+      {
+        "figure": "Graphical abstract",
+        "quantity": "B3-Fast, gpu",
+        "value": 1.2780204105779625,
+        "format": ".2f",
+        "display": "1.28",
+        "file": "blind_paired.csv",
+        "selection": "pooled/all, D2-AA-Matched / B3-Fast"
+      },
+      {
+        "figure": "Graphical abstract",
+        "quantity": "U-Net throughput gain cpu",
+        "value": 3.59311578156718,
+        "format": ".1f",
+        "display": "3.6",
+        "file": "blind_paired.csv",
+        "selection": "100 × (FNO wall time / U-Net wall time − 1)"
+      },
+      {
+        "figure": "Graphical abstract",
+        "quantity": "U-Net throughput gain gpu",
+        "value": 5.976749805556514,
+        "format": ".1f",
+        "display": "6.0",
+        "file": "blind_paired.csv",
+        "selection": "100 × (FNO wall time / U-Net wall time − 1)"
+      },
+      {
+        "figure": "Graphical abstract",
+        "quantity": "OOD verified (%)",
+        "value": 100.0,
+        "format": ".0f",
+        "display": "100",
+        "file": "ood_timing.csv",
+        "selection": "See plotting function for row selector"
+      },
+      {
+        "figure": "Graphical abstract",
+        "quantity": "layouts faster per device",
+        "value": 64,
+        "format": "d",
+        "display": "64",
+        "file": "blind_paired.csv",
+        "selection": "See plotting function for row selector"
+      }
+    ]
+  },
+  "mismatches": 0,
+  "formatted_cell_checks": 322,
+  "cells": [
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B0",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "10.572373509648767",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "10.57"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B0",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "9.633158677835915",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "9.63"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2429572806322944",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "1.24"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2780204105779625",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "1.28"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.4770417797744273",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "1.48"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "3.0163616727124336",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "3.02"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "4239.90628828125",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "4239.91"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "961.39995078125",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "961.40"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "3530.00311875",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "3530.00"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "963.49770546875",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "963.50"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "501.54332109375",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "501.54"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "125.88972578125001",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "125.89"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "594.9820843750001",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "594.98"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "298.228528125",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "298.23"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-Plain",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "3146.607402083333",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "3146.61"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-Plain",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "737.2551255208334",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "737.26"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "A2-AA-Matched",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "406.3870338541667",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "406.39"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "A2-AA-Matched",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "99.066034375",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "99.07"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "C2-AA-Matched",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "402.50336822916665",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "402.50"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "C2-AA-Matched",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "98.85462656249999",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "98.85"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "405.81945885416667",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "405.82"
+    },
+    {
+      "table": "confirmation_blind_timing_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "baseline": "B0",
+        "metric": "deployable_ms"
+      },
+      "field": "mean",
+      "raw": "99.02995416666667",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "99.03"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "3.2017046874999995",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "3.20"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "0.04741796875",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "0.05"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "4255.07500703125",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "4255.08"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "4258.3241296875",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "4258.32"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.11756653125222281",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.118"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.11415822394930682",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.114"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.12099483185067594",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.121"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "3.2151781250000004",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "3.22"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "194.83473359375",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "194.83"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "396.870675",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "396.87"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "594.92058671875",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "594.92"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.8415180245084996",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.842"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "63",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "63"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.8231814049085966",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.823"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.8585513055468346",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.859"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "3.2187773437500002",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "3.22"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "0.05028671875",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "0.05"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "497.3673328125",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "497.37"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "500.636396875",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "500.64"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "3.2425507812500003",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "3.24"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "41.7940671875",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "41.79"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "357.7418239583333",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "357.74"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "402.77844192708335",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "402.78"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2429572806322944",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.243"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.2242475089541178",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.224"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.2618162943382651",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.262"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "3.260494791666667",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "3.26"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "52.362794531249996",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "52.36"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "333.18482682291665",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "333.18"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "388.80811614583337",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "388.81"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2876181748408315",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.288"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.2680551199535184",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.268"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.3071555644304862",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.307"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "2.4945140625",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "2.49"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "0.11788671875000001",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "0.12"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "943.6794078124999",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "943.68"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "946.29180859375",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "946.29"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.13266888393715",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.133"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.12821691390699513",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.128"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B0",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.13715156914718798",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.137"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "2.715428125",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "2.72"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "193.63776484375",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "193.64"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "99.952353125",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "99.95"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "296.30554609375",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "296.31"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.4236960117016456",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.424"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.41520261940515063",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.415"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B1-AA-Fast",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.4319570308652927",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.432"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "2.6183765625",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "2.62"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "0.11563359374999999",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "0.12"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "122.80946796875",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "122.81"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B3-Fast",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "125.54347812500001",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "125.54"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "2.6026859374999995",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "2.60"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "4.233149739583333",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "4.23"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "91.39692890625001",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "91.40"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "98.23276458333333",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "98.23"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2780204105779625",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.278"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.2573104792786234",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.257"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.2997215553005437",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.300"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "operator_ms_mean",
+      "raw": "2.56058359375",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "2.56"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "initializer_ms_mean",
+      "raw": "3.9632460937500005",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "3.96"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "solver_ms_mean",
+      "raw": "86.16892109375001",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "86.17"
+    },
+    {
+      "table": "blind_summary.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "scope": "pooled",
+        "family": "all"
+      },
+      "field": "deployable_ms_mean",
+      "raw": "92.69275078125",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "92.69"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.3544044929821535",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.354"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.3339296080326544",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.334"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.3748014915606672",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.375"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.4770417797744273",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.477"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.4516054860268468",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.452"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.5056990560530776",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.506"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "3.0163616727124336",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "3.016"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "2.9649538271284244",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "2.965"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B1-AA-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "3.0728946576250493",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "3.073"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B0",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "10.572373509648767",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "10.57"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B0",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "9.633158677835915",
+      "format": ".2f",
+      "multiplier": 1.0,
+      "value": "9.63"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.0359311578156718",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.036"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "17",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "17"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.0231894654072182",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.023"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.0487959228165566",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.049"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.0597674980555651",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.060"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "11",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "11"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.0443139539293467",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.044"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "D2-AA-Matched",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.0747450727908399",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.075"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2291942222708139",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.229"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.1863126254920489",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.186"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.2715735391147442",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.272"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.3169315353197215",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.317"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.2293477204422407",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.229"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.4419690379253631",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.442"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2966063049150587",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.297"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.2649262766839142",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.265"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.3277501480186433",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.328"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.4159617931558826",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.416"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.329011855074738",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.329"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "unseen_5x5_layout",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.5488677061945788",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.549"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.1528769131238032",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.153"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.1179692832961088",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.118"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.1836648087043284",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.184"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.1818073298566172",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.182"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.143713201907228",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.144"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.2314547912556362",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.231"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2199239937377298",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.220"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.1943331904336383",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.194"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.2446659176414978",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.245"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2401218768373645",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.240"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.1998342115789373",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.200"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "deep_rod_asymmetry",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.2810156831237873",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.281"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.099260511816999",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.099"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.0646580706507098",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.065"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.1362024798399337",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.136"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.1521192050136628",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.152"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.1093259396728232",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.109"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.194356497373158",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.194"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.132121898493615",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.132"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.0582066118620153",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.058"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.1925692880124255",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.193"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.2365590730586116",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.237"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.1501919588458958",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.150"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_5pct",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.3053227896922865",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.305"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.0397446427437664",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.040"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "5",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "5"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.0064645932300351",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.006"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.0776863848402969",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.078"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.0394156041809979",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.039"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "4",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "4"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.0089312995247322",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.009"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.0729910779686669",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.073"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.019718590549954",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.020"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "4",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "4"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.9472111603439289",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.947"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.097173701652916",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.097"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.0598373239148957",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.060"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "16",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "16"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "5",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "5"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.988839841896058",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.989"
+    },
+    {
+      "table": "ood_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-AA-Matched",
+        "baseline": "B3-Fast",
+        "family": "xs_shift_10pct",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.1356637835680192",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.136"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.5905537375516826",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.591"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.5811811099712776",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.581"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.6002828086379123",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.600"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.7519636388702955",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.752"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.7385077027447616",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.739"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.764807880430176",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.765"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.053545185195762866",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.054"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "32",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "32"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "32",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "32"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.051948189040143346",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.052"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.05535902272400206",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.055"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.49523714744239955",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.495"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.48458261801774744",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.485"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B4-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.5062231855163734",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.506"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.6289505571120412",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.629"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "64",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "64"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.6148577800670761",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.615"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "D2-Cheb",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.642626403023486",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.643"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.059967399637842304",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.060"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "32",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "32"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "32",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "32"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.058043225824321705",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.058"
+    },
+    {
+      "table": "blind_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "B5-Wielandt",
+        "baseline": "B3-Fast",
+        "family": "all",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.062183039010386874",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.062"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "k_eff",
+      "raw": "1.0290585918466273",
+      "format": ".8f",
+      "multiplier": 1.0,
+      "value": "1.02905859"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "pcm_coarse",
+      "raw": "-7.140815337280948",
+      "format": "+.2f",
+      "multiplier": 1.0,
+      "value": "-7.14"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "pcm_extrapolated",
+      "raw": "2.859184662740155",
+      "format": "+.2f",
+      "multiplier": 1.0,
+      "value": "+2.86"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "k_venture_coarse",
+      "raw": "1.02913",
+      "format": ".5f",
+      "multiplier": 1.0,
+      "value": "1.02913"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "k_venture_extrapolated",
+      "raw": "1.02903",
+      "format": ".5f",
+      "multiplier": 1.0,
+      "value": "1.02903"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "k_eff",
+      "raw": "1.0286618473203386",
+      "format": ".8f",
+      "multiplier": 1.0,
+      "value": "1.02866185"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "pcm_coarse",
+      "raw": "2.1847320338608256",
+      "format": "+.2f",
+      "multiplier": 1.0,
+      "value": "+2.18"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "pcm_extrapolated",
+      "raw": "-36.81526796612822",
+      "format": "+.2f",
+      "multiplier": 1.0,
+      "value": "-36.82"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "k_venture_coarse",
+      "raw": "1.02864",
+      "format": ".5f",
+      "multiplier": 1.0,
+      "value": "1.02864"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "k_venture_extrapolated",
+      "raw": "1.02903",
+      "format": ".5f",
+      "multiplier": 1.0,
+      "value": "1.02903"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "venture_coarse_l2_pct",
+      "raw": "0.562436846275593",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.562"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "venture_coarse_max_pct",
+      "raw": "3.3820976039341755",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "3.382"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "iqsbox_l2_pct",
+      "raw": "9.372129413675355",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "9.372"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "iqsbox_max_pct",
+      "raw": "22.76912205437378",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "22.769"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "venture_extrapolated_l2_pct",
+      "raw": "9.478163451824173",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "9.478"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "venture_extrapolated_max_pct",
+      "raw": "23.203613632126963",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "23.204"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 10
+      },
+      "field": "residual",
+      "raw": "1.6046189872385418e-13",
+      "format": ".3e",
+      "multiplier": 1.0,
+      "value": "1.605e-13"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "venture_coarse_l2_pct",
+      "raw": "0.5729709656010151",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.573"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "venture_coarse_max_pct",
+      "raw": "3.1630483560155853",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "3.163"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "iqsbox_l2_pct",
+      "raw": "5.483896483332325",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "5.484"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "iqsbox_max_pct",
+      "raw": "13.169007243567421",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "13.169"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "venture_extrapolated_l2_pct",
+      "raw": "5.5893981054286845",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "5.589"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "venture_extrapolated_max_pct",
+      "raw": "13.65750790605087",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "13.658"
+    },
+    {
+      "table": "iaea_corrected_metrics.csv",
+      "selector": {
+        "h_cm": 5
+      },
+      "field": "residual",
+      "raw": "3.0620358502744315e-13",
+      "format": ".3e",
+      "multiplier": 1.0,
+      "value": "3.062e-13"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.6815348737257536",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.682"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.6613666909263978",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.661"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.7042958736448355",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.704"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.6388598126069085",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.639"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.6285876829992639",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.629"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.6098831193030291",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.610"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.6475615334613087",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.648"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.6138806398851895",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.614"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.8146594579732306",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.815"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.7941261595834757",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.794"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.8362593823117914",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.836"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.753980416593083",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.754"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.7527739521091975",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.753"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.7351491169905384",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.735"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.7707383181404016",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.771"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.7353981972180977",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.735"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "cpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.9220933391327699",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.922"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "19",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "19"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.8938356446293924",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.894"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.9512348370815287",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.951"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.8622940042029915",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.862"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "FNO-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.914324135563319",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.914"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "20",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "20"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "0.8920996537142507",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.892"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "0.9387011697193554",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.939"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "0.8661904795481628",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "0.866"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "UNet3D-zero-shot",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.129600986040761",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.130"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.097789671046566",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.098"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.1612898662064888",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.161"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.0210709234131552",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.021"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-FNO-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.1858459798598695",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.186"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "23",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "23"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_low",
+      "raw": "1.1491753539067169",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.149"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "rod-perturbations",
+        "scope": "pooled"
+      },
+      "field": "ci_high",
+      "raw": "1.224585255264183",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.225"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "baseline_over_method",
+      "raw": "1.0734316705836595",
+      "format": ".3f",
+      "multiplier": 1.0,
+      "value": "1.073"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "accepted_pairs",
+      "raw": "1",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "1"
+    },
+    {
+      "table": "iaea_paired.csv",
+      "selector": {
+        "backend": "gpu",
+        "method": "IAEA-UNet3D-AA",
+        "baseline": "B3-Fast",
+        "family": "official",
+        "scope": "pooled"
+      },
+      "field": "method_slower",
+      "raw": "0",
+      "format": "",
+      "multiplier": 1.0,
+      "value": "0"
+    }
+  ],
+  "presentation_counts": {
+    "named": {
+      "figure_headers": 11,
+      "table_headers": 18,
+      "algorithm_headers": 2,
+      "numbered_equations": 5,
+      "references": 38
+    },
+    "anon": {
+      "figure_headers": 11,
+      "table_headers": 18,
+      "algorithm_headers": 2,
+      "numbered_equations": 5,
+      "references": 38
+    }
+  },
+  "counts": {
+    "blind": 2656,
+    "ood": 1440,
+    "iaea": 1020
+  },
+  "aa_proposals_ood": 13997,
+  "aa_rejected_ood": 0,
+  "reference_power_corrected": "0.6080",
+  "basis": "CSV selector and exact numeric rendering; retained-run acceptance; independent archived-current CPU smoke positive"
+}

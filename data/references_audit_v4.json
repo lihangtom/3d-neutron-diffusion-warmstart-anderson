@@ -1,0 +1,3190 @@
+{
+  "count": 38,
+  "entries": {
+    "fno": {
+      "url": "https://arxiv.org/abs/2010.08895",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta property=\"og:title\" content=\"Fourier Neural Operator for Parametric Partial Differential Equations\" />",
+        "<meta name=\"citation_title\" content=\"Fourier Neural Operator for Parametric Partial Differential Equations\" />",
+        "<meta name=\"citation_author\" content=\"Li, Zongyi\" />",
+        "<meta name=\"citation_author\" content=\"Kovachki, Nikola\" />",
+        "<meta name=\"citation_author\" content=\"Azizzadenesheli, Kamyar\" />",
+        "<meta name=\"citation_author\" content=\"Liu, Burigede\" />",
+        "<meta name=\"citation_author\" content=\"Bhattacharya, Kaushik\" />",
+        "<meta name=\"citation_author\" content=\"Stuart, Andrew\" />",
+        "<meta name=\"citation_author\" content=\"Anandkumar, Anima\" />",
+        "<meta name=\"citation_date\" content=\"2020/10/18\" />",
+        "<meta name=\"citation_online_date\" content=\"2021/05/17\" />",
+        "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2010.08895\" />",
+        "<meta name=\"citation_arxiv_id\" content=\"2010.08895\" />",
+        "<meta name=\"citation_abstract\" content=\"The classical development of neural networks has primarily focused on learning mappings between finite-dimensional Euclidean spaces. Recently, this has been generalized to neural operators that learn mappings between function spaces. For partial differential equations (PDEs), neural operators directly learn the mapping from any functional parametric dependence to the solution. Thus, they learn an entire family of PDEs, in contrast to classical methods which solve one instance of the equation. In this work, we formulate a new neural operator by parameterizing the integral kernel directly in Fourier space, allowing for an expressive and efficient architecture. We perform experiments on Burgers' equation, Darcy flow, and Navier-Stokes equation. The Fourier neural operator is the first ML-based method to successfully model turbulent flows with zero-shot super-resolution. It is up to three orders of magnitude faster compared to traditional PDE solvers. Additionally, it achieves superior accuracy compared to previous learning-based solvers under fixed resolution.\" />"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Fourier Neural Operator for Parametric Partial Differential Equations}",
+        "author": "Li, Zongyi and Kovachki, Nikola and Azizzadenesheli, Kamyar and Liu, Burigede and Bhattacharya, Kaushik and Stuart, Andrew and Anandkumar, Anima",
+        "year": "2020",
+        "eprint": "2010.08895",
+        "url": "https://arxiv.org/abs/2010.08895}"
+      },
+      "additional_source": null
+    },
+    "deepONet": {
+      "url": "https://api.crossref.org/works/10.1038/s42256-021-00302-5",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-5476-5768",
+            "authenticated-orcid": false,
+            "given": "Lu",
+            "family": "Lu",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-2169-1491",
+            "authenticated-orcid": false,
+            "given": "Pengzhan",
+            "family": "Jin",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Guofei",
+            "family": "Pang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8032-7510",
+            "authenticated-orcid": false,
+            "given": "Zhongqiang",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-9713-7120",
+            "authenticated-orcid": false,
+            "given": "George Em",
+            "family": "Karniadakis",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nature Machine Intelligence"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2021,
+              3,
+              18
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2021,
+              3,
+              18
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2021,
+              3,
+              18
+            ]
+          ]
+        },
+        "volume": "3",
+        "issue": "3",
+        "page": "218-229",
+        "publisher": "Springer Science and Business Media LLC",
+        "DOI": "10.1038/s42256-021-00302-5",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1038/s42256-021-00302-5"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Learning nonlinear operators via DeepONet based on the universal approximation theorem of operators}",
+        "author": "Lu, Lu and Jin, Pengzhan and Pang, Guofei and Zhang, Zhongqiang and Karniadakis, George Em",
+        "year": "2021",
+        "doi": "10.1038/s42256-021-00302-5",
+        "journal": "Nature Machine Intelligence",
+        "volume": "3",
+        "pages": "218--229",
+        "number": "3}"
+      },
+      "additional_source": null
+    },
+    "neuraloperator": {
+      "url": "https://jmlr.org/papers/v24/21-1524.html",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta name=\"citation_title\" content=\"Neural Operator: Learning Maps Between Function Spaces With Applications to PDEs\">",
+        "<meta name=\"citation_author\" content=\"Nikola Kovachki\">",
+        "<meta name=\"citation_author\" content=\"Zongyi Li\">",
+        "<meta name=\"citation_author\" content=\"Burigede Liu\">",
+        "<meta name=\"citation_author\" content=\"Kamyar Azizzadenesheli\">",
+        "<meta name=\"citation_author\" content=\"Kaushik Bhattacharya\">",
+        "<meta name=\"citation_author\" content=\"Andrew Stuart\">",
+        "<meta name=\"citation_author\" content=\"Anima Anandkumar\">",
+        "<meta name=\"citation_journal_title\" content=\"Journal of Machine Learning Research\">",
+        "<meta name=\"citation_volume\" content=\"24\">",
+        "<meta name=\"citation_issue\" content=\"89\">",
+        "<meta name=\"citation_firstpage\" content=\"1\">",
+        "<meta name=\"citation_lastpage\" content=\"97\">",
+        "<meta name=\"citation_pdf_url\" content=\"http://jmlr.org/papers/volume24/21-1524/21-1524.pdf\">",
+        "<meta name=\"citation_publication_date\" content=\"2023\">",
+        "<meta name=\"citation_public_url\" content=\"http://jmlr.org/papers/v24/21-1524.html\">",
+        "<meta name=\"citation_abstract_html_url\" content=\"http://jmlr.org/papers/v24/21-1524.html\">",
+        "<meta name=\"citation_issn\" content=\"1533-7928\">"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "author": "Kovachki, Nikola and Li, Zongyi and Liu, Burigede and Azizzadenesheli, Kamyar and Bhattacharya, Kaushik and Stuart, Andrew and Anandkumar, Anima",
+        "title": "Neural Operator: Learning Maps Between Function Spaces With Applications to {PDEs}",
+        "journal": "Journal of Machine Learning Research",
+        "year": "2023",
+        "volume": "24",
+        "number": "89",
+        "pages": "1--97}"
+      },
+      "additional_source": null
+    },
+    "pinn": {
+      "url": "https://api.crossref.org/works/10.1016/j.jcp.2018.10.045",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-8467-4568",
+            "authenticated-orcid": false,
+            "given": "M.",
+            "family": "Raissi",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-2816-3229",
+            "authenticated-orcid": false,
+            "given": "P.",
+            "family": "Perdikaris",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "G.E.",
+            "family": "Karniadakis",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Computational Physics"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2019,
+              2
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2019,
+              2
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2019,
+              2
+            ]
+          ]
+        },
+        "volume": "378",
+        "page": "686-707",
+        "publisher": "Elsevier BV",
+        "DOI": "10.1016/j.jcp.2018.10.045",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1016/j.jcp.2018.10.045"
+      },
+      "matched_fields": {
+        "volume": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations}",
+        "author": "Raissi, M. and Perdikaris, P. and Karniadakis, G.E.",
+        "year": "2019",
+        "doi": "10.1016/j.jcp.2018.10.045",
+        "journal": "Journal of Computational Physics",
+        "volume": "378",
+        "pages": "686--707}"
+      },
+      "additional_source": null
+    },
+    "pino": {
+      "url": "https://arxiv.org/abs/2111.03794",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta property=\"og:title\" content=\"Physics-Informed Neural Operator for Learning Partial Differential Equations\" />",
+        "<meta name=\"citation_title\" content=\"Physics-Informed Neural Operator for Learning Partial Differential Equations\" />",
+        "<meta name=\"citation_author\" content=\"Li, Zongyi\" />",
+        "<meta name=\"citation_author\" content=\"Zheng, Hongkai\" />",
+        "<meta name=\"citation_author\" content=\"Kovachki, Nikola\" />",
+        "<meta name=\"citation_author\" content=\"Jin, David\" />",
+        "<meta name=\"citation_author\" content=\"Chen, Haoxuan\" />",
+        "<meta name=\"citation_author\" content=\"Liu, Burigede\" />",
+        "<meta name=\"citation_author\" content=\"Azizzadenesheli, Kamyar\" />",
+        "<meta name=\"citation_author\" content=\"Anandkumar, Anima\" />",
+        "<meta name=\"citation_date\" content=\"2021/11/06\" />",
+        "<meta name=\"citation_online_date\" content=\"2023/07/29\" />",
+        "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2111.03794\" />",
+        "<meta name=\"citation_arxiv_id\" content=\"2111.03794\" />",
+        "<meta name=\"citation_abstract\" content=\"In this paper, we propose physics-informed neural operators (PINO) that combine training data and physics constraints to learn the solution operator of a given family of parametric Partial Differential Equations (PDE). PINO is the first hybrid approach incorporating data and PDE constraints at different resolutions to learn the operator. Specifically, in PINO, we combine coarse-resolution training data with PDE constraints imposed at a higher resolution. The resulting PINO model can accurately approximate the ground-truth solution operator for many popular PDE families and shows no degradation in accuracy even under zero-shot super-resolution, i.e., being able to predict beyond the resolution of training data. PINO uses the Fourier neural operator (FNO) framework that is guaranteed to be a universal approximator for any continuous operator and discretization-convergent in the limit of mesh refinement. By adding PDE constraints to FNO at a higher resolution, we obtain a high-fidelity reconstruction of the ground-truth operator. Moreover, PINO succeeds in settings where no training data is available and only PDE constraints are imposed, while previous approaches, such as the Physics-Informed Neural Network (PINN), fail due to optimization challenges, e.g., in multi-scale dynamic systems such as Kolmogorov flows.\" />"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Physics-Informed Neural Operator for Learning Partial Differential Equations}",
+        "author": "Li, Zongyi and Zheng, Hongkai and Kovachki, Nikola and Jin, David and Chen, Haoxuan and Liu, Burigede and Azizzadenesheli, Kamyar and Anandkumar, Anima",
+        "year": "2021",
+        "eprint": "2111.03794",
+        "url": "https://arxiv.org/abs/2111.03794}"
+      },
+      "additional_source": null
+    },
+    "eaaiglobal": {
+      "url": "https://api.crossref.org/works/10.1016/j.engappai.2025.111523",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "A physics-informed global-local neural operator for parametric stochastic differential equations"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-0407-7948",
+            "authenticated-orcid": false,
+            "given": "Yi",
+            "family": "Gong",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-2324-3884",
+            "authenticated-orcid": false,
+            "given": "Sai Hung",
+            "family": "Cheung",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Engineering Applications of Artificial Intelligence"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              11
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              11
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              11
+            ]
+          ]
+        },
+        "volume": "159",
+        "page": "111523",
+        "article-number": "111523",
+        "publisher": "Elsevier BV",
+        "DOI": "10.1016/j.engappai.2025.111523",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1016/j.engappai.2025.111523"
+      },
+      "matched_fields": {
+        "volume": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{A physics-informed global-local neural operator for parametric stochastic differential equations}",
+        "author": "Gong, Yi and Cheung, Sai Hung",
+        "year": "2025",
+        "doi": "10.1016/j.engappai.2025.111523",
+        "journal": "Engineering Applications of Artificial Intelligence",
+        "volume": "159",
+        "pages": "111523"
+      },
+      "additional_source": null
+    },
+    "eaaitime": {
+      "url": "https://api.crossref.org/works/10.1016/j.engappai.2026.114261",
+      "http_status": null,
+      "verified_online": true,
+      "checked_metadata": [],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Physics-informed deep operator learning for long-time simulation of nonlinear partial differential equations via temporal domain decomposition}",
+        "author": "Sarthak, S. and Srinivasacharya, D.",
+        "year": "2026",
+        "doi": "10.1016/j.engappai.2026.114261",
+        "journal": "Engineering Applications of Artificial Intelligence",
+        "volume": "171",
+        "pages": "114261"
+      },
+      "additional_source": [
+        "https://www.sciencedirect.com/science/article/pii/S0952197626005427?dgcid=rss_sd_all",
+        "Publisher gives S. Sarthak first and D. Srinivasacharya second. The metadata author form Sarthak, S. correctly renders that order and display."
+      ]
+    },
+    "eaailow": {
+      "url": "https://api.crossref.org/works/10.1016/j.engappai.2025.110912",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Multi-scale low-frequency enhanced spectral neural operator for reducing low-frequency error in partial differential equations solving"
+        ],
+        "author": [
+          {
+            "given": "Fengrui",
+            "family": "Jing",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Chuchu",
+            "family": "Zhai",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0009-0007-1267-5426",
+            "authenticated-orcid": false,
+            "given": "Peizhi",
+            "family": "Zhao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Xue",
+            "family": "Li",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Peifu",
+            "family": "Han",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Hongzhen",
+            "family": "Ding",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Yunlong",
+            "family": "Dong",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Long",
+            "family": "Hao",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Xu",
+            "family": "Tian",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0130-3340",
+            "authenticated-orcid": false,
+            "given": "Tao",
+            "family": "Song",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Engineering Applications of Artificial Intelligence"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              8
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              8
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2025,
+              8
+            ]
+          ]
+        },
+        "volume": "154",
+        "page": "110912",
+        "article-number": "110912",
+        "publisher": "Elsevier BV",
+        "DOI": "10.1016/j.engappai.2025.110912",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1016/j.engappai.2025.110912"
+      },
+      "matched_fields": {
+        "volume": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Multi-scale low-frequency enhanced spectral neural operator for reducing low-frequency error in partial differential equations solving}",
+        "author": "Jing, Fengrui and Zhai, Chuchu and Zhao, Peizhi and Li, Xue and Han, Peifu and Ding, Hongzhen and Dong, Yunlong and Hao, Long and Tian, Xu and Song, Tao",
+        "year": "2025",
+        "doi": "10.1016/j.engappai.2025.110912",
+        "journal": "Engineering Applications of Artificial Intelligence",
+        "volume": "154",
+        "pages": "110912"
+      },
+      "additional_source": null
+    },
+    "ffno": {
+      "url": "https://arxiv.org/abs/2111.13802",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta property=\"og:title\" content=\"Factorized Fourier Neural Operators\" />",
+        "<meta name=\"citation_title\" content=\"Factorized Fourier Neural Operators\" />",
+        "<meta name=\"citation_author\" content=\"Tran, Alasdair\" />",
+        "<meta name=\"citation_author\" content=\"Mathews, Alexander\" />",
+        "<meta name=\"citation_author\" content=\"Xie, Lexing\" />",
+        "<meta name=\"citation_author\" content=\"Ong, Cheng Soon\" />",
+        "<meta name=\"citation_date\" content=\"2021/11/27\" />",
+        "<meta name=\"citation_online_date\" content=\"2023/03/02\" />",
+        "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2111.13802\" />",
+        "<meta name=\"citation_arxiv_id\" content=\"2111.13802\" />",
+        "<meta name=\"citation_abstract\" content=\"We propose the Factorized Fourier Neural Operator (F-FNO), a learning-based approach for simulating partial differential equations (PDEs). Starting from a recently proposed Fourier representation of flow fields, the F-FNO bridges the performance gap between pure machine learning approaches to that of the best numerical or hybrid solvers. This is achieved with new representations - separable spectral layers and improved residual connections - and a combination of training strategies such as the Markov assumption, Gaussian noise, and cosine learning rate decay. On several challenging benchmark PDEs on regular grids, structured meshes, and point clouds, the F-FNO can scale to deeper networks and outperform both the FNO and the geo-FNO, reducing the error by 83% on the Navier-Stokes problem, 31% on the elasticity problem, 57% on the airfoil flow problem, and 60% on the plastic forging problem. Compared to the state-of-the-art pseudo-spectral method, the F-FNO can take a step size that is an order of magnitude larger in time and achieve an order of magnitude speedup to produce the same solution quality.\" />"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Factorized Fourier Neural Operators}",
+        "author": "Tran, Alasdair and Mathews, Alexander and Xie, Lexing and Ong, Cheng Soon",
+        "year": "2021",
+        "eprint": "2111.13802",
+        "url": "https://arxiv.org/abs/2111.13802}"
+      },
+      "additional_source": null
+    },
+    "cno": {
+      "url": "https://arxiv.org/abs/2302.01178",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta property=\"og:title\" content=\"Convolutional Neural Operators for robust and accurate learning of PDEs\" />",
+        "<meta name=\"citation_title\" content=\"Convolutional Neural Operators for robust and accurate learning of PDEs\" />",
+        "<meta name=\"citation_author\" content=\"Raonić, Bogdan\" />",
+        "<meta name=\"citation_author\" content=\"Molinaro, Roberto\" />",
+        "<meta name=\"citation_author\" content=\"De Ryck, Tim\" />",
+        "<meta name=\"citation_author\" content=\"Rohner, Tobias\" />",
+        "<meta name=\"citation_author\" content=\"Bartolucci, Francesca\" />",
+        "<meta name=\"citation_author\" content=\"Alaifari, Rima\" />",
+        "<meta name=\"citation_author\" content=\"Mishra, Siddhartha\" />",
+        "<meta name=\"citation_author\" content=\"de Bézenac, Emmanuel\" />",
+        "<meta name=\"citation_date\" content=\"2023/02/02\" />",
+        "<meta name=\"citation_online_date\" content=\"2023/12/01\" />",
+        "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2302.01178\" />",
+        "<meta name=\"citation_arxiv_id\" content=\"2302.01178\" />",
+        "<meta name=\"citation_abstract\" content=\"Although very successfully used in conventional machine learning, convolution based neural network architectures -- believed to be inconsistent in function space -- have been largely ignored in the context of learning solution operators of PDEs. Here, we present novel adaptations for convolutional neural networks to demonstrate that they are indeed able to process functions as inputs and outputs. The resulting architecture, termed as convolutional neural operators (CNOs), is designed specifically to preserve its underlying continuous nature, even when implemented in a discretized form on a computer. We prove a universality theorem to show that CNOs can approximate operators arising in PDEs to desired accuracy. CNOs are tested on a novel suite of benchmarks, encompassing a diverse set of PDEs with possibly multi-scale solutions and are observed to significantly outperform baselines, paving the way for an alternative framework for robust and accurate operator learning. Our code is publicly available at https://github.com/bogdanraonic3/ConvolutionalNeuralOperator\" />"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Convolutional Neural Operators for robust and accurate learning of PDEs}",
+        "author": "Raoni{\\'{c}",
+        "year": "2023",
+        "eprint": "2302.01178",
+        "url": "https://arxiv.org/abs/2302.01178}"
+      },
+      "additional_source": null
+    },
+    "unet": {
+      "url": "https://arxiv.org/abs/1505.04597",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta property=\"og:title\" content=\"U-Net: Convolutional Networks for Biomedical Image Segmentation\" />",
+        "<meta name=\"citation_title\" content=\"U-Net: Convolutional Networks for Biomedical Image Segmentation\" />",
+        "<meta name=\"citation_author\" content=\"Ronneberger, Olaf\" />",
+        "<meta name=\"citation_author\" content=\"Fischer, Philipp\" />",
+        "<meta name=\"citation_author\" content=\"Brox, Thomas\" />",
+        "<meta name=\"citation_date\" content=\"2015/05/18\" />",
+        "<meta name=\"citation_online_date\" content=\"2015/05/18\" />",
+        "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/1505.04597\" />",
+        "<meta name=\"citation_arxiv_id\" content=\"1505.04597\" />",
+        "<meta name=\"citation_abstract\" content=\"There is large consent that successful training of deep networks requires many thousand annotated training samples. In this paper, we present a network and training strategy that relies on the strong use of data augmentation to use the available annotated samples more efficiently. The architecture consists of a contracting path to capture context and a symmetric expanding path that enables precise localization. We show that such a network can be trained end-to-end from very few images and outperforms the prior best method (a sliding-window convolutional network) on the ISBI challenge for segmentation of neuronal structures in electron microscopic stacks. Using the same network trained on transmitted light microscopy images (phase contrast and DIC) we won the ISBI cell tracking challenge 2015 in these categories by a large margin. Moreover, the network is fast. Segmentation of a 512x512 image takes less than a second on a recent GPU. The full implementation (based on Caffe) and the trained networks are available at http://lmb.informatik.uni-freiburg.de/people/ronneber/u-net .\" />"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{U-Net: Convolutional Networks for Biomedical Image Segmentation}",
+        "author": "Ronneberger, Olaf and Fischer, Philipp and Brox, Thomas",
+        "year": "2015",
+        "eprint": "1505.04597",
+        "url": "https://arxiv.org/abs/1505.04597}"
+      },
+      "additional_source": null
+    },
+    "unet3d": {
+      "url": "https://api.crossref.org/works/10.1007/978-3-319-46723-8_49",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "3D U-Net: Learning Dense Volumetric Segmentation from Sparse Annotation"
+        ],
+        "author": [
+          {
+            "given": "Özgün",
+            "family": "Çiçek",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ahmed",
+            "family": "Abdulkadir",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Soeren S.",
+            "family": "Lienkamp",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Thomas",
+            "family": "Brox",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Olaf",
+            "family": "Ronneberger",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Lecture Notes in Computer Science",
+          "Medical Image Computing and Computer-Assisted Intervention – MICCAI 2016"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2016
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2016
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2016,
+              10,
+              2
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2016
+            ]
+          ]
+        },
+        "page": "424-432",
+        "publisher": "Springer International Publishing",
+        "DOI": "10.1007/978-3-319-46723-8_49",
+        "type": "book-chapter",
+        "URL": "https://doi.org/10.1007/978-3-319-46723-8_49"
+      },
+      "matched_fields": {
+        "pages": true,
+        "doi": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "author": "{\\c{C}}i{\\c{c}}ek, {\\\"O}zg{\\\"u}n and Abdulkadir, Ahmed and Lienkamp, Soeren S. and Brox, Thomas and Ronneberger, Olaf",
+        "title": "{3D U-Net}: Learning Dense Volumetric Segmentation from Sparse Annotation",
+        "volume": "9901",
+        "pages": "424--432",
+        "year": "2016",
+        "doi": "10.1007/978-3-319-46723-8_49}"
+      },
+      "additional_source": [
+        "https://link.springer.com/chapter/10.1007/978-3-319-46723-8_49",
+        "Springer chapter confirms LNCS volume 9901 and pages 424–432, including author diacritics."
+      ]
+    },
+    "convnext": {
+      "url": "https://arxiv.org/abs/2201.03545",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta property=\"og:title\" content=\"A ConvNet for the 2020s\" />",
+        "<meta name=\"citation_title\" content=\"A ConvNet for the 2020s\" />",
+        "<meta name=\"citation_author\" content=\"Liu, Zhuang\" />",
+        "<meta name=\"citation_author\" content=\"Mao, Hanzi\" />",
+        "<meta name=\"citation_author\" content=\"Wu, Chao-Yuan\" />",
+        "<meta name=\"citation_author\" content=\"Feichtenhofer, Christoph\" />",
+        "<meta name=\"citation_author\" content=\"Darrell, Trevor\" />",
+        "<meta name=\"citation_author\" content=\"Xie, Saining\" />",
+        "<meta name=\"citation_date\" content=\"2022/01/10\" />",
+        "<meta name=\"citation_online_date\" content=\"2022/03/02\" />",
+        "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2201.03545\" />",
+        "<meta name=\"citation_arxiv_id\" content=\"2201.03545\" />",
+        "<meta name=\"citation_abstract\" content=\"The \"Roaring 20s\" of visual recognition began with the introduction of Vision Transformers (ViTs), which quickly superseded ConvNets as the state-of-the-art image classification model. A vanilla ViT, on the other hand, faces difficulties when applied to general computer vision tasks such as object detection and semantic segmentation. It is the hierarchical Transformers (e.g., Swin Transformers) that reintroduced several ConvNet priors, making Transformers practically viable as a generic vision backbone and demonstrating remarkable performance on a wide variety of vision tasks. However, the effectiveness of such hybrid approaches is still largely credited to the intrinsic superiority of Transformers, rather than the inherent inductive biases of convolutions. In this work, we reexamine the design spaces and test the limits of what a pure ConvNet can achieve. We gradually \"modernize\" a standard ResNet toward the design of a vision Transformer, and discover several key components that contribute to the performance difference along the way. The outcome of this exploration is a family of pure ConvNet models dubbed ConvNeXt. Constructed entirely from standard ConvNet modules, ConvNeXts compete favorably with Transformers in terms of accuracy and scalability, achieving 87.8% ImageNet top-1 accuracy and outperforming Swin Transformers on COCO detection and ADE20K segmentation, while maintaining the simplicity and efficiency of standard ConvNets.\" />"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{A ConvNet for the 2020s}",
+        "author": "Liu, Zhuang and Mao, Hanzi and Wu, Chao-Yuan and Feichtenhofer, Christoph and Darrell, Trevor and Xie, Saining",
+        "year": "2022",
+        "eprint": "2201.03545",
+        "url": "https://arxiv.org/abs/2201.03545}"
+      },
+      "additional_source": null
+    },
+    "hsieh": {
+      "url": "https://arxiv.org/abs/1906.01200",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta property=\"og:title\" content=\"Learning Neural PDE Solvers with Convergence Guarantees\" />",
+        "<meta name=\"citation_title\" content=\"Learning Neural PDE Solvers with Convergence Guarantees\" />",
+        "<meta name=\"citation_author\" content=\"Hsieh, Jun-Ting\" />",
+        "<meta name=\"citation_author\" content=\"Zhao, Shengjia\" />",
+        "<meta name=\"citation_author\" content=\"Eismann, Stephan\" />",
+        "<meta name=\"citation_author\" content=\"Mirabella, Lucia\" />",
+        "<meta name=\"citation_author\" content=\"Ermon, Stefano\" />",
+        "<meta name=\"citation_date\" content=\"2019/06/04\" />",
+        "<meta name=\"citation_online_date\" content=\"2019/06/04\" />",
+        "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/1906.01200\" />",
+        "<meta name=\"citation_arxiv_id\" content=\"1906.01200\" />",
+        "<meta name=\"citation_abstract\" content=\"Partial differential equations (PDEs) are widely used across the physical and computational sciences. Decades of research and engineering went into designing fast iterative solution methods. Existing solvers are general purpose, but may be sub-optimal for specific classes of problems. In contrast to existing hand-crafted solutions, we propose an approach to learn a fast iterative solver tailored to a specific domain. We achieve this goal by learning to modify the updates of an existing solver using a deep neural network. Crucially, our approach is proven to preserve strong correctness and convergence guarantees. After training on a single geometry, our model generalizes to a wide variety of geometries and boundary conditions, and achieves 2-3 times speedup compared to state-of-the-art solvers.\" />"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Learning Neural PDE Solvers with Convergence Guarantees}",
+        "author": "Hsieh, Jun-Ting and Zhao, Shengjia and Eismann, Stephan and Mirabella, Lucia and Ermon, Stefano",
+        "year": "2019",
+        "eprint": "1906.01200",
+        "url": "https://arxiv.org/abs/1906.01200}"
+      },
+      "additional_source": null
+    },
+    "greenfeld": {
+      "url": "https://arxiv.org/abs/1902.10248",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta property=\"og:title\" content=\"Learning to Optimize Multigrid PDE Solvers\" />",
+        "<meta name=\"citation_title\" content=\"Learning to Optimize Multigrid PDE Solvers\" />",
+        "<meta name=\"citation_author\" content=\"Greenfeld, Daniel\" />",
+        "<meta name=\"citation_author\" content=\"Galun, Meirav\" />",
+        "<meta name=\"citation_author\" content=\"Kimmel, Ron\" />",
+        "<meta name=\"citation_author\" content=\"Yavneh, Irad\" />",
+        "<meta name=\"citation_author\" content=\"Basri, Ronen\" />",
+        "<meta name=\"citation_date\" content=\"2019/02/25\" />",
+        "<meta name=\"citation_online_date\" content=\"2019/08/05\" />",
+        "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/1902.10248\" />",
+        "<meta name=\"citation_arxiv_id\" content=\"1902.10248\" />",
+        "<meta name=\"citation_abstract\" content=\"Constructing fast numerical solvers for partial differential equations (PDEs) is crucial for many scientific disciplines. A leading technique for solving large-scale PDEs is using multigrid methods. At the core of a multigrid solver is the prolongation matrix, which relates between different scales of the problem. This matrix is strongly problem-dependent, and its optimal construction is critical to the efficiency of the solver. In practice, however, devising multigrid algorithms for new problems often poses formidable challenges. In this paper we propose a framework for learning multigrid solvers. Our method learns a (single) mapping from a family of parameterized PDEs to prolongation operators. We train a neural network once for the entire class of PDEs, using an efficient and unsupervised loss function. Experiments on a broad class of 2D diffusion problems demonstrate improved convergence rates compared to the widely used Black-Box multigrid scheme, suggesting that our method successfully learned rules for constructing prolongation matrices.\" />"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Learning to Optimize Multigrid PDE Solvers}",
+        "author": "Greenfeld, Daniel and Galun, Meirav and Kimmel, Ron and Yavneh, Irad and Basri, Ronen",
+        "year": "2019",
+        "eprint": "1902.10248",
+        "url": "https://arxiv.org/abs/1902.10248}"
+      },
+      "additional_source": null
+    },
+    "hints": {
+      "url": "https://api.crossref.org/works/10.1038/s42256-024-00910-x",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Blending neural operators and relaxation methods in PDE numerical solvers"
+        ],
+        "author": [
+          {
+            "given": "Enrui",
+            "family": "Zhang",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4889-5037",
+            "authenticated-orcid": false,
+            "given": "Adar",
+            "family": "Kahana",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Alena",
+            "family": "Kopaničáková",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-4273-0303",
+            "authenticated-orcid": false,
+            "given": "Eli",
+            "family": "Turkel",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7692-7502",
+            "authenticated-orcid": false,
+            "given": "Rishikesh",
+            "family": "Ranade",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-2942-2771",
+            "authenticated-orcid": false,
+            "given": "Jay",
+            "family": "Pathak",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-9713-7120",
+            "authenticated-orcid": false,
+            "given": "George Em",
+            "family": "Karniadakis",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nature Machine Intelligence"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              17
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              17
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              10,
+              17
+            ]
+          ]
+        },
+        "volume": "6",
+        "issue": "11",
+        "page": "1303-1313",
+        "publisher": "Springer Science and Business Media LLC",
+        "DOI": "10.1038/s42256-024-00910-x",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1038/s42256-024-00910-x"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Blending neural operators and relaxation methods in PDE numerical solvers}",
+        "author": "Zhang, Enrui and Kahana, Adar and Kopani{\\v{c}}{\\'{a}}kov{\\'{a}",
+        "year": "2024",
+        "doi": "10.1038/s42256-024-00910-x",
+        "journal": "Nature Machine Intelligence",
+        "volume": "6",
+        "pages": "1303--1313",
+        "number": "11}"
+      },
+      "additional_source": null
+    },
+    "neuralpc": {
+      "url": "https://arxiv.org/abs/2305.16432",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [
+        "<meta property=\"og:title\" content=\"Learning Preconditioner for Conjugate Gradient PDE Solvers\" />",
+        "<meta name=\"citation_title\" content=\"Learning Preconditioner for Conjugate Gradient PDE Solvers\" />",
+        "<meta name=\"citation_author\" content=\"Li, Yichen\" />",
+        "<meta name=\"citation_author\" content=\"Chen, Peter Yichen\" />",
+        "<meta name=\"citation_author\" content=\"Du, Tao\" />",
+        "<meta name=\"citation_author\" content=\"Matusik, Wojciech\" />",
+        "<meta name=\"citation_date\" content=\"2023/05/25\" />",
+        "<meta name=\"citation_online_date\" content=\"2023/09/06\" />",
+        "<meta name=\"citation_pdf_url\" content=\"https://arxiv.org/pdf/2305.16432\" />",
+        "<meta name=\"citation_arxiv_id\" content=\"2305.16432\" />",
+        "<meta name=\"citation_abstract\" content=\"Efficient numerical solvers for partial differential equations empower science and engineering. One of the commonly employed numerical solvers is the preconditioned conjugate gradient (PCG) algorithm which can solve large systems to a given precision level. One challenge in PCG solvers is the selection of preconditioners, as different problem-dependent systems can benefit from different preconditioners. We present a new method to introduce \\emph{inductive bias} in preconditioning conjugate gradient algorithm. Given a system matrix and a set of solution vectors arise from an underlying distribution, we train a graph neural network to obtain an approximate decomposition to the system matrix to be used as a preconditioner in the context of PCG solvers. We conduct extensive experiments to demonstrate the efficacy and generalizability of our proposed approach in solving various 2D and 3D linear second-order PDEs.\" />"
+      ],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Learning Preconditioner for Conjugate Gradient PDE Solvers}",
+        "author": "Li, Yichen and Chen, Peter Yichen and Du, Tao and Matusik, Wojciech",
+        "year": "2023",
+        "eprint": "2305.16432",
+        "url": "https://arxiv.org/abs/2305.16432}"
+      },
+      "additional_source": null
+    },
+    "kochkov2024": {
+      "url": "https://api.crossref.org/works/10.1038/s41586-024-07744-y",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Neural general circulation models for weather and climate"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-3846-4911",
+            "authenticated-orcid": false,
+            "given": "Dmitrii",
+            "family": "Kochkov",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-7519-0118",
+            "authenticated-orcid": false,
+            "given": "Janni",
+            "family": "Yuval",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Ian",
+            "family": "Langmore",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Peter",
+            "family": "Norgaard",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jamie",
+            "family": "Smith",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Griffin",
+            "family": "Mooers",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Milan",
+            "family": "Klöwer",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "James",
+            "family": "Lottes",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Stephan",
+            "family": "Rasp",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-4610-3326",
+            "authenticated-orcid": false,
+            "given": "Peter",
+            "family": "Düben",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Sam",
+            "family": "Hatfield",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Peter",
+            "family": "Battaglia",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Alvaro",
+            "family": "Sanchez-Gonzalez",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8730-1927",
+            "authenticated-orcid": false,
+            "given": "Matthew",
+            "family": "Willson",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Michael P.",
+            "family": "Brenner",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-5207-0380",
+            "authenticated-orcid": false,
+            "given": "Stephan",
+            "family": "Hoyer",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nature"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              7,
+              22
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              8,
+              29
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2024,
+              7,
+              22
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2024,
+              7,
+              22
+            ]
+          ]
+        },
+        "volume": "632",
+        "issue": "8027",
+        "page": "1060-1066",
+        "publisher": "Springer Science and Business Media LLC",
+        "DOI": "10.1038/s41586-024-07744-y",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1038/s41586-024-07744-y"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Neural general circulation models for weather and climate}",
+        "author": "Kochkov, Dmitrii and Yuval, Janni and Langmore, Ian and Norgaard, Peter and Smith, Jamie and Mooers, Griffin and Kl{\\\"{o}}wer, Milan and Lottes, James and Rasp, Stephan and D{\\\"{u}}ben, Peter and Hatfield, Sam and Battaglia, Peter and Sanchez-Gonzalez, Alvaro and Willson, Matthew and Brenner, Michael P. and Hoyer, Stephan",
+        "year": "2024",
+        "doi": "10.1038/s41586-024-07744-y",
+        "journal": "Nature",
+        "volume": "632",
+        "pages": "1060--1066",
+        "number": "8027}"
+      },
+      "additional_source": null
+    },
+    "anderson": {
+      "url": "https://api.crossref.org/works/10.1145/321296.321305",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Iterative Procedures for Nonlinear Integral Equations"
+        ],
+        "author": [
+          {
+            "given": "Donald G.",
+            "family": "Anderson",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Harvard University, Cambridge, Massachusetts"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of the ACM"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1965,
+              10
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1965,
+              10
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              1965,
+              10
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1965,
+              10
+            ]
+          ]
+        },
+        "volume": "12",
+        "issue": "4",
+        "page": "547-560",
+        "publisher": "Association for Computing Machinery (ACM)",
+        "DOI": "10.1145/321296.321305",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1145/321296.321305"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Iterative Procedures for Nonlinear Integral Equations}",
+        "author": "Anderson, Donald G.",
+        "year": "1965",
+        "doi": "10.1145/321296.321305",
+        "journal": "Journal of the ACM",
+        "volume": "12",
+        "pages": "547--560",
+        "number": "4}"
+      },
+      "additional_source": null
+    },
+    "pulay": {
+      "url": "https://api.crossref.org/works/10.1016/0009-2614(80)80396-4",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Convergence acceleration of iterative sequences. the case of scf iteration"
+        ],
+        "author": [
+          {
+            "given": "Péter",
+            "family": "Pulay",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Chemical Physics Letters"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1980,
+              7
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1980,
+              7
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1980,
+              7
+            ]
+          ]
+        },
+        "volume": "73",
+        "issue": "2",
+        "page": "393-398",
+        "publisher": "Elsevier BV",
+        "DOI": "10.1016/0009-2614(80)80396-4",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1016/0009-2614(80)80396-4"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Convergence acceleration of iterative sequences. The case of SCF iteration}",
+        "author": "Pulay, P{\\'{e}}ter",
+        "year": "1980",
+        "doi": "10.1016/0009-2614(80)80396-4",
+        "journal": "Chemical Physics Letters",
+        "volume": "73",
+        "pages": "393--398",
+        "number": "2}"
+      },
+      "additional_source": null
+    },
+    "walkerni": {
+      "url": "https://api.crossref.org/works/10.1137/10078356x",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Anderson Acceleration for Fixed-Point Iterations"
+        ],
+        "author": [
+          {
+            "given": "Homer F.",
+            "family": "Walker",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Peng",
+            "family": "Ni",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "SIAM Journal on Numerical Analysis"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2011,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2011,
+              1
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2011,
+              8,
+              16
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2011,
+              1
+            ]
+          ]
+        },
+        "volume": "49",
+        "issue": "4",
+        "page": "1715-1735",
+        "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+        "DOI": "10.1137/10078356x",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1137/10078356x"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Anderson Acceleration for Fixed-Point Iterations}",
+        "author": "Walker, Homer F. and Ni, Peng",
+        "year": "2011",
+        "doi": "10.1137/10078356x",
+        "journal": "SIAM Journal on Numerical Analysis",
+        "volume": "49",
+        "pages": "1715--1735",
+        "number": "4}"
+      },
+      "additional_source": null
+    },
+    "saadgmres": {
+      "url": "https://api.crossref.org/works/10.1137/0907058",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "GMRES: A Generalized Minimal Residual Algorithm for Solving Nonsymmetric Linear Systems"
+        ],
+        "author": [
+          {
+            "given": "Youcef",
+            "family": "Saad",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Martin H.",
+            "family": "Schultz",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "SIAM Journal on Scientific and Statistical Computing"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1986,
+              7
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1986,
+              7
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2006,
+              7,
+              14
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1986,
+              7
+            ]
+          ]
+        },
+        "volume": "7",
+        "issue": "3",
+        "page": "856-869",
+        "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+        "DOI": "10.1137/0907058",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1137/0907058"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{GMRES: A Generalized Minimal Residual Algorithm for Solving Nonsymmetric Linear Systems}",
+        "author": "Saad, Youcef and Schultz, Martin H.",
+        "year": "1986",
+        "doi": "10.1137/0907058",
+        "journal": "SIAM Journal on Scientific and Statistical Computing",
+        "volume": "7",
+        "pages": "856--869",
+        "number": "3}"
+      },
+      "additional_source": null
+    },
+    "tothkelley": {
+      "url": "https://api.crossref.org/works/10.1137/130919398",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Convergence Analysis for Anderson Acceleration"
+        ],
+        "author": [
+          {
+            "given": "Alex",
+            "family": "Toth",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "C. T.",
+            "family": "Kelley",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "SIAM Journal on Numerical Analysis"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2015,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2015,
+              1
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2015,
+              3,
+              24
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2015,
+              1
+            ]
+          ]
+        },
+        "volume": "53",
+        "issue": "2",
+        "page": "805-819",
+        "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+        "DOI": "10.1137/130919398",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1137/130919398"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Convergence Analysis for Anderson Acceleration}",
+        "author": "Toth, Alex and Kelley, C. T.",
+        "year": "2015",
+        "doi": "10.1137/130919398",
+        "journal": "SIAM Journal on Numerical Analysis",
+        "volume": "53",
+        "pages": "805--819",
+        "number": "2}"
+      },
+      "additional_source": null
+    },
+    "tothinexact": {
+      "url": "https://api.crossref.org/works/10.1137/16m1080677",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Local Improvement Results for Anderson Acceleration with Inaccurate Function Evaluations"
+        ],
+        "author": [
+          {
+            "given": "Alex",
+            "family": "Toth",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "J. Austin",
+            "family": "Ellis",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Tom",
+            "family": "Evans",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Steven",
+            "family": "Hamilton",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "C. T.",
+            "family": "Kelley",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Roger",
+            "family": "Pawlowski",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Stuart",
+            "family": "Slattery",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "SIAM Journal on Scientific Computing"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2017,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2017,
+              1
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2017,
+              10,
+              26
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2017,
+              1
+            ]
+          ]
+        },
+        "volume": "39",
+        "issue": "5",
+        "page": "S47-S65",
+        "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+        "DOI": "10.1137/16m1080677",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1137/16m1080677"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Local Improvement Results for Anderson Acceleration with Inaccurate Function Evaluations}",
+        "author": "Toth, Alex and Ellis, J. Austin and Evans, Tom and Hamilton, Steven and Kelley, C. T. and Pawlowski, Roger and Slattery, Stuart",
+        "year": "2017",
+        "doi": "10.1137/16m1080677",
+        "journal": "SIAM Journal on Scientific Computing",
+        "volume": "39",
+        "pages": "S47--S65",
+        "number": "5}"
+      },
+      "additional_source": null
+    },
+    "willert": {
+      "url": "https://api.crossref.org/works/10.1016/j.jcp.2014.06.044",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "A comparison of acceleration methods for solving the neutron transport k -eigenvalue problem"
+        ],
+        "author": [
+          {
+            "given": "Jeffrey",
+            "family": "Willert",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "H.",
+            "family": "Park",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "D.A.",
+            "family": "Knoll",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Computational Physics"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2014,
+              10
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2014,
+              10
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2014,
+              10
+            ]
+          ]
+        },
+        "volume": "274",
+        "page": "681-694",
+        "publisher": "Elsevier BV",
+        "DOI": "10.1016/j.jcp.2014.06.044",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1016/j.jcp.2014.06.044"
+      },
+      "matched_fields": {
+        "volume": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{A comparison of acceleration methods for solving the neutron transport k-eigenvalue problem}",
+        "author": "Willert, Jeffrey and Park, H. and Knoll, D.A.",
+        "year": "2014",
+        "doi": "10.1016/j.jcp.2014.06.044",
+        "journal": "Journal of Computational Physics",
+        "volume": "274",
+        "pages": "681--694}"
+      },
+      "additional_source": null
+    },
+    "dodson": {
+      "url": "https://api.crossref.org/works/10.1080/00295639.2022.2123205",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Convergence Properties of a Linear Diffusion-Acceleration Method for <i>k</i>-Eigenvalue Transport Problems"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0001-5220-0985",
+            "authenticated-orcid": false,
+            "given": "Anthony P.",
+            "family": "Barbu",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Texas A&M University, 3133 TAMU, College Station, Texas 77843-3133"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Marvin L.",
+            "family": "Adams",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Texas A&M University, 3133 TAMU, College Station, Texas 77843-3133"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nuclear Science and Engineering"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2022,
+              11,
+              18
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2023,
+              4,
+              3
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2022,
+              11,
+              18
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2022,
+              11,
+              18
+            ]
+          ]
+        },
+        "volume": "197",
+        "issue": "4",
+        "page": "517-533",
+        "publisher": "Informa UK Limited",
+        "DOI": "10.1080/00295639.2022.2123205",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1080/00295639.2022.2123205"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Convergence Properties of a Linear Diffusion-Acceleration Method for k-Eigenvalue Transport Problems}",
+        "author": "Barbu, Anthony P. and Adams, Marvin L.",
+        "year": "2023",
+        "doi": "10.1080/00295639.2022.2123205",
+        "journal": "Nuclear Science and Engineering",
+        "volume": "197",
+        "pages": "517--533",
+        "number": "4}"
+      },
+      "additional_source": null
+    },
+    "cmfd": {
+      "url": "https://api.crossref.org/works/10.1080/00223131.2012.712478",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Convergence analysis of coarse mesh finite difference method applied to two-group three-dimensional neutron diffusion problem"
+        ],
+        "author": [
+          {
+            "given": "Deokjung",
+            "family": "Lee",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Journal of Nuclear Science and Technology"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2012,
+              9
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2012,
+              9
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2012,
+              9
+            ]
+          ]
+        },
+        "volume": "49",
+        "issue": "9",
+        "page": "926-936",
+        "publisher": "Informa UK Limited",
+        "DOI": "10.1080/00223131.2012.712478",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1080/00223131.2012.712478"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Convergence analysis of coarse mesh finite difference method applied to two-group three-dimensional neutron diffusion problem}",
+        "author": "Lee, Deokjung",
+        "year": "2012",
+        "doi": "10.1080/00223131.2012.712478",
+        "journal": "Journal of Nuclear Science and Technology",
+        "volume": "49",
+        "pages": "926--936",
+        "number": "9}"
+      },
+      "additional_source": null
+    },
+    "wielandt": {
+      "url": "https://api.crossref.org/works/10.1080/00295639.2017.1350001",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Space-Dependent Wielandt Shifts for Multigroup Diffusion Eigenvalue Problems"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0003-3418-965X",
+            "authenticated-orcid": false,
+            "given": "Ben C.",
+            "family": "Yee",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "University of Michigan, Department of Nuclear Engineering and Radiological Sciences, Ann Arbor, Michigan 48109-2104"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Brendan",
+            "family": "Kochunas",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Michigan, Department of Nuclear Engineering and Radiological Sciences, Ann Arbor, Michigan 48109-2104"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Edward W.",
+            "family": "Larsen",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Michigan, Department of Nuclear Engineering and Radiological Sciences, Ann Arbor, Michigan 48109-2104"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          },
+          {
+            "given": "Yunlin",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Michigan, Department of Nuclear Engineering and Radiological Sciences, Ann Arbor, Michigan 48109-2104"
+              }
+            ],
+            "role": [
+              {
+                "role": "author",
+                "vocabulary": "crossref"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nuclear Science and Engineering"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2017,
+              8,
+              7
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2017,
+              11,
+              2
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2017,
+              8,
+              7
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2017,
+              8,
+              7
+            ]
+          ]
+        },
+        "volume": "188",
+        "issue": "2",
+        "page": "140-159",
+        "publisher": "Informa UK Limited",
+        "DOI": "10.1080/00295639.2017.1350001",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1080/00295639.2017.1350001"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Space-Dependent Wielandt Shifts for Multigroup Diffusion Eigenvalue Problems}",
+        "author": "Yee, Ben C. and Kochunas, Brendan and Larsen, Edward W. and Xu, Yunlin",
+        "year": "2017",
+        "doi": "10.1080/00295639.2017.1350001",
+        "journal": "Nuclear Science and Engineering",
+        "volume": "188",
+        "pages": "140--159",
+        "number": "2}"
+      },
+      "additional_source": [
+        "https://www.ans.org/pubs/journals/nse/volume-188/",
+        "ANS issue record corroborates Crossref and confirms Brendan Kochunas as second author."
+      ]
+    },
+    "sorensen": {
+      "url": "https://api.crossref.org/works/10.1137/0613025",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Implicit Application of Polynomial Filters in a\n                    <i>k</i>\n                    -Step Arnoldi Method"
+        ],
+        "author": [
+          {
+            "given": "D. C.",
+            "family": "Sorensen",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "SIAM Journal on Matrix Analysis and Applications"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1992,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1992,
+              1
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2006,
+              7,
+              31
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1992,
+              1
+            ]
+          ]
+        },
+        "volume": "13",
+        "issue": "1",
+        "page": "357-385",
+        "publisher": "Society for Industrial & Applied Mathematics (SIAM)",
+        "DOI": "10.1137/0613025",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1137/0613025"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Implicit Application of Polynomial Filters in a k-Step Arnoldi Method}",
+        "author": "Sorensen, D. C.",
+        "year": "1992",
+        "doi": "10.1137/0613025",
+        "journal": "SIAM Journal on Matrix Analysis and Applications",
+        "volume": "13",
+        "pages": "357--385",
+        "number": "1}"
+      },
+      "additional_source": null
+    },
+    "lehoucq": {
+      "url": "https://api.crossref.org/works/10.1137/1.9780898719628",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "ARPACK Users' Guide"
+        ],
+        "author": [
+          {
+            "given": "R. B.",
+            "family": "Lehoucq",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Argonne National Laboratory"
+              },
+              {
+                "name": "Rice University"
+              },
+              {
+                "name": "Rice University"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "D. C.",
+            "family": "Sorensen",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Argonne National Laboratory"
+              },
+              {
+                "name": "Rice University"
+              },
+              {
+                "name": "Rice University"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "C.",
+            "family": "Yang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Argonne National Laboratory"
+              },
+              {
+                "name": "Rice University"
+              },
+              {
+                "name": "Rice University"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [],
+        "published": {
+          "date-parts": [
+            [
+              1998,
+              1,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1998,
+              1,
+              1
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2012,
+              5,
+              25
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1998,
+              1,
+              1
+            ]
+          ]
+        },
+        "publisher": "Society for Industrial and Applied Mathematics",
+        "DOI": "10.1137/1.9780898719628",
+        "type": "monograph",
+        "URL": "https://doi.org/10.1137/1.9780898719628"
+      },
+      "matched_fields": {
+        "doi": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{ARPACK Users' Guide}",
+        "author": "Lehoucq, R. B. and Sorensen, D. C. and Yang, C.",
+        "year": "1998",
+        "doi": "10.1137/1.9780898719628"
+      },
+      "additional_source": null
+    },
+    "xie": {
+      "url": "https://api.crossref.org/works/10.1016/j.anucene.2026.112297",
+      "http_status": null,
+      "verified_online": true,
+      "checked_metadata": [],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{SI-PSNN: A Source Iteration based Physics-Specialized Neural Network for solving multi-group neutron diffusion eigenvalue problems}",
+        "author": "Xie, Yuchen and Chi, Honghang and Mao, Wanchao and Quan, Haopeng and Zheng, Shutong and Wang, Yahui and Wang, Wei and Ma, Yu",
+        "year": "2026",
+        "doi": "10.1016/j.anucene.2026.112297",
+        "journal": "Annals of Nuclear Energy",
+        "volume": "234",
+        "pages": "112297"
+      },
+      "additional_source": [
+        "https://www.sciencedirect.com/science/article/pii/S0306454926001854",
+        "Publisher confirms all eight authors in the recorded order, 2026, volume 234, article 112297 and DOI."
+      ]
+    },
+    "surrogatent": {
+      "url": "https://api.crossref.org/works/10.1080/00295639.2026.2660591",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Surrogate Modeling for Neutron Transport: A Neural Operator Approach"
+        ],
+        "author": [
+          {
+            "given": "Md Hossain",
+            "family": "Sahadath",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Rensselaer Polytechnic Institute",
+                "place": [
+                  "Troy"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Qiyun",
+            "family": "Cheng",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Rensselaer Polytechnic Institute",
+                "place": [
+                  "Troy"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Shaowu",
+            "family": "Pan",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Rensselaer Polytechnic Institute",
+                "place": [
+                  "Troy"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9832-254X",
+            "authenticated-orcid": false,
+            "given": "Wei",
+            "family": "Ji",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Rensselaer Polytechnic Institute",
+                "place": [
+                  "Troy"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "Nuclear Science and Engineering"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              21
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              21
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              2026,
+              5,
+              21
+            ]
+          ]
+        },
+        "page": "1-19",
+        "publisher": "Informa UK Limited",
+        "DOI": "10.1080/00295639.2026.2660591",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1080/00295639.2026.2660591"
+      },
+      "matched_fields": {
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Surrogate Modeling for Neutron Transport: A Neural Operator Approach}",
+        "author": "Sahadath, Md Hossain and Cheng, Qiyun and Pan, Shaowu and Ji, Wei",
+        "year": "2026",
+        "doi": "10.1080/00295639.2026.2660591",
+        "journal": "Nuclear Science and Engineering",
+        "pages": "1--19}"
+      },
+      "additional_source": null
+    },
+    "efron": {
+      "url": "https://api.crossref.org/works/10.1214/aos/1176344552",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Bootstrap Methods: Another Look at the Jackknife"
+        ],
+        "author": [
+          {
+            "given": "B.",
+            "family": "Efron",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "The Annals of Statistics"
+        ],
+        "published": {
+          "date-parts": [
+            [
+              1979,
+              1,
+              1
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1979,
+              1,
+              1
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1979,
+              1,
+              1
+            ]
+          ]
+        },
+        "volume": "7",
+        "issue": "1",
+        "page": "1-26",
+        "publisher": "Institute of Mathematical Statistics",
+        "DOI": "10.1214/aos/1176344552",
+        "type": "journal-article",
+        "URL": "https://doi.org/10.1214/aos/1176344552"
+      },
+      "matched_fields": {
+        "volume": true,
+        "number": true,
+        "pages": true,
+        "doi": true,
+        "journal": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{Bootstrap Methods: Another Look at the Jackknife}",
+        "author": "Efron, B.",
+        "year": "1979",
+        "doi": "10.1214/aos/1176344552",
+        "journal": "The Annals of Statistics",
+        "volume": "7",
+        "pages": "1--26",
+        "number": "1}"
+      },
+      "additional_source": null
+    },
+    "efrontib": {
+      "url": "https://api.crossref.org/works/10.1201/9780429246593",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "An Introduction to the Bootstrap"
+        ],
+        "author": [
+          {
+            "given": "Bradley",
+            "family": "Efron",
+            "sequence": "first",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "R.J.",
+            "family": "Tibshirani",
+            "sequence": "additional",
+            "affiliation": [],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [],
+        "published": {
+          "date-parts": [
+            [
+              1994,
+              5,
+              15
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              1994,
+              5,
+              15
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1994,
+              5,
+              15
+            ]
+          ]
+        },
+        "publisher": "Chapman and Hall/CRC",
+        "DOI": "10.1201/9780429246593",
+        "type": "book",
+        "URL": "https://doi.org/10.1201/9780429246593"
+      },
+      "matched_fields": {
+        "doi": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "title": "{An Introduction to the Bootstrap}",
+        "author": "Efron, Bradley and Tibshirani, R.J.",
+        "year": "1994",
+        "doi": "10.1201/9780429246593"
+      },
+      "additional_source": null
+    },
+    "hagemanyoung": {
+      "url": "https://api.crossref.org/works/10.1016/C2009-0-21990-8",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": {
+        "title": [
+          "Applied Iterative Methods"
+        ],
+        "container-title": [],
+        "published": {
+          "date-parts": [
+            [
+              1981
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              1981
+            ]
+          ]
+        },
+        "issued": {
+          "date-parts": [
+            [
+              1981
+            ]
+          ]
+        },
+        "publisher": "Elsevier",
+        "DOI": "10.1016/c2009-0-21990-8",
+        "type": "edited-book",
+        "URL": "https://doi.org/10.1016/c2009-0-21990-8"
+      },
+      "matched_fields": {
+        "doi": true,
+        "issue_year": true
+      },
+      "source_note": "",
+      "final_citation": {
+        "author": "Hageman, Louis A. and Young, David M.",
+        "title": "Applied Iterative Methods",
+        "year": "1981",
+        "doi": "10.1016/C2009-0-21990-8}"
+      },
+      "additional_source": [
+        "https://api.pageplace.de/preview/DT0400.9781483294377_A23889036/preview-9781483294377_A23889036.pdf#page=4",
+        "Publisher title page confirms Louis A. Hageman and David M. Young, Academic Press, 1981."
+      ]
+    },
+    "wachspress": {
+      "url": "https://search.worldcat.org/search?q=Iterative+solution+of+elliptic+systems+Wachspress",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "author": "Wachspress, Eugene L.",
+        "title": "Iterative Solution of Elliptic Systems and Applications to the Neutron Diffusion Equations of Reactor Physics",
+        "year": "1966}"
+      },
+      "additional_source": [
+        "https://iucat.iu.edu/iub/818666",
+        "Library title, author, year and imprint confirm the original book."
+      ]
+    },
+    "anl7416": {
+      "url": "https://www.osti.gov/servlets/purl/12030251",
+      "http_status": 200,
+      "verified_online": true,
+      "checked_metadata": [],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "author": "{Argonne Code Center}",
+        "title": "Benchmark Problem Book",
+        "number": "ANL-7416 Supplement 2",
+        "year": "1977",
+        "doi": "10.2172/5037820}"
+      },
+      "additional_source": [
+        "https://digital.library.unt.edu/ark:/67531/metadc1058305/",
+        "DOE technical report archival record confirms ANL-7416 Supplement 2, June 1977 and DOI 10.2172/5037820."
+      ]
+    },
+    "christensen1985": {
+      "url": "https://backend.orbit.dtu.dk/ws/files/170742623/RISOR496.pdf",
+      "http_status": null,
+      "verified_online": true,
+      "checked_metadata": [],
+      "matched_fields": {
+        "issue_year": null
+      },
+      "source_note": "",
+      "final_citation": {
+        "author": "Christensen, Brian",
+        "title": "Three-Dimensional Static and Dynamic Reactor Calculations by the Nodal Expansion Method",
+        "number": "Risoe-R-496",
+        "year": "1985",
+        "url": "https://orbit.dtu.dk/files/170742623/RISOR496.pdf}"
+      },
+      "additional_source": [
+        "https://orbit.dtu.dk/en/publications/three-dimensional-static-and-dynamic-reactor-calculations-by-the-/",
+        "DTU publisher repository confirms Brian Christensen, 1985, Risø-R-496, ISBN 87-550-1169-1."
+      ]
+    }
+  },
+  "changes": [
+    {
+      "key": "pulay",
+      "before": "sequences. the case of scf iteration",
+      "after": "sequences. The case of SCF iteration"
+    },
+    {
+      "key": "tothinexact",
+      "before": "S47-S65",
+      "after": "S47--S65"
+    },
+    {
+      "key": "willert",
+      "before": "transport k -eigenvalue problem",
+      "after": "transport k-eigenvalue problem"
+    },
+    {
+      "key": "sorensen",
+      "before": "a k -Step Arnoldi Method",
+      "after": "a k-Step Arnoldi Method"
+    },
+    {
+      "key": "anl7416",
+      "before": "url={https://www.osti.gov/servlets/purl/12030251}",
+      "after": "doi={10.2172/5037820}"
+    },
+    {
+      "key": "christensen1985",
+      "before": "url={https://backend.orbit.dtu.dk/ws/files/170742623/RISOR496.pdf}",
+      "after": "url={https://orbit.dtu.dk/files/170742623/RISOR496.pdf}"
+    }
+  ]
+}

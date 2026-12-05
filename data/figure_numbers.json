@@ -1,0 +1,1712 @@
+[
+  {
+    "figure": "Figure 1",
+    "quantity": "D2 parameters (k)",
+    "value": 508.592,
+    "format": ".0f",
+    "display": "509",
+    "file": "architecture_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 1",
+    "quantity": "D2 GFLOP",
+    "value": 1.0390122486094968,
+    "format": ".2f",
+    "display": "1.04",
+    "file": "architecture_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 1",
+    "quantity": "UNet3D parameters (k)",
+    "value": 543.822,
+    "format": ".0f",
+    "display": "544",
+    "file": "architecture_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 1",
+    "quantity": "UNet3D GFLOP",
+    "value": 1.012355712,
+    "format": ".2f",
+    "display": "1.01",
+    "file": "architecture_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "mean dominance 0",
+    "value": 0.5751042193926874,
+    "format": ".3f",
+    "display": "0.575",
+    "file": "paired_scale.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "mean dominance 1",
+    "value": 0.9827891154731938,
+    "format": ".3f",
+    "display": "0.983",
+    "file": "paired_scale.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "2D ranking (%)",
+    "value": 94.22715780623328,
+    "format": ".1f",
+    "display": "94.2",
+    "file": "archival_2d.json",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "3D ranking (%)",
+    "value": 51.98480596359495,
+    "format": ".1f",
+    "display": "52.0",
+    "file": "ranking.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "3D ranking lower (%)",
+    "value": 47.861340944832094,
+    "format": ".1f",
+    "display": "47.9",
+    "file": "ranking.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "3D ranking upper (%)",
+    "value": 56.09516424400138,
+    "format": ".1f",
+    "display": "56.1",
+    "file": "ranking.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "LU wall time Arnoldi/LU",
+    "value": 19.81914499999857,
+    "format": ".1f",
+    "display": "19.8",
+    "file": "lu.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "LU wall time PI/LU",
+    "value": 67.29229677500099,
+    "format": ".1f",
+    "display": "67.3",
+    "file": "lu.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "LU memory Arnoldi/LU",
+    "value": 1226.3271484375,
+    "format": ",.0f",
+    "display": "1,226",
+    "file": "lu.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 2",
+    "quantity": "LU memory PI/LU",
+    "value": 1226.375,
+    "format": ",.0f",
+    "display": "1,226",
+    "file": "lu.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 3",
+    "quantity": "uniform source_l2",
+    "value": 66.81400433041334,
+    "format": ".2f",
+    "display": "66.81",
+    "file": "scores.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 3",
+    "quantity": "Round1-ArmC source_l2",
+    "value": 22.475544125910062,
+    "format": ".2f",
+    "display": "22.48",
+    "file": "scores.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 3",
+    "quantity": "D2 source_l2",
+    "value": 2.216197275360887,
+    "format": ".2f",
+    "display": "2.22",
+    "file": "scores.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 3",
+    "quantity": "uniform mode2",
+    "value": 0.050521838303941406,
+    "format": ".4f",
+    "display": "0.0505",
+    "file": "scores.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 3",
+    "quantity": "Round1-ArmC mode2",
+    "value": 0.04820157942870644,
+    "format": ".4f",
+    "display": "0.0482",
+    "file": "scores.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 3",
+    "quantity": "D2 mode2",
+    "value": 0.0049863347783721335,
+    "format": ".4f",
+    "display": "0.0050",
+    "file": "scores.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 4",
+    "quantity": "Biorthogonal PG 15% nstop_equiv",
+    "value": 96.0625,
+    "format": ".0f",
+    "display": "96",
+    "file": "subspace_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 4",
+    "quantity": "Right-only LS 15% nstop_equiv",
+    "value": 366.4375,
+    "format": ".0f",
+    "display": "366",
+    "file": "subspace_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 4",
+    "quantity": "Biorthogonal PG 15% pcg_total",
+    "value": 3.640125,
+    "format": ".2f",
+    "display": "3.64",
+    "file": "subspace_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 4",
+    "quantity": "Right-only LS 15% pcg_total",
+    "value": 12.4806875,
+    "format": ".2f",
+    "display": "12.48",
+    "file": "subspace_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 5",
+    "quantity": "D2 / B0 steps at 0.001",
+    "value": 16.811608961303463,
+    "format": ".2f",
+    "display": "16.81",
+    "file": "confirmation_blind_tolerance_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 5",
+    "quantity": "D2 / B0 steps at 1e-08",
+    "value": 14.631150619757104,
+    "format": ".2f",
+    "display": "14.63",
+    "file": "confirmation_blind_tolerance_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 5",
+    "quantity": "D2 / B0 pcg at 0.001",
+    "value": 16.293922528585323,
+    "format": ".2f",
+    "display": "16.29",
+    "file": "confirmation_blind_tolerance_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 5",
+    "quantity": "D2 / B0 pcg at 1e-08",
+    "value": 13.765383171332028,
+    "format": ".2f",
+    "display": "13.77",
+    "file": "confirmation_blind_tolerance_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 5",
+    "quantity": "D2 / B3-Fast steps at 0.001",
+    "value": 3.268839103869654,
+    "format": ".2f",
+    "display": "3.27",
+    "file": "confirmation_blind_tolerance_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 5",
+    "quantity": "D2 / B3-Fast steps at 1e-08",
+    "value": 1.264680105170903,
+    "format": ".2f",
+    "display": "1.26",
+    "file": "confirmation_blind_tolerance_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 5",
+    "quantity": "D2 / B3-Fast pcg at 0.001",
+    "value": 3.3857464078970447,
+    "format": ".2f",
+    "display": "3.39",
+    "file": "confirmation_blind_tolerance_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 5",
+    "quantity": "D2 / B3-Fast pcg at 1e-08",
+    "value": 1.4210385167792037,
+    "format": ".2f",
+    "display": "1.42",
+    "file": "confirmation_blind_tolerance_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "B0 cpu ms",
+    "value": 4239.90628828125,
+    "format": ".0f",
+    "display": "4240",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "B1 cpu ms",
+    "value": 3530.00311875,
+    "format": ".0f",
+    "display": "3530",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "B3-Fast cpu ms",
+    "value": 501.54332109375,
+    "format": ".0f",
+    "display": "502",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "B1-AA-Fast cpu ms",
+    "value": 594.9820843750001,
+    "format": ".0f",
+    "display": "595",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2-Plain cpu ms",
+    "value": 3146.607402083333,
+    "format": ".0f",
+    "display": "3147",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "A2-AA-Matched cpu ms",
+    "value": 406.3870338541667,
+    "format": ".0f",
+    "display": "406",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "C2-AA-Matched cpu ms",
+    "value": 402.50336822916665,
+    "format": ".0f",
+    "display": "403",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2-AA-Matched cpu ms",
+    "value": 405.8194588541666,
+    "format": ".0f",
+    "display": "406",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs B0 cpu",
+    "value": 10.447764876165987,
+    "format": ".2f",
+    "display": "10.45",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs B1 cpu",
+    "value": 8.69845701513915,
+    "format": ".2f",
+    "display": "8.70",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs D2-Plain cpu",
+    "value": 7.753712478371035,
+    "format": ".2f",
+    "display": "7.75",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs B3-Fast cpu",
+    "value": 1.2358779505296769,
+    "format": ".2f",
+    "display": "1.24",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs B1-AA-Fast cpu",
+    "value": 1.4661250745711778,
+    "format": ".2f",
+    "display": "1.47",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "B0 gpu ms",
+    "value": 961.39995078125,
+    "format": ".0f",
+    "display": "961",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "B1 gpu ms",
+    "value": 963.49770546875,
+    "format": ".0f",
+    "display": "963",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "B3-Fast gpu ms",
+    "value": 125.88972578125,
+    "format": ".0f",
+    "display": "126",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "B1-AA-Fast gpu ms",
+    "value": 298.228528125,
+    "format": ".0f",
+    "display": "298",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2-Plain gpu ms",
+    "value": 737.2551255208334,
+    "format": ".0f",
+    "display": "737",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "A2-AA-Matched gpu ms",
+    "value": 99.066034375,
+    "format": ".0f",
+    "display": "99",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "C2-AA-Matched gpu ms",
+    "value": 98.8546265625,
+    "format": ".0f",
+    "display": "99",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2-AA-Matched gpu ms",
+    "value": 99.02995416666668,
+    "format": ".0f",
+    "display": "99",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs B0 gpu",
+    "value": 9.708173237798546,
+    "format": ".2f",
+    "display": "9.71",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs B1 gpu",
+    "value": 9.72935626979278,
+    "format": ".2f",
+    "display": "9.73",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs D2-Plain gpu",
+    "value": 7.444768925976059,
+    "format": ".2f",
+    "display": "7.44",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs B3-Fast gpu",
+    "value": 1.2712287594254414,
+    "format": ".2f",
+    "display": "1.27",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 6",
+    "quantity": "D2 vs B1-AA-Fast gpu",
+    "value": 3.0114981940018235,
+    "format": ".2f",
+    "display": "3.01",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "faster layouts (cpu)",
+    "value": 64,
+    "format": "d",
+    "display": "64",
+    "file": "confirmation_blind_timing.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "faster layouts (gpu)",
+    "value": 64,
+    "format": "d",
+    "display": "64",
+    "file": "confirmation_blind_timing.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "cpu 29101 speedup_x",
+    "value": 1.2244203813794212,
+    "format": ".3f",
+    "display": "1.224",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "cpu 29101 lo95",
+    "value": 1.200579765715084,
+    "format": ".3f",
+    "display": "1.201",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "cpu 29101 hi95",
+    "value": 1.247036037847964,
+    "format": ".3f",
+    "display": "1.247",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "cpu 29102 speedup_x",
+    "value": 1.241012792617069,
+    "format": ".3f",
+    "display": "1.241",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "cpu 29102 lo95",
+    "value": 1.217356459351801,
+    "format": ".3f",
+    "display": "1.217",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "cpu 29102 hi95",
+    "value": 1.2640526697654408,
+    "format": ".3f",
+    "display": "1.264",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "cpu 29103 speedup_x",
+    "value": 1.242362989757057,
+    "format": ".3f",
+    "display": "1.242",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "cpu 29103 lo95",
+    "value": 1.2253176113726625,
+    "format": ".3f",
+    "display": "1.225",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "cpu 29103 hi95",
+    "value": 1.2596430410793618,
+    "format": ".3f",
+    "display": "1.260",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "gpu 29101 speedup_x",
+    "value": 1.281105094522444,
+    "format": ".3f",
+    "display": "1.281",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "gpu 29101 lo95",
+    "value": 1.2570853810816716,
+    "format": ".3f",
+    "display": "1.257",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "gpu 29101 hi95",
+    "value": 1.3050369842396532,
+    "format": ".3f",
+    "display": "1.305",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "gpu 29102 speedup_x",
+    "value": 1.2888496195131018,
+    "format": ".3f",
+    "display": "1.289",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "gpu 29102 lo95",
+    "value": 1.2656763163987568,
+    "format": ".3f",
+    "display": "1.266",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "gpu 29102 hi95",
+    "value": 1.3117714473426778,
+    "format": ".3f",
+    "display": "1.312",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "gpu 29103 speedup_x",
+    "value": 1.2446175852327768,
+    "format": ".3f",
+    "display": "1.245",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "gpu 29103 lo95",
+    "value": 1.2161866570485806,
+    "format": ".3f",
+    "display": "1.216",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 7",
+    "quantity": "gpu 29103 hi95",
+    "value": 1.273774316644264,
+    "format": ".3f",
+    "display": "1.274",
+    "file": "confirmation_blind_timing_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu unseen_5x5_layout FNO speedup",
+    "value": 1.229194222270814,
+    "format": ".2f",
+    "display": "1.23",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu unseen_5x5_layout FNO slower",
+    "value": 0,
+    "format": "d",
+    "display": "0",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu deep_rod_asymmetry FNO speedup",
+    "value": 1.1528769131238032,
+    "format": ".2f",
+    "display": "1.15",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu deep_rod_asymmetry FNO slower",
+    "value": 1,
+    "format": "d",
+    "display": "1",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu xs_shift_5pct FNO speedup",
+    "value": 1.099260511816999,
+    "format": ".2f",
+    "display": "1.10",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu xs_shift_5pct FNO slower",
+    "value": 1,
+    "format": "d",
+    "display": "1",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu xs_shift_10pct FNO speedup",
+    "value": 1.0397446427437664,
+    "format": ".2f",
+    "display": "1.04",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu xs_shift_10pct FNO slower",
+    "value": 5,
+    "format": "d",
+    "display": "5",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu unseen_5x5_layout U-Net speedup",
+    "value": 1.296606304915059,
+    "format": ".2f",
+    "display": "1.30",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu unseen_5x5_layout U-Net slower",
+    "value": 0,
+    "format": "d",
+    "display": "0",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu deep_rod_asymmetry U-Net speedup",
+    "value": 1.2199239937377298,
+    "format": ".2f",
+    "display": "1.22",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu deep_rod_asymmetry U-Net slower",
+    "value": 0,
+    "format": "d",
+    "display": "0",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu xs_shift_5pct U-Net speedup",
+    "value": 1.132121898493615,
+    "format": ".2f",
+    "display": "1.13",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu xs_shift_5pct U-Net slower",
+    "value": 1,
+    "format": "d",
+    "display": "1",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu xs_shift_10pct U-Net speedup",
+    "value": 1.019718590549954,
+    "format": ".2f",
+    "display": "1.02",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "cpu xs_shift_10pct U-Net slower",
+    "value": 4,
+    "format": "d",
+    "display": "4",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu unseen_5x5_layout FNO speedup",
+    "value": 1.3169315353197215,
+    "format": ".2f",
+    "display": "1.32",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu unseen_5x5_layout FNO slower",
+    "value": 0,
+    "format": "d",
+    "display": "0",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu deep_rod_asymmetry FNO speedup",
+    "value": 1.1818073298566172,
+    "format": ".2f",
+    "display": "1.18",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu deep_rod_asymmetry FNO slower",
+    "value": 0,
+    "format": "d",
+    "display": "0",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu xs_shift_5pct FNO speedup",
+    "value": 1.1521192050136628,
+    "format": ".2f",
+    "display": "1.15",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu xs_shift_5pct FNO slower",
+    "value": 0,
+    "format": "d",
+    "display": "0",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu xs_shift_10pct FNO speedup",
+    "value": 1.039415604180998,
+    "format": ".2f",
+    "display": "1.04",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu xs_shift_10pct FNO slower",
+    "value": 4,
+    "format": "d",
+    "display": "4",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu unseen_5x5_layout U-Net speedup",
+    "value": 1.4159617931558826,
+    "format": ".2f",
+    "display": "1.42",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu unseen_5x5_layout U-Net slower",
+    "value": 0,
+    "format": "d",
+    "display": "0",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu deep_rod_asymmetry U-Net speedup",
+    "value": 1.2401218768373643,
+    "format": ".2f",
+    "display": "1.24",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu deep_rod_asymmetry U-Net slower",
+    "value": 0,
+    "format": "d",
+    "display": "0",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu xs_shift_5pct U-Net speedup",
+    "value": 1.2365590730586116,
+    "format": ".2f",
+    "display": "1.24",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu xs_shift_5pct U-Net slower",
+    "value": 1,
+    "format": "d",
+    "display": "1",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu xs_shift_10pct U-Net speedup",
+    "value": 1.0598373239148955,
+    "format": ".2f",
+    "display": "1.06",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 8",
+    "quantity": "gpu xs_shift_10pct U-Net slower",
+    "value": 5,
+    "format": "d",
+    "display": "5",
+    "file": "ood_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "parameters 0",
+    "value": 508.592,
+    "format": ".0f",
+    "display": "509",
+    "file": "architecture_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "parameters 1",
+    "value": 543.822,
+    "format": ".0f",
+    "display": "544",
+    "file": "architecture_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "approx_arithmetic_flops 0",
+    "value": 1.0390122486094968,
+    "format": ".3f",
+    "display": "1.039",
+    "file": "architecture_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "approx_arithmetic_flops 1",
+    "value": 1.012355712,
+    "format": ".3f",
+    "display": "1.012",
+    "file": "architecture_profile.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "cpu D2-AA-Matched start",
+    "value": 41.7940671875,
+    "format": ".1f",
+    "display": "41.8",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "cpu D2-AA-Matched solver",
+    "value": 357.7418239583333,
+    "format": ".1f",
+    "display": "357.7",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "cpu D2-AA-Matched total",
+    "value": 402.77844192708335,
+    "format": ".1f",
+    "display": "402.8",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "cpu UNet3D-AA-Matched start",
+    "value": 52.36279453125,
+    "format": ".1f",
+    "display": "52.4",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "cpu UNet3D-AA-Matched solver",
+    "value": 333.18482682291665,
+    "format": ".1f",
+    "display": "333.2",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "cpu UNet3D-AA-Matched total",
+    "value": 388.80811614583337,
+    "format": ".1f",
+    "display": "388.8",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "cpu full request FNO/U-Net",
+    "value": 1.0359311578156718,
+    "format": ".3f",
+    "display": "1.036",
+    "file": "blind_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "gpu D2-AA-Matched start",
+    "value": 4.233149739583333,
+    "format": ".1f",
+    "display": "4.2",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "gpu D2-AA-Matched solver",
+    "value": 91.39692890625,
+    "format": ".1f",
+    "display": "91.4",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "gpu D2-AA-Matched total",
+    "value": 98.23276458333332,
+    "format": ".1f",
+    "display": "98.2",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "gpu UNet3D-AA-Matched start",
+    "value": 3.963246093750001,
+    "format": ".1f",
+    "display": "4.0",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "gpu UNet3D-AA-Matched solver",
+    "value": 86.16892109375001,
+    "format": ".1f",
+    "display": "86.2",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "gpu UNet3D-AA-Matched total",
+    "value": 92.69275078125,
+    "format": ".1f",
+    "display": "92.7",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 9",
+    "quantity": "gpu full request FNO/U-Net",
+    "value": 1.0597674980555651,
+    "format": ".3f",
+    "display": "1.060",
+    "file": "blind_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B3-Fast 64 time",
+    "value": 500.636396875,
+    "format": ".1f",
+    "display": "500.6",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B3-Fast 64 ratio",
+    "value": 1.0,
+    "format": ".2f",
+    "display": "1.00",
+    "file": "blind_summary.csv",
+    "selection": "same 64-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B4-Cheb 64 time",
+    "value": 847.7406289062501,
+    "format": ".1f",
+    "display": "847.7",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B4-Cheb 64 ratio",
+    "value": 0.5905537375516826,
+    "format": ".2f",
+    "display": "0.59",
+    "file": "blind_summary.csv",
+    "selection": "same 64-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu D2-Cheb 64 time",
+    "value": 665.7720812499999,
+    "format": ".1f",
+    "display": "665.8",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu D2-Cheb 64 ratio",
+    "value": 0.7519636388702955,
+    "format": ".2f",
+    "display": "0.75",
+    "file": "blind_summary.csv",
+    "selection": "same 64-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu D2-AA-Matched 64 time",
+    "value": 402.77844192708335,
+    "format": ".1f",
+    "display": "402.8",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu D2-AA-Matched 64 ratio",
+    "value": 1.2429572806322944,
+    "format": ".2f",
+    "display": "1.24",
+    "file": "blind_summary.csv",
+    "selection": "same 64-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B0 32 time",
+    "value": 4159.381228124999,
+    "format": ",.1f",
+    "display": "4,159.4",
+    "file": "wielandt_matched_work.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B0 32 ratio",
+    "value": 0.11946044020686904,
+    "format": ".3f",
+    "display": "0.119",
+    "file": "wielandt_matched_work.csv",
+    "selection": "same 32-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B3-Fast 32 time",
+    "value": 496.8815125,
+    "format": ",.1f",
+    "display": "496.9",
+    "file": "wielandt_matched_work.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B3-Fast 32 ratio",
+    "value": 1.0,
+    "format": ".3f",
+    "display": "1.000",
+    "file": "wielandt_matched_work.csv",
+    "selection": "same 32-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B5-Wielandt 32 time",
+    "value": 9279.66745625,
+    "format": ",.1f",
+    "display": "9,279.7",
+    "file": "wielandt_matched_work.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "cpu B5-Wielandt 32 ratio",
+    "value": 0.05354518519576287,
+    "format": ".3f",
+    "display": "0.054",
+    "file": "wielandt_matched_work.csv",
+    "selection": "same 32-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B3-Fast 64 time",
+    "value": 125.543478125,
+    "format": ".1f",
+    "display": "125.5",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B3-Fast 64 ratio",
+    "value": 1.0,
+    "format": ".2f",
+    "display": "1.00",
+    "file": "blind_summary.csv",
+    "selection": "same 64-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B4-Cheb 64 time",
+    "value": 253.5017390625,
+    "format": ".1f",
+    "display": "253.5",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B4-Cheb 64 ratio",
+    "value": 0.4952371474423995,
+    "format": ".2f",
+    "display": "0.50",
+    "file": "blind_summary.csv",
+    "selection": "same 64-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu D2-Cheb 64 time",
+    "value": 199.60786536458332,
+    "format": ".1f",
+    "display": "199.6",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu D2-Cheb 64 ratio",
+    "value": 0.6289505571120412,
+    "format": ".2f",
+    "display": "0.63",
+    "file": "blind_summary.csv",
+    "selection": "same 64-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu D2-AA-Matched 64 time",
+    "value": 98.23276458333332,
+    "format": ".1f",
+    "display": "98.2",
+    "file": "blind_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu D2-AA-Matched 64 ratio",
+    "value": 1.2780204105779627,
+    "format": ".2f",
+    "display": "1.28",
+    "file": "blind_summary.csv",
+    "selection": "same 64-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B0 32 time",
+    "value": 931.2231953125,
+    "format": ",.1f",
+    "display": "931.2",
+    "file": "wielandt_matched_work.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B0 32 ratio",
+    "value": 0.13448131380358774,
+    "format": ".3f",
+    "display": "0.134",
+    "file": "wielandt_matched_work.csv",
+    "selection": "same 32-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B3-Fast 32 time",
+    "value": 125.23211875,
+    "format": ",.1f",
+    "display": "125.2",
+    "file": "wielandt_matched_work.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B3-Fast 32 ratio",
+    "value": 1.0,
+    "format": ".3f",
+    "display": "1.000",
+    "file": "wielandt_matched_work.csv",
+    "selection": "same 32-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B5-Wielandt 32 time",
+    "value": 2088.3366546875,
+    "format": ",.1f",
+    "display": "2,088.3",
+    "file": "wielandt_matched_work.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 10",
+    "quantity": "gpu B5-Wielandt 32 ratio",
+    "value": 0.059967399637842304,
+    "format": ".3f",
+    "display": "0.060",
+    "file": "wielandt_matched_work.csv",
+    "selection": "same 32-layout uniform AA mean / method mean"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "iqsbox max h=10",
+    "value": 22.76912205437378,
+    "format": ".3f",
+    "display": "22.769",
+    "file": "iaea_corrected_metrics.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "iqsbox max h=5",
+    "value": 13.16900724356742,
+    "format": ".3f",
+    "display": "13.169",
+    "file": "iaea_corrected_metrics.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "iqsbox l2 h=10",
+    "value": 9.372129413675356,
+    "format": ".3f",
+    "display": "9.372",
+    "file": "iaea_corrected_metrics.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "iqsbox l2 h=5",
+    "value": 5.483896483332325,
+    "format": ".3f",
+    "display": "5.484",
+    "file": "iaea_corrected_metrics.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "venture_coarse max h=10",
+    "value": 3.3820976039341755,
+    "format": ".3f",
+    "display": "3.382",
+    "file": "iaea_corrected_metrics.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "venture_coarse max h=5",
+    "value": 3.1630483560155853,
+    "format": ".3f",
+    "display": "3.163",
+    "file": "iaea_corrected_metrics.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "venture_coarse l2 h=10",
+    "value": 0.562436846275593,
+    "format": ".3f",
+    "display": "0.562",
+    "file": "iaea_corrected_metrics.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "venture_coarse l2 h=5",
+    "value": 0.5729709656010151,
+    "format": ".3f",
+    "display": "0.573",
+    "file": "iaea_corrected_metrics.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official cpu uniform AA time",
+    "value": 90.0846,
+    "format": ".1f",
+    "display": "90.1",
+    "file": "iaea_summary.csv",
+    "selection": "official case B3-Fast"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "rod variants cpu FNO-zero-shot",
+    "value": 0.6815348737257536,
+    "format": ".2f",
+    "display": "0.68",
+    "file": "iaea_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official cpu FNO-zero-shot",
+    "value": 141.0084,
+    "format": ".1f",
+    "display": "141.0",
+    "file": "iaea_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "rod variants cpu UNet3D-zero-shot",
+    "value": 0.6285876829992639,
+    "format": ".2f",
+    "display": "0.63",
+    "file": "iaea_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official cpu UNet3D-zero-shot",
+    "value": 146.7461166666667,
+    "format": ".1f",
+    "display": "146.7",
+    "file": "iaea_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "rod variants cpu IAEA-FNO-AA",
+    "value": 0.8146594579732306,
+    "format": ".2f",
+    "display": "0.81",
+    "file": "iaea_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official cpu IAEA-FNO-AA",
+    "value": 119.4787,
+    "format": ".1f",
+    "display": "119.5",
+    "file": "iaea_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "rod variants cpu IAEA-UNet3D-AA",
+    "value": 0.7527739521091975,
+    "format": ".2f",
+    "display": "0.75",
+    "file": "iaea_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official cpu IAEA-UNet3D-AA",
+    "value": 122.49771666666668,
+    "format": ".1f",
+    "display": "122.5",
+    "file": "iaea_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official gpu uniform AA time",
+    "value": 96.2278,
+    "format": ".1f",
+    "display": "96.2",
+    "file": "iaea_summary.csv",
+    "selection": "official case B3-Fast"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "rod variants gpu FNO-zero-shot",
+    "value": 0.92209333913277,
+    "format": ".2f",
+    "display": "0.92",
+    "file": "iaea_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official gpu FNO-zero-shot",
+    "value": 111.59511666666668,
+    "format": ".1f",
+    "display": "111.6",
+    "file": "iaea_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "rod variants gpu UNet3D-zero-shot",
+    "value": 0.914324135563319,
+    "format": ".2f",
+    "display": "0.91",
+    "file": "iaea_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official gpu UNet3D-zero-shot",
+    "value": 111.09311666666667,
+    "format": ".1f",
+    "display": "111.1",
+    "file": "iaea_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "rod variants gpu IAEA-FNO-AA",
+    "value": 1.129600986040761,
+    "format": ".2f",
+    "display": "1.13",
+    "file": "iaea_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official gpu IAEA-FNO-AA",
+    "value": 94.24203333333332,
+    "format": ".1f",
+    "display": "94.2",
+    "file": "iaea_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "rod variants gpu IAEA-UNet3D-AA",
+    "value": 1.1858459798598695,
+    "format": ".2f",
+    "display": "1.19",
+    "file": "iaea_paired.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Figure 11",
+    "quantity": "official gpu IAEA-UNet3D-AA",
+    "value": 89.64501666666666,
+    "format": ".1f",
+    "display": "89.6",
+    "file": "iaea_summary.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Graphical abstract",
+    "quantity": "B0, cpu",
+    "value": 10.572373509648768,
+    "format": ".2f",
+    "display": "10.57",
+    "file": "blind_paired.csv",
+    "selection": "pooled/all, D2-AA-Matched / B0"
+  },
+  {
+    "figure": "Graphical abstract",
+    "quantity": "B0, gpu",
+    "value": 9.633158677835915,
+    "format": ".2f",
+    "display": "9.63",
+    "file": "blind_paired.csv",
+    "selection": "pooled/all, D2-AA-Matched / B0"
+  },
+  {
+    "figure": "Graphical abstract",
+    "quantity": "B3-Fast, cpu",
+    "value": 1.2429572806322944,
+    "format": ".2f",
+    "display": "1.24",
+    "file": "blind_paired.csv",
+    "selection": "pooled/all, D2-AA-Matched / B3-Fast"
+  },
+  {
+    "figure": "Graphical abstract",
+    "quantity": "B3-Fast, gpu",
+    "value": 1.2780204105779625,
+    "format": ".2f",
+    "display": "1.28",
+    "file": "blind_paired.csv",
+    "selection": "pooled/all, D2-AA-Matched / B3-Fast"
+  },
+  {
+    "figure": "Graphical abstract",
+    "quantity": "U-Net throughput gain cpu",
+    "value": 3.59311578156718,
+    "format": ".1f",
+    "display": "3.6",
+    "file": "blind_paired.csv",
+    "selection": "100 × (FNO wall time / U-Net wall time − 1)"
+  },
+  {
+    "figure": "Graphical abstract",
+    "quantity": "U-Net throughput gain gpu",
+    "value": 5.976749805556514,
+    "format": ".1f",
+    "display": "6.0",
+    "file": "blind_paired.csv",
+    "selection": "100 × (FNO wall time / U-Net wall time − 1)"
+  },
+  {
+    "figure": "Graphical abstract",
+    "quantity": "OOD verified (%)",
+    "value": 100.0,
+    "format": ".0f",
+    "display": "100",
+    "file": "ood_timing.csv",
+    "selection": "See plotting function for row selector"
+  },
+  {
+    "figure": "Graphical abstract",
+    "quantity": "layouts faster per device",
+    "value": 64,
+    "format": "d",
+    "display": "64",
+    "file": "blind_paired.csv",
+    "selection": "See plotting function for row selector"
+  }
+]

@@ -1,0 +1,85 @@
+{
+  "eight_network_cases": 128,
+  "informative_pairs": 2095,
+  "informative_layouts": 126,
+  "eight_network_accuracy": {
+    "flux_l2": 0.6801575543696592,
+    "normalized_source_l2": 0.7320595728796038,
+    "observed_source_delta_3": 0.9422715780623327,
+    "slow_score_3": 0.978777369176094
+  },
+  "matched_direction_cases": 100,
+  "slow_minus_fast_range": [
+    2,
+    6
+  ],
+  "fixed_slow_unchanged_at_three_thresholds": [
+    200,
+    200,
+    200
+  ],
+  "six_network_archived_scores": [
+    {
+      "endpoint": "step_1e6",
+      "metric": "flux_l2",
+      "eligible_layouts": 55,
+      "step_unequal_pairs": 457,
+      "all_pairs": 960,
+      "rank_accuracy": 0.4765951100124487,
+      "diff_vs_flux": 0.0,
+      "diff_ci_lo": 0.0,
+      "diff_ci_hi": 0.0
+    },
+    {
+      "endpoint": "step_1e6",
+      "metric": "normalized_source_l2",
+      "eligible_layouts": 55,
+      "step_unequal_pairs": 457,
+      "all_pairs": 960,
+      "rank_accuracy": 0.6759749975979815,
+      "diff_vs_flux": 0.1993798875855327,
+      "diff_ci_lo": 0.0881230526026392,
+      "diff_ci_hi": 0.3096872327101661
+    },
+    {
+      "endpoint": "step_1e6",
+      "metric": "observed_source_delta_3",
+      "eligible_layouts": 55,
+      "step_unequal_pairs": 457,
+      "all_pairs": 960,
+      "rank_accuracy": 0.9568331944340008,
+      "diff_vs_flux": 0.4802380844215522,
+      "diff_ci_lo": 0.3854981943086781,
+      "diff_ci_hi": 0.5700596337000067
+    },
+    {
+      "endpoint": "step_1e6",
+      "metric": "reference_source_error_3",
+      "eligible_layouts": 55,
+      "step_unequal_pairs": 457,
+      "all_pairs": 960,
+      "rank_accuracy": 0.9909077724097886,
+      "diff_vs_flux": 0.5143126623973397,
+      "diff_ci_lo": 0.4384752175654393,
+      "diff_ci_hi": 0.5910519725010652
+    },
+    {
+      "endpoint": "step_1e6",
+      "metric": "slow_score_3",
+      "eligible_layouts": 55,
+      "step_unequal_pairs": 457,
+      "all_pairs": 960,
+      "rank_accuracy": 0.9909077724097886,
+      "diff_vs_flux": 0.5143126623973397,
+      "diff_ci_lo": 0.4384752175654393,
+      "diff_ci_hi": 0.5910519725010652
+    }
+  ],
+  "timing_32_2d_ms": {
+    "dedicated_pcg": 197.7391947915142,
+    "coarse32_pcg": 192.4186385418428,
+    "uniform_lu": 40.84694270848861,
+    "dedicated_lu": 47.71880729178216,
+    "arnoldi_lu8": 39.737789583417296
+  }
+}
